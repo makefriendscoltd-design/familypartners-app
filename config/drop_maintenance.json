@@ -6,7 +6,7 @@
   "regular_per_day": 4,
   "guidance_per_day": 2,
   "reply_count": {
-    "min": 4,
+    "min": 1,
     "max": 5
   },
   "hours": [
@@ -32,10 +32,6 @@
       "evergreen"
     ],
     "supplemental_count": 2,
-    "reply_count": {
-      "min": 4,
-      "max": 5
-    },
     "max_line_chars": 20,
     "keywords": [
       "깃허브",
@@ -95,6 +91,8 @@
       "무료 체험",
       "구독료"
     ],
-    "max_imperative_hooks": 1
+    "max_imperative_hooks": 1,
+    "max_body_chars": 160,
+    "max_body_lines": 9
   }
 }

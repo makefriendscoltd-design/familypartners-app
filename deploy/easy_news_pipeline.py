@@ -62,6 +62,15 @@ def anchor_map(text, prefix, limit=400, skip=('URL:', 'datetime:', 'URL Source:'
 
 
 # ---------------------------------------------------------------- source pack
+def is_compliant_example(r):
+    body_lines = [l for l in r.get('body', '').split('\n') if l.strip()]
+    if not body_lines or '댓글에 둠' in r.get('body', ''):
+        return False
+    return (len(body_lines) <= EASY['max_body_lines']
+            and len(''.join(body_lines)) <= EASY['max_body_chars']
+            and 1 <= len(r.get('replies', [])) <= 2)
+
+
 def source_pack(w: Path, day: str, queue: dict, discovery=None) -> dict:
     target = w / 'discovery'
     if discovery and Path(discovery).resolve() != target.resolve():
@@ -88,8 +97,8 @@ def source_pack(w: Path, day: str, queue: dict, discovery=None) -> dict:
                                'title': c['external']['title'][:200], 'file': str(efile.relative_to(w)),
                                'evidence_anchors': anchor_map(etext, 'e')}
         sources[c['key']] = src
-    easy = [r for r in queue['drops'] if r.get('editorial_kind') == 'easy_news']
-    examples = [{k: r[k] for k in ('type', 'target', 'fmt', 'body', 'replies', 'link_comment')} for r in easy[-6:-3]]
+    easy = [r for r in queue['drops'] if r.get('editorial_kind') == 'easy_news' and is_compliant_example(r)]
+    examples = [{k: r[k] for k in ('type', 'target', 'fmt', 'body', 'replies', 'link_comment')} for r in (easy[-3:] if len(easy) >= 3 else easy)]
     pack = {'day': day, 'collected_at': data['finished_at'], 'sources': sources, 'examples': examples,
             'recent_titles': [r['title'] for r in queue['drops'][-40:]]}
     save(w / 'source-pack.json', pack)
@@ -99,7 +108,7 @@ def source_pack(w: Path, day: str, queue: dict, discovery=None) -> dict:
 # ---------------------------------------------------------------- authoring
 def output_schema():
     schema = json.loads((ROOT / 'deploy/drop_maintenance_easy_schema.json').read_text())
-    lim = EASY['reply_count']
+    lim = CFG['reply_count']
     item = schema['properties']['posts']['items']['properties']
     for k in ('replies', 'before_replies'):
         item[k].update(minItems=lim['min'], maxItems=lim['max'])
@@ -110,7 +119,8 @@ def output_schema():
 def author(w: Path, pack: dict, out: Path, feedback=None):
     prompt = (ROOT / 'deploy/drop_maintenance_easy_prompt.md').read_text()
     prompt += f'\nRun request: {w}/source-pack.json\nThe only day to author: {pack["day"]}.\n'
-    prompt += f'Each post needs {EASY["reply_count"]["min"]} to {EASY["reply_count"]["max"]} replies.\n'
+    prompt += f'Each post needs {CFG["reply_count"]["min"]} to {CFG["reply_count"]["max"]} replies.\n'
+    prompt += f'Body limit: {EASY["max_body_lines"]} non-empty lines and {EASY["max_body_chars"]} characters excluding line breaks.\n'
     proper = json.loads((ROOT / 'config/assets.json').read_text())['_고유명사']
     prompt += '\nThe ai-type post must name its actual tool in body or replies, matching one of: ' + json.dumps(proper, ensure_ascii=False) + '\n'
     if feedback:
@@ -167,8 +177,14 @@ def text_errors(i, p):
     intro = p['link_intro'].strip()
     if not intro or '\n' in intro or len(intro) > EASY['max_line_chars']:
         errs.append(f'{label}: link_intro 는 {EASY["max_line_chars"]}자 이하 한 줄')
-    if len(first_paragraph(p['body']).split('\n')) > 2:
-        errs.append(f'{label}: 첫 줄 후킹은 한 줄 또는 20자 이하 두 줄, 그 뒤 빈 줄')
+    body_lines = [l for l in p['body'].split('\n') if l.strip()]
+    if len(body_lines) > EASY['max_body_lines'] or len(''.join(body_lines)) > EASY['max_body_chars']:
+        errs.append(f"{label}: 본문은 {EASY['max_body_lines']}줄·{EASY['max_body_chars']}자 이내")
+    if len(first_paragraph(p['body']).split('\n')) > 3:
+        errs.append(f'{label}: 첫 장면 뒤에 빈 줄을 두고 설명을 이어 쓸 것')
+
+    if '댓글에 둠' in p['body']:
+        errs.append(f'{label}: 본문에 "댓글에 둠" 금지 — "댓글에 이어서 정리함" 또는 "댓글에 이어서"로 쓸 것')
     for row in p.get('card_rows') or []:
         for line in [row['label'], *row['text'].split('|')]:
             if len(line) > 30 or BANNED.search(line):
@@ -182,7 +198,7 @@ def precheck(pack, posts):
     n = EASY['per_day']
     if len(posts) != n:
         return [f'posts must be exactly {n}']
-    lim = EASY['reply_count']
+    lim = CFG['reply_count']
     keys = [p['source_key'] for p in posts]
     if len(set(keys)) != len(keys):
         errs.append('source_key 가 겹침 — 글마다 다른 소재')

@@ -8513,13 +8513,9 @@
       "fmt": "게임 에셋 점검",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "게임 캐릭터 벽에 끼면\nLudo로 범위부터 보셈\n\n기준점과 충돌 범위가\n숫자로 뜨는 도구임\n\n클로드 연결은 댓글에 둠",
+      "body": "칼이 안 닿았는데 몬스터가 맞음ㅋㅋ\n\nAI로 게임 만들다 이러면\n코드를 또 고치기 전에\n어디까지 맞은 걸로 치는지 보셈.\nLudo로 그 범위를 잴 수 있음.",
       "replies": [
-        "1. 먼저 연결하기\n\n클로드에 스킬을 넣음\n\nnpx skills add Ludo-AI/ludo-cli\n\n설치 뒤 캐릭터 그림의\n기준점과 발 위치,\n충돌 상자를 숫자로 봄\n(캐릭터 그림)의\n충돌 범위를 확인해 줘.",
-        "2. 시트 자르기\n\n스프라이트시트를\n프레임별 PNG로 자름\n프레임 크기도 맞춤\n(스프라이트시트)를\n프레임별로 자르고\n크기를 맞춰 줘.",
-        "3. 효과음 확인\n\n효과음 길이와 음량,\n무음과 반복 틈을 봄\nWAV와 MP3를 읽음\n(효과음 파일)의\n길이와 음량, 반복 틈을\n확인해 줘.",
-        "4. 빠진 파일 찾기\n\n에셋 폴더를 훑고\n빠진 파일을 표시함\nPhaser용 로더도 만듦\n(에셋 폴더)에서\n빠진 파일을 찾아 줘.",
-        "5. 결과와 무료 범위\n\n결과는 Godot과\nUnity, Phaser용으로\n바로 저장할 수 있음\nToolbox는 계정 없이\n로컬에서 무료로 돎\n새 그림 생성은 유료임"
+        "클로드에 캐릭터 그림을 주고\n“발밑 기준점은 어디고\n어디까지 몸통으로 잡혀 있어?”\n이렇게 물어보면 됨.\n\n클로드 코드에 붙이는 명령은 이거.\nnpx skills add Ludo-AI/ludo-cli\n\n있는 그림을 재는 건 무료고\n새 그림을 만드는 건 유료임."
       ],
       "link_comment": "깃허브 원문\n\nhttps://github.com/Ludo-AI/ludo-cli",
       "sources": [
@@ -8556,15 +8552,12 @@
       "fmt": "오디오 도구 비교",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "영상 음향 만드는 사장님\n도구 4개 한 번에 봄\n\n음악과 효과음, 자막까지\n한 장에 모인 화면임\n\n차이는 댓글에 정리함",
+      "body": "영상에 문 닫는 소리 하나 넣자고\n효과음 사이트 한참 뒤질 때 있잖아.\n\nMirli에 어떤 소리가 필요한지\n말로 적어서 만들 수 있음.\n예전 이름은 Soundbox임.\n계정도 크레딧도 필요 없음.",
       "replies": [
-        "1. Soundbox와 Mirli\n\n음악과 효과음,\nTTS와 보이스 클론을\n내 컴퓨터에서 만듦\n계정과 크레딧 없이\n오프라인으로도 됨\n(상품 영상)에 쓸\n문 닫는 효과음을\n3초로 만들어 줘.",
-        "2. Voice Clone Podcast\n\n목소리를 복제해\n팟캐스트와 오디오북,\n내레이션을 만듦\n어떤 LLM이든 됨\n(대본)을 내 목소리로\n내레이션 파일로 만들어 줘.",
-        "3. Clipwise\n\n영상을 받아 자막을 달고\n얼굴을 따라 잘라냄\n쇼츠로도 나눠 줌\n로컬에서 돌아가며\nAPI 키가 필요 없음\n(영상)에 자막을 달고\n쇼츠로 나눠 줘.",
-        "4. Awesome LLM Apps\n\n음악 생성과 팟캐스트,\n음성 에이전트 모음임\n프롬프트를 넣으면\nMP3까지 뽑아 줌\nClaude와 Gemini,\nGPT에서 쓸 수 있음\n(주제) 음악을 만들고\nMP3로 저장해 줘.",
-        "5. 첫 도구 설치\n\n운영체제용 설치파일을\n고른 뒤 Mirli를 켬\n서명되지 않은 빌드라\n첫 실행 확인이 뜸\nSFX에 재질과 동작,\n공간을 적고 생성함\n모델을 받기 전에\n라이선스를 확인함"
+        "Mirli를 켜고 SFX를 고른 뒤\n이렇게 적어보셈.\n\n“작은 가게 나무문이 닫히고\n문 위에 달린 종이 한 번 울려.\n전체 길이는 3초.”\n\n그냥 ‘문 소리’라고 할 때보다\n어떤 문인지 더 잘 드러남.",
+        "소리 말고 자막이 필요하면\n같은 목록에 Clipwise도 있음.\n영상을 넣으면 자막을 달고\n얼굴을 따라 화면을 잘라줌."
       ],
-      "link_comment": "첫 도구 깃허브\n\nhttps://github.com/HamSanders/soundbox",
+      "link_comment": "음향 도구 전체 목록\nhttps://x.com/BBBang9900/status/2123582098816803132\n\nMirli 설치\nhttps://github.com/HamSanders/soundbox",
       "sources": [
         {
           "url": "https://x.com/BBBang9900/status/2123582098816803132",
@@ -8599,13 +8592,9 @@
       "fmt": "무료 강의 안내",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "CMU 강의 6개 무료로 봄\n\nAI 에이전트와\n머신러닝 과목이\n화면 두 장에 모여 있음\n\n보는 순서는 댓글에 둠",
+      "body": "카네기멜론 강의실에서 찍은 수업을\n집에서 공짜로 볼 수 있음.\n\nCMU가 컴퓨터과학 강의 6개를\nCS Learn에 모아뒀음.\nAI 에이전트 수업도 들어 있음.",
       "replies": [
-        "1. 계산 기초부터\n\n첫 과목은\nPrinciples of Computing\n다음은 Generative AI임\n강의 제목을 눌러\n유튜브 재생목록을 봄\n(강의)의 핵심 개념을\n한국어로 정리해 줘.",
-        "2. AI 에이전트\n\nAI Agents 과목에서\n에이전트 수업을 봄\n실제 교실 강의를\n편집한 영상임\n(AI Agents) 강의의\n핵심과 예시를\n쉽게 정리해 줘.",
-        "3. 운영 과정 보기\n\nMachine Learning in Production\n과목을 고름\n강의 재생목록에서\n회차별 영상을 봄\n(강의)의 회차별 핵심을\n목차로 정리해 줘.",
-        "4. 설계와 시스템\n\nSoftware Architectures\n다음 순서로\nMachine Learning Systems\n과목이 이어짐\n(강의 두 개)의 차이를\n과목명 기준으로\n비교해 줘.",
-        "5. 지금 볼 것\n\n현재는 유튜브 강의가\n무료로 공개돼 있음\n자기주도형 과정과\nAI 튜터는 예정임\n당장은 강의만 골라 봄"
+        "첫 수업 찾다가 헤매면\n궁금한 걸로 하나만 고르셈.\n\n컴퓨터 기초부터 보고 싶으면\nPrinciples of Computing\n에이전트 수업은 AI Agents.\n\n과목을 누르면 강의 영상이 열림."
       ],
       "link_comment": "CMU 공식 강의\n\nhttps://www.cs.cmu.edu/learn/",
       "sources": [
@@ -8642,13 +8631,9 @@
       "fmt": "퀴즈 프롬프트",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "토익 매일 10문제씩\n제미나이가 내줌\n\n오답과 취약 유형까지\n두 장에 정리된 화면임\n\n프롬프트는 댓글에 둠",
+      "body": "토익 문제 풀기도 전에\nAI가 정답부터 말해버리잖아.\n\n제미나이에 조건 하나 넣어보셈.\n“내가 답할 때까지 해설은 숨겨.”\n하루 10문제를 한 문제씩 풀고\n틀린 유형만 다시 받을 수 있음.",
       "replies": [
-        "1. 시작 점수 넣기\n\n너는 10년 경력의\n토익 강사임.\n내 현재 점수는 (점수),\n목표는 (점수)임.\n내 수준을 먼저 확인해 줘.",
-        "2. 하루 10문제\n\nLC와 RC 문제를\n매일 10개 내 줘.\n기출을 복제하지 말고\n새 문제로 만들어 줘.\n한 번에 한 문제씩 내고\n내 답 뒤 다음으로\n넘어가 줘.",
-        "3. 정답 숨기기\n\n내가 답을 고르기 전엔\n정답과 해설을 숨겨 줘.\n답한 뒤 정답 여부와\n해설, 핵심 단어,\n문법을 알려 줘.",
-        "4. 오답 반복\n\n틀린 문제를 오답노트로\n정리해 줘.\n같은 유형의 복습 문제를\n새로 만들어 줘.\n10문제 뒤 정답률과\n취약 유형을 분석해 줘.",
-        "5. LC 처리\n\n음성 생성이 되면\n영어 음성을 들려 줘.\n안 되면 듣기 대본을 쓰고\n연습 문제라고 밝혀 줘.\n매주 누적 오답으로\n복습 퀴즈를 내 줘."
+        "“지금 점수랑 목표 점수부터 물어봐.\n그다음 내 수준에 맞는 문제를\n한 번에 하나씩 내줘.\n내가 답하면 그때 해설해 줘.\n\n10문제 다 풀고 나면\n내가 자꾸 틀리는 유형을 골라서\n그 유형으로 새 문제를 하나 내줘.”\n\n듣기에서 소리가 안 나오면\n대본 연습으로 바꿔 달라고 하셈."
       ],
       "link_comment": "원문 프롬프트\n\nhttps://x.com/9bnTa1mtiWchUQ3/status/2121671880654614767",
       "sources": [
@@ -8672,22 +8657,18 @@
     },
     {
       "date": "2026-11-26",
-      "title": "컨텐츠 421 · 스킬 4개 중 1개가 구멍",
+      "title": "컨텐츠 421 · 스킬 설치 전에 수상한 파일 찾는 법",
       "type": "evergreen",
       "target": "깃허브 스킬 까는 사장님",
       "fmt": "설치 전 검사법",
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "스킬 4개 중 1개가 구멍\n\n5.2%는 악성 의도였음\nSkillSpector 점수가\n화면 한 장에 뜸\n\n검사 순서는 댓글에 둠",
+      "body": "스킬 하나 깔려는데\n내 파일까지 읽으면 좀 찜찜하잖아.\n\n설치 전 SkillSpector에\n스킬 폴더나 깃허브 주소를 넣으면\n수상한 코드가 있는지 훑어줌.",
       "replies": [
-        "1. 설치 전에 넣기\n\n검사할 스킬의\n깃 저장소나 주소,\nzip과 폴더, 파일을 넣음\n(스킬 폴더)를\n설치 전에 검사해 줘.",
-        "2. 위험 패턴 찾기\n\n17개 분류에서\n위험 패턴 71개를 찾음\n숨은 명령과\n데이터 반출,\n권한 상승과 기억 오염을 봄\n(스킬)의 위험 패턴을\n분류별로 표시해 줘.",
-        "3. 두 단계 검사\n\n먼저 코드를 빠르게 훑음\n원하면 AI가\n명령의 의미까지 따져봄\n(스킬)을 먼저\n코드 기준으로 훑고\n의미까지 다시 검사해 줘.",
-        "4. OSV 조회\n\n알려진 취약점은\nOSV에서 실시간 조회함\n인터넷이 없으면\n오프라인으로 넘어감\n공식 OSV Scanner는\n폴더도 재귀 검사함",
-        "5. 결과 읽기\n\n위험도는 0부터 100점\n터미널과 JSON,\n마크다운과 SARIF로\n보고서를 뽑을 수 있음\n설치 전 점수와\n탐지 항목을 같이 봄"
+        "결과가 나오면 점수만 보지 말고\n어느 파일을 짚었는지 열어보셈.\n\n내 데이터를 밖으로 보내는 건지,\n굳이 더 큰 권한을 달라는 건지\n어디서 걸렸는지 보고 깔면 됨."
       ],
-      "link_comment": "OSV 공식 페이지\n\nhttps://osv.dev/",
+      "link_comment": "SkillSpector 설치\nhttps://github.com/NVIDIA/SkillSpector\n\n검사 항목을 정리한 글\nhttps://x.com/dopamine_crypto/status/2122132544372023335",
       "sources": [
         {
           "url": "https://x.com/dopamine_crypto/status/2122132544372023335",
@@ -8712,7 +8693,8 @@
           "source_url": "https://x.com/dopamine_crypto/status/2122132544372023335",
           "sha256": "74b42a00f7470e64ca1f9cff63d53b6aeb0e248ad061a1de4c88d9c38120daba"
         }
-      ]
+      ],
+      "previous_title": "컨텐츠 421 · 스킬 4개 중 1개가 구멍"
     },
     {
       "date": "2026-11-26",
@@ -8723,13 +8705,9 @@
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "그록 4.8 늦어진 이유\n\n6개월에서 8개월 동안\n학습과 추론 스택을\n다시 짠 결과임\n\n바뀐 범위는 댓글에 둠",
+      "body": "그록 4.8 왜 늦냐고 물었더니\n밑바닥 코드부터 다시 짰다고 함.\n\n머스크 설명으로는 그록을 학습시키고\n답을 뽑는 데 쓰던 도구를 걷어내고\n주로 C로 다시 짰다고.\n그 작업만 6~8개월 걸렸다 함.",
       "replies": [
-        "1. 전부 다시 짜기\n\n학습과 강화학습,\n추론 스택 전체를\n바닥부터 다시 짰음\n공개 설명 기준 기간은\n6개월에서 8개월이었음",
-        "2. 오픈소스 빼기\n\nJAX와 SGLang을\n기존 스택에서 뺐음\n주로 C를 쓰고\n일부 C++로 다시 짰음",
-        "3. 일정이 밀린 이유\n\n전체 재작성에\n추가 시간이 들었음\n그록 4.8은\n약 6주 늦어졌음",
-        "4. 아직 검증 전\n\n공개된 코드가 없고\n독립 벤치마크도 없음\n속도와 성능 우위는\n새 모델로 확인해야 함",
-        "5. 빠진 정보 보기\n\n모델 카드와 가격,\nAPI 목록이 아직 없음\n평가 결과도\n회사 밖에서 검증 안 됨\n공개 뒤 실제 성능을 봄"
+        "그럼 얼마나 빨라졌냐고?\n이 얘기가 나왔을 땐\n밖에서 비교해 본 성능표도\n공개된 코드도 없었음.\n\n늦어진 이유는 머스크가 설명했고\n속도가 얼마나 달라졌는지는\n아직 숫자로 볼 수 없던 거임."
       ],
       "link_comment": "영어 원문 기사\n\nhttps://www.martincid.com/technology-sv/tech-ai/elon-musk-grok-4-8-c-cpp-rewrite-delay/",
       "sources": [
@@ -8766,13 +8744,9 @@
       "fmt": "스킬 등록법",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "제미나이 스킬도 등록됨\n\n맞춤설정 스킬 화면이\n사진 세 장에 나옴\n\n설정 순서는 댓글에 둠",
+      "body": "제미나이에도 스킬 넣는 칸 있었음.\n\n맨날 “번역투 좀 빼줘”라고 쓰면\n그걸 해주는 글쓰기 스킬을\n아예 등록해 두면 됨.",
       "replies": [
-        "1. 맞춤설정 열기\n\n제미나이 맞춤설정에서\n스킬을 누름",
-        "2. 스킬 올리기\n\n만들기를 누른 뒤\n스킬 파일을 올림",
-        "3. 사고수준 바꾸기\n\n사고수준을 높음으로\n바꿔서 사용함\n기본 설정은 낮음임",
-        "4. 글쓰기 스킬 찾기\n\n프롬프트 저장소에\n62개가 모여 있음\nHumanizer를 고른 뒤\n(상품 소개글)의\n과장과 상투 표현을\n줄여서 다듬어 줘.",
-        "5. 결과 확인하기\n\n뜻과 말투가 그대로인지\n고친 글을 다시 읽음\n고칠 게 없으면\n그대로 두라고 적어둠\n(원문)의 의미를 지키고\n필요한 곳만 고쳐 줘."
+        "제미나이에서 맞춤설정을 열고\n‘스킬’에서 ‘만들기’를 누름.\n거기에 스킬 파일을 올리면 끝.\n\n뭘 넣을지 모르겠으면\n아래 모음에 있는 Humanizer로\n평소 쓰는 소개글 한 단락으로\n말투가 어떻게 바뀌는지 보셈."
       ],
       "link_comment": "스킬 모음 원문\n\nhttps://geminiprompt.site/",
       "sources": [
@@ -8809,14 +8783,11 @@
       "fmt": "이미지 도구 비교",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "같은 참고 사진 넣었더니\nGPT가 제일 잘 지켰음\n\n미드저니 GPT 뮤즈\n결과 세 장을 붙여둠\n\n자료 찾는 법은 댓글에 둠",
+      "body": "원본이랑 제일 닮은 건 GPT.\n근데 만든 사람이 고른 건 뮤즈였음.\n\n미드저니, GPT, 뮤즈에\n같은 사진과 같은 말을 넣었는데\n원본을 잘 따라간 컷이랑\n마음에 든 컷이 갈린 거임.",
       "replies": [
-        "1. 세 도구에 넣기\n\n같은 프롬프트와\n같은 참고 사진을 넣음\n(상품 포스터)를\n(참고 사진)의 구도와\n같은 조건으로 만들어 줘.",
-        "2. 결과 세 장 보기\n\n미드저니와 GPT,\n뮤즈 결과를 나란히 봄\n참고 사진은 GPT가\n가장 잘 지킨 결과였음",
-        "3. 참고자료 찾기\n\n아카이브에서\n한국과 일본, 중국의\n포스터와 패키지를 봄",
-        "4. 다시 비교하기\n\n고른 포스터를\n같은 참고 사진으로 넣고\n프롬프트도 같게 씀\n세 결과가 참고 사진을\n얼마나 지켰는지 봄"
+        "상품 포스터 만들 때도\n세 장을 옆에 놓고 따로 골라보셈.\n\n원래 배치를 잘 지킨 건 어느 쪽?\n가게에 붙이고 싶은 건 어느 쪽?\n\n세 장 비교한 원글이랑\n참고할 포스터 모음은 아래에."
       ],
-      "link_comment": "포스터 자료 원문\n\nhttps://eastasiangraphicsarchive.com/",
+      "link_comment": "이미지 세 장 비교\nhttps://x.com/bingsome/status/2123208366646521894\n\n포스터 자료 모음\nhttps://eastasiangraphicsarchive.com/",
       "sources": [
         {
           "url": "https://x.com/bingsome/status/2123208366646521894",
@@ -8851,15 +8822,12 @@
       "fmt": "깃허브 스킬 소개",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "최근 30일 반응 좋은 소재\nlast30days가 골라줌\n\n레딧과 X, 유튜브를\n한 번에 훑는 스킬임\n\n설치와 연결은 댓글에 둠",
+      "body": "와... 요즘 AI 뭐가 재밌나 싶어\n레딧도 보고 유튜브도 봐야 되잖아.\n이걸 한 번에 찾아주는 게 있었음.\n\n이름은 last30days.\n궁금한 거 하나 던지면 지난 한 달간\n사람들이 댓글로 무슨 얘길 했는지\n모아줌.\n뭐라고 물어보는지 댓글에 이어서.",
       "replies": [
-        "1. 스킬 설치하기\n\nnpx skills add mvanhorn/last30days-skill -g\n\n설치 뒤 한 번 실행함",
-        "2. 바로 되는 곳\n\n레딧과 HN,\n깃허브는 설정 없이 됨\n주제를 넣으면 바로 찾음",
-        "3. 따로 연결할 곳\n\nX와 유튜브는\n처음 실행한 뒤 연결함\n따로 연결해야 검색됨",
-        "4. 소재 물어보기\n\n/last30days (업종) 사례\n\n최근 반응 순서로\n한 번에 요약해 줘.",
-        "5. 결과 확인하기\n\n좋아요와 추천 수,\n댓글 반응을 함께 봄\n기사만 모은 결과와\n섞이지 않았는지 확인함"
+        "코덱스나 클로드 코드에 깔고\n이런 식으로 물어보면 됨.\n\n“요즘 AI로 영상 만드는 사람들\n어디서 제일 많이 막힘?”",
+        "레딧이랑 깃허브는 깔면 바로 되고\nX랑 유튜브는 처음에 한 번\n따로 연결해 둬야 함."
       ],
-      "link_comment": "깃허브 원문\n\nhttps://github.com/mvanhorn/last30days-skill",
+      "link_comment": "설치 링크\nhttps://github.com/mvanhorn/last30days-skill\n\n소개한 글\nhttps://x.com/nuguya_ai/status/2123627220082262048",
       "sources": [
         {
           "url": "https://x.com/nuguya_ai/status/2123627220082262048",
@@ -8894,15 +8862,11 @@
       "fmt": "공식 가이드 비교",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "프롬프트 강의 찾기 전\n공식 가이드 3개 보셈\n\nChatGPT와 클로드,\nGemini 기본기가 모였음\n\n문서 순서는 댓글에 둠",
+      "body": "프롬프트 강의 결제하기 전에\nAI 만든 회사들 설명서부터 보셈.\n\n챗GPT에 말 거는 법부터\n클로드에 긴 일 맡기는 법까지\n세 회사가 무료로 풀어뒀음.",
       "replies": [
-        "1. ChatGPT 기본기\n\n명확하고 구체적으로 씀\n맥락도 충분히 넣음\n첫 답을 보고 표현과\n맥락을 다시 다듬음\n(상품 소개글)을\n(고객)에게 맞춰\n(친근한) 어조로 써 줘.",
-        "2. 클로드 긴 작업\n\n긴 작업과\n서브에이전트 위임,\n진행 상황 보고를 봄\n(긴 업무)를 단계로 나눠\n진행 상황을 알려 줘.",
-        "3. Gemini 이미지\n\n기본 원칙부터\nGemini 4 주의점,\n이미지와 영상용\n프롬프트까지 이어짐\n(상품 사진)용 이미지\n프롬프트를 만들어 줘.",
-        "4. 공통 원칙 보기\n\n세 문서 모두\n모호함을 줄이고\n맥락을 충분히 주라고 함\n(요청)의 빠진 맥락을\n먼저 질문해 줘.",
-        "5. 읽는 순서 잡기\n\n처음이면 ChatGPT\n기본기부터 읽고\n긴 작업은 클로드,\n이미지와 영상은\nGemini 문서를 봄"
+        "지금 할 일로 하나만 고르셈.\n\n챗GPT 답이 너무 딱딱하면\nOpenAI 문서에서 말투 정하는 법\n\n클로드가 긴 일을 하다 길을 잃으면\n앤트로픽 문서에서 일 나누는 법.\n\n제미나이로 사진이나 영상을 만들면\n구글 문서에서 그림 설명하는 법."
       ],
-      "link_comment": "OpenAI 공식 안내\n\nhttps://help.openai.com/ko-kr/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "link_comment": "세 회사 가이드 링크 모음\nhttps://x.com/stellargent_lab/status/2124092711498379617\n\n챗GPT 한국어 설명서\nhttps://help.openai.com/ko-kr/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
       "sources": [
         {
           "url": "https://x.com/stellargent_lab/status/2124092711498379617",
@@ -8938,13 +8902,9 @@
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "대본 스킬 10개 붙였더니\n4개가 3판 다 이겼음\n\n잘하는 점과 약점이\n비교표 한 장에 나와 있음\n\n설치와 고르는 법 댓글에 둠",
+      "body": "대본 스킬 깔면 진짜 더 잘 쓸까?\n\n같은 문제를 클로드한테 주고\n스킬 10개를 하나씩 붙여봤더니\n스킬 없이 쓴 대본을\n3판 내내 이긴 건\n그중 4개였음.",
       "replies": [
-        "1. 모음부터 설치\n\nnpx skills add UnderleveledBuilder/awesome-short-drama-skills\n\n설치하면 찾기 스킬이\n맞는 대본 스킬을 골라줌\n(짧은 드라마 소재)에\n맞는 스킬을 골라 줘.",
-        "2. 대본 테스트 보기\n\n대본 스킬 10개를\n같은 문제로 3번씩 씀\nOpus와 GPT가\n이름을 가리고 심사함\n4개가 3판 모두 이김",
-        "3. 소재 테스트 보기\n\n소재 스킬 11개를\n서로 붙여 순위를 냄\n스킬 없는 쪽은 9위,\n그보다 낮은 게 3개였음",
-        "4. 60부작 뼈대 보기\n\n스킬 20개로\n60화 전체 흐름을 봄\n(짧은 드라마 소재)를\n60부작 뼈대로 나누고\n회차 끝 훅을 넣어 줘.",
-        "5. 넘기기 전 확인\n\n테스트 모델은\nclaude-opus-5-5\n하나였음\n대본의 번호와\n자체 점검표는 지우고\n영상 AI에 넘김\n설명은 거의 중국어임"
+        "누가 썼는지는 가리고\nOpus랑 GPT가 대본을 골랐음.\n둘 다 세 번 연속 스킬을 고른 게\n그 4개라는 얘기.\n\n고를 때는 표에서 약점도 같이 보셈.\n대사는 짧게 잘 쓰는데\n회 끝에서 다음 화를 보고 싶게\n만드는 건 약한 식임."
       ],
       "link_comment": "깃허브 원문\n\nhttps://github.com/UnderleveledBuilder/awesome-short-drama-skills",
       "sources": [
@@ -8975,40 +8935,45 @@
     },
     {
       "date": "2026-11-27",
-      "title": "컨텐츠 428 · 운전면허 필기 인강 결제하기 전에 필독",
+      "title": "컨텐츠 428 · AI가 어제 틀린 명령을 또 칠 때",
       "type": "evergreen",
-      "target": "면허 필기 준비 사장님",
-      "fmt": "프롬프트 모음",
+      "target": "AI 도구 비용 아낄 사장님",
+      "fmt": "비용 절감 도구",
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "운전면허 필기 인강\n결제하기 전에 필독\n\n40문항 클릭 모의고사\n화면 네 장이 붙어 있음\n\n프롬프트는 댓글에 나눠둠",
+      "body": "AI가 어제 틀린 명령을\n오늘 또 치면 돈도 또 나가잖아.\n\nTokenEconomizer는\n자꾸 틀리는 걸 기억해 뒀다가\n다음 작업을 시작할 때 알려줌.",
       "replies": [
-        "1. 면허부터 고르기\n\n제미나이에 역할과\n면허 종류를 먼저 넣음\n대한민국 운전면허\n학과시험 강사로서\n(면허 종류)용\n40문항을 만들어 줘.",
-        "2. 버튼과 이동 넣기\n\n객관식 보기를 누르면\n답이 선택되게 함\n이전 문제와 다음 문제도\n오갈 수 있게 만들어 줘.",
-        "3. 시간과 점수 넣기\n\n40분 타이머와\n100점 자동 채점을 넣음\n1종은 70점,\n2종은 60점 기준으로\n합격을 표시해 줘.",
-        "4. 해설과 오답 넣기\n\n시험이 끝나면\n정답과 해설을 보여 줌\n틀린 문제만 다시\n풀 수 있게 만들어 줘.",
-        "5. 출처와 화면 확인\n\n공식 문제은행을 먼저\n확인하고 못 찾으면\n자체 연습문제라고\n표시해 줘.\n모바일에서도 보기 좋게\n만들어 줘.\n선택과 제출, 채점,\n오답 복습이 작동하는지\n마지막에 확인함"
+        "예를 들어 이 프로젝트에선\n테스트 명령이 이거라고 해보자.\npython -m pytest\n\n매번 실패하고 다시 알아내는 대신\n앞에서 몇 번 확인한 내용을\n다음 작업 때 꺼내 주는 식임.",
+        "얼마나 아꼈나 봤더니\n연구팀이 SWE-Bench에서 비교한\n다섯 조합의 평균 비용은\n18.4~30.9% 낮았다고 함.\n같은 저장소에서 일을 반복한 결과임."
       ],
-      "link_comment": "원문 프롬프트\n\nhttps://x.com/9bnTa1mtiWchUQ3/status/2123680496756658625",
+      "link_comment": "깃허브 원문\n\nhttps://github.com/microsoft/TokenEconomizer",
       "sources": [
         {
-          "url": "https://x.com/9bnTa1mtiWchUQ3/status/2123680496756658625",
-          "title": "X 글: 운전면허 필기 인강 결제하기 전에 필독",
-          "published_at": "2026-11-20T07:31:01+00:00",
+          "url": "https://x.com/dopamine_crypto/status/2123899194477871510",
+          "title": "X 글: 솔직히 AI 코딩 돈 새는 건 같은 삽질 반복 때문이라고 봄",
+          "published_at": "2026-11-20T22:00:02+00:00",
+          "collected_at": "2026-11-22T21:20:37.424336+09:00",
+          "verified_at": "2026-11-22T21:31:30+09:00"
+        },
+        {
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "title": "GitHub - microsoft/TokenEconomizer",
+          "published_at": null,
           "collected_at": "2026-11-22T21:20:37.424336+09:00",
           "verified_at": "2026-11-22T21:31:30+09:00"
         }
       ],
       "main_images": [
         {
-          "src": "/thread-img/fp-easy-20261127-6.jpg",
-          "alt": "@9bnta1mtiwchuq3 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
-          "credit": "@9bnta1mtiwchuq3 X 원글 이미지",
-          "source_url": "https://x.com/9bnTa1mtiWchUQ3/status/2123680496756658625",
-          "sha256": "19de597499cfa145a310514404eef7042c2439a0b85b62fc6cd8c504bf01291f"
+          "src": "/thread-img/fp-20261127-428-tokeneconomizer.png",
+          "alt": "마이크로소프트 TokenEconomizer 저장소 화면",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2123899194477871510",
+          "sha256": "c93a3c32960d7cc1bc1ba3bb1372ff05cb3f5547135cb07df6077811802b86d4"
         }
-      ]
+      ],
+      "previous_title": "컨텐츠 428 · 운전면허 필기 인강 결제하기 전에 필독"
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."

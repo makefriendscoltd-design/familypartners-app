@@ -162,8 +162,9 @@ def check_one(d: dict, cfg: dict) -> list[str]:
         bad.append(f"댓글 키워드 '{kw}' 가 이미 쓴 것과 중복")
     if is_thread:
         replies = d.get("replies")
-        if not isinstance(replies, list) or len(replies) < 2:
-            bad.append("사례 댓글 최소 2개 필요")
+        minimum = MAINTENANCE["reply_count"]["min"]
+        if not isinstance(replies, list) or len(replies) < minimum:
+            bad.append(f"사례 댓글 최소 {minimum}개 필요")
         elif any(not isinstance(t, str) or not t.strip() or len(t) > 500 for t in replies):
             bad.append("댓글 내용 없음 또는 500자 초과")
         closing = d.get("link_comment") or ""
@@ -189,10 +190,12 @@ def check_one(d: dict, cfg: dict) -> list[str]:
 
 # 쉬운 소식 글 (2026-11-10 사용자 정정): 폰 화면에서 자동 줄바꿈이 생기지 않게 한 줄 20자 이하,
 # "X에서 OO라는 분이 올린" 같은 출처 인물·반응 소개 금지. 출처는 링크 댓글과 sources에만 둔다.
-EASY_MAX_LINE = 20
+MAINTENANCE = load(ROOT / "config/drop_maintenance.json")
+EASY_LIMITS = MAINTENANCE["easy_news"]
+EASY_MAX_LINE = EASY_LIMITS["max_line_chars"]
 # 2026-11-10 사용자 정정: 본문이 길고 후킹이 약함. 레퍼런스 본문은 2~5줄, 50~120자.
-EASY_MAX_BODY_LINES = 6
-EASY_MAX_BODY_CHARS = 100
+EASY_MAX_BODY_LINES = EASY_LIMITS["max_body_lines"]
+EASY_MAX_BODY_CHARS = EASY_LIMITS["max_body_chars"]
 EASY_SOURCE_PERSON = re.compile(
     r"(X에서|엑스에서|스레드에서|트위터에서|라는 분|라는 계정|분이 (올린|소개|정리)|"
     r"좋아요 [\d.]+만|조회수 [\d.]+만|소개해서 퍼졌)")

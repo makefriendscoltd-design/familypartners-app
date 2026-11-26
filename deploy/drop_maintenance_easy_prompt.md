@@ -10,10 +10,9 @@ post (last 7 days, reaction-proven) with `evidence_anchors` (id -> exact line of
 saved snapshot) and `file` (full snapshot, path relative to the request folder).
 `external` (may be null) is the outside original the post links to (GitHub repo with
 README, or a web page) with its own anchors and snapshot file. Open the snapshot
-files you use and read them fully. `examples` are three finished posts: copy their
-format, voice and line breaks exactly. `recent_titles` are already-scheduled posts:
+files you use and read them fully. `examples` are three finished posts: use their layout as a reference; vary the opening and length by topic. `recent_titles` are already-scheduled posts:
 do not repeat their topic.
-Also read config/brands/makefamily.md (sections 2026-11-09 and 2026-11-10) and
+Also read config/brands/makefamily.md (especially the latest 2026-11-26 guidance) and
 ~/.local/share/im-not-ai/skills/humanize-korean/references/quick-rules.md.
 
 ## Pick six sources
@@ -37,37 +36,14 @@ posts 5-6 are type evergreen. Within posts 1-4, `target` (구체적인 독자) a
 (짧은 형태명 like "깃허브 스킬 소개", "프롬프트 모음", "기능 사용법"; never "리스트형")
 must all differ. The ai post must name its real tool.
 
-## Hooks
-The first line must make the reader feel a result, a loss they are suffering now, or
-call out who it is for. Good references from posts that got reactions:
-  "한글 파일 AI한테 못 읽혀서 / 복붙하고 있었으면 이거 보셈"
-  "폰으로 찍은 상품 사진 / 스튜디오 컷으로 바꾸는 법"
-  "클로드 도구 24개 다 깔 필요 없음 / 사장님은 4개면 됨"
-  "클로드한테 매일 같은 설명 / 붙여넣고 있으면 스킬로 만드셈"
-Hooks must make people stop: call out who must see it ("~하는 사장님 필독",
-"~결제하기 전에 필독"), hit money/time loss ("매달 ~ 내고 있으면"), or make them curious
-with a concrete number from the source. No exaggeration beyond the source.
-Also allowed: result / "~하는 법" / "이거 보셈".
-Vary hook shapes within the day: the same ending ("보셈", "필독", "~하는 법") at most 2 of 6.
-Do not template "~하는 사장님 <도구명> 보셈" repeatedly. At most ONE of the six
-first lines may be a "~마셈 / ~지 마" prohibition. Name the concrete thing (tool name,
-what it does) so the reader knows immediately what they get.
-
-## Format (same as examples)
-body:
-  짧게. 후킹 1~2줄 / 빈 줄 / 뭔지 1~2줄 / 빈 줄 / "댓글에 정리함" 류 마무리 한 줄.
-  빈 줄 빼고 최대 6줄, 줄바꿈 빼고 100자 이하. 설명·목차·사용법은 전부 댓글로.
-  예)
-    한글 파일 복붙하는 사장님 필독
-
-    HWP, PDF를 AI가 읽게
-    바꿔주는 무료 도구 있음
-
-    설치는 한 줄, 댓글에 정리함
-replies: 4-5 items. Each starts with "1. <짧은 제목>" style numbering, blank line,
-  then content: real steps, what to type, what comes out, what to check. Prompt
-  examples are copy-paste sentences that end with "~해 줘." and use (괄호) for
-  blanks the reader fills in.
+## Voice and thread structure
+첫 화면에서 무슨 얘기인지 알게 쓴다. “와” 같은 감탄이 나오면 바로 옆에 실제로 놀랄 장면이나 결과가 있어야 한다.
+“이거 써보고 진짜 감탄했음”처럼 누구 경험인지 알 수 없는 후기는 쓰지 않는다.
+독자가 평소 쓰는 말로 풀어 쓴다. “반응을 수집한다”보다 “사람들이 댓글로 무슨 얘길 했는지 모아줌”처럼 쓴다.
+본문은 후킹, 사례나 쓸모, 이어 읽을 이유까지 담는다. 댓글을 예고할 땐 “뭐라고 물어보면 되는지 댓글에 이어서”처럼 실제 내용에 맞춘다.
+replies: 짧은 소식은 설명 댓글 하나로 끝낸다. 복사할 질문과 연결 조건처럼 내용이 다르면 둘로 나눈다.
+복잡한 경우만 실제로 필요한 만큼 더 쓴다. 번호·소제목은 순서나 목록이 있을 때만 쓴다. 링크 댓글은 별도다.
+실제 결과와 따라 해 볼 입력 예시를 구분한다. 예시로 지어낸 사용자 반응이나 숫자를 관찰 결과처럼 쓰지 않는다.
 link_intro: one short line (20자 이하, no URL) introducing the original link, e.g.
   "깃허브 원문", "영어 원문 타래", "공식 안내 페이지". The controller appends the URL
   (external original if present, else the X post).
@@ -81,7 +57,7 @@ link_intro: one short line (20자 이하, no URL) introducing the original link,
 - No emoji, no arrows (→ etc.), no middle dot (·), no ※, no ✅❌, also inside prompts.
   Separate with numbers, blank lines and line breaks.
 - No line may start with "[".
-- Body max 100 characters excluding newlines and max 6 non-empty lines.
+- Follow the configured body limits supplied in the run request.
   Each reply max 500 characters.
 - No URLs or domains anywhere in body, replies or link_intro.
 - First line: result, loss, target call-out, "~하는 법", "이거 보셈" style. Never start

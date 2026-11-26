@@ -18,7 +18,7 @@ At most one question-form hook per day. No disclaimers in the body ("외부 사�
 아니라", "직접 제안", "한계가 있음"): put case/proposal labels and limits in replies.
 The case introduction may be a short numbered list of what the reader gets.
 Every post: one logical hook line, blank line, actual case introduction of 3-6
-short lines, and the configured number of substantive numbered replies (the
+short lines, and one substantive reply for a short post, more only for distinct material within the configured range (the
 separate final resource-link comment does not count). Each reply must add concrete
 inputs, connection order, output fields, a source-documented limitation or a
 clearly labeled suggestion. Body <=300 chars excluding newlines; replies <=500
