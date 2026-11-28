@@ -10127,6 +10127,200 @@
           "sha256": "f07545e876f1c3a03a647504162170b2394a530b4f697b15f9b0ece2a5834d33"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 459 · 헐 움직임이 만화영화네",
+      "type": "evergreen",
+      "target": "영상 만드는 사장님",
+      "fmt": "영상 스타일 잠그기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 움직임이 만화영화네\n\nSeedance 2.5로\n사바나 단편을 만들었는데\n캐릭터 움직임이\n진짜 만화영화 같음.\n\n아래에 이어서.",
+      "replies": [
+        "영상 프롬프트 첫 줄에\n이 설정부터 붙여보셈.\n\n“3D 코미디 단편.\n부드러운 전체 조명.\n색은 진하고 풍부하게.\n동작은 크게 늘고 줄게.\n16:9, 24fps.\n배경은 초원.”\n\n장면을 쓰기 전에\n그림체와 화면 비율을\n먼저 잠그는 방식임."
+      ],
+      "link_comment": "프롬프트와 영상\n\nhttps://x.com/itsshara_ai/status/2124339608502817162",
+      "sources": [
+        {
+          "url": "https://x.com/itsshara_ai/status/2124339608502817162",
+          "title": "X 글: 헐 움직임이 만화영화네",
+          "published_at": "2026-11-22T03:10:05+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-1.jpg",
+          "alt": "Seedance 2.5 사바나 애니메이션 실제 장면",
+          "credit": "Seedance 2.5 사바나 애니메이션 실제 장면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/itsshara_ai/status/2124339608502817162",
+          "sha256": "8d0ae21e533bb4b3711c8264fd596e567b7212d4104447454af2b533a8c96e75"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 460 · ㅋㅋ 종이인형이 안 바뀌네",
+      "type": "ai",
+      "target": "콘텐츠 만드는 사장님",
+      "fmt": "캐릭터 고정하기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋ 종이인형이 안 바뀌네\n\nGPT 이미지로\n종이인형 설정표를 만들고\n그걸 영상 첫 장면에 넣으니\n모양이 계속 이어짐.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 앞과 옆모습이 있는\n인물 설정표를 한 장 만듦.\n\n다음 이미지에 그 설정표를\n참고 사진으로 다시 넣고\n첫 장면을 뽑는 순서임.\n\n영상 요청에는 이렇게 적어봐.\n\n“15초, 장면 전환 없음.\n종이인형 모양은 고정.\n연필이 배경을 그리면\n인형이 그림에 반응함.”"
+      ],
+      "link_comment": "제작 순서와 프롬프트\n\nhttps://x.com/abxxai/status/2125229525856633000",
+      "sources": [
+        {
+          "url": "https://x.com/abxxai/status/2125229525856633000",
+          "title": "X 글: ㅋㅋ 종이인형이 안 바뀌네",
+          "published_at": "2026-11-24T14:06:18+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-2.jpg",
+          "alt": "종이인형 애니메이션의 실제 첫 장면",
+          "credit": "종이인형 애니메이션의 실제 첫 장면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/abxxai/status/2125229525856633000",
+          "sha256": "3f6fb235f2cf6372ba71806f7d4a6114c4ddb1dad5078a6602321abaec4d4a1a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 461 · 와 30초가 안 끊기네",
+      "type": "marketing",
+      "target": "숏폼 만드는 사장님",
+      "fmt": "초 단위 장면표",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 30초가 안 끊기네\n\n커피 데이트부터 청혼까지\n30초 영상을 만들면서\n장면마다 초를 나눠\n표정과 행동을 적었음.\n\n아래에 이어서.",
+      "replies": [
+        "긴 영상 한 줄로 시키지 말고\n시간표로 잘라 적는 방식임.\n\n0~6초는 커피 데이트.\n6~12초는 반지 꺼내기.\n12~19초는 무릎 꿇기.\n19~25초는 대답하기.\n25~30초는 반지 끼우기.\n\n마지막에 얼굴과 옷을\n계속 같게 두라고 붙이면 됨."
+      ],
+      "link_comment": "30초 영상 프롬프트\n\nhttps://x.com/Aiwithanum/status/2126316950695420322",
+      "sources": [
+        {
+          "url": "https://x.com/Aiwithanum/status/2126316950695420322",
+          "title": "X 글: 와 30초가 안 끊기네",
+          "published_at": "2026-11-27T14:07:20+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-3.jpg",
+          "alt": "30초 청혼 애니메이션 실제 장면",
+          "credit": "30초 청혼 애니메이션 실제 장면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/Aiwithanum/status/2126316950695420322",
+          "sha256": "ba9f41e1053026eec5b6440007465c84205e198b5a0341f42638a32ad37f6e54"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 462 · 헐 건물이 글자 안에 들어감",
+      "type": "evergreen",
+      "target": "매장 운영자",
+      "fmt": "건물 포스터 만들기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 건물이 글자 안에 들어감\n\n건물 사진을\n커다란 글자에 겹치니\n둘이 한 장처럼 이어지는\n건축 포스터가 나왔음.\n\n아래에 이어서.",
+      "replies": [
+        "가게 건물로 바꿀 땐\n이렇게 짧게 시작해보셈.\n\n“건물 이름의 첫 글자를\n화면 대부분 크기로 배치.\n건물 사진이 글자 안팎으로\n자연스럽게 이어지게 함.\n건물 비율과 간판은 유지.\n배경은 따뜻한 흰 종이.\n세로 4:5 포스터.”\n\n글자가 건물을 가리면\n겹치는 정도만 줄이면 됨."
+      ],
+      "link_comment": "건축 포스터 프롬프트\n\nhttps://x.com/Aiwithkami/status/2125476933056217417",
+      "sources": [
+        {
+          "url": "https://x.com/Aiwithkami/status/2125476933056217417",
+          "title": "X 글: 헐 건물이 글자 안에 들어감",
+          "published_at": "2026-11-25T06:29:24+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-4.jpg",
+          "alt": "랜드마크와 큰 글자를 합친 실제 건축 포스터",
+          "credit": "랜드마크와 큰 글자를 합친 실제 건축 포스터 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/Aiwithkami/status/2125476933056217417",
+          "sha256": "45ca92227c4db0a07b58a5503a644888e89432c1c6edee9452803b98bbd86be0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 463 · 와 아래 사진만 동화가 됐네",
+      "type": "evergreen",
+      "target": "온라인 판매자",
+      "fmt": "사진 동화로 바꾸기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 아래 사진만 동화가 됐네\n\n사진 한 장을 위에는 원본\n아래에는 동화 그림으로 두고\n같은 장면을 비교하는\n포스터를 만들었음.\n\n아래에 이어서.",
+      "replies": [
+        "사진을 올리고 이렇게 적어봐.\n\n“세로 3:4 포스터.\n위에는 원본 사진을 유지.\n아래에는 같은 장면을\n색연필 동화풍으로 다시 그림.\n사람과 옷과 자세와 배경은\n원본과 같은 자리에 둠.\n새 사람은 추가하지 않음.”\n\n상품 사진이라면\n상표가 바뀌지 않았는지\n마지막에 꼭 확인해야 함."
+      ],
+      "link_comment": "비교 포스터 프롬프트\n\nhttps://x.com/harboriis/status/2123083712263078396",
+      "sources": [
+        {
+          "url": "https://x.com/harboriis/status/2123083712263078396",
+          "title": "X 글: 와 아래 사진만 동화가 됐네",
+          "published_at": "2026-11-18T15:59:36+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-5.jpg",
+          "alt": "원본 사진과 동화 그림을 위아래로 비교한 실제 포스터",
+          "credit": "원본 사진과 동화 그림을 위아래로 비교한 실제 포스터 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/harboriis/status/2123083712263078396",
+          "sha256": "830115faa032be9a07f99142ca0944d14093fcfc05ca3d8ebf507b7b4d536748"
+        }
+      ],
+      "supplemental": true
+    },
+    {
+      "date": "2026-12-03",
+      "title": "컨텐츠 464 · 와 신발이 포스터를 뚫었네",
+      "type": "evergreen",
+      "target": "의류 판매자",
+      "fmt": "팝아웃 광고 만들기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 신발이 포스터를 뚫었네\n\nGPT 이미지로\n인물이 포스터 밖으로\n발을 내미는 것 같은\n입체 광고를 만들었음.\n\n아래에 이어서.",
+      "replies": [
+        "상품을 튀어나오게 할 땐\n이렇게 적어보면 됨.\n\n“광고 포스터 틀 안에서\n인물이 밖으로 나오는 장면.\n한 손은 카메라 쪽으로 뻗고\n한쪽 신발은 크게 보이게.\n아래에서 올려다본 각도.\n배경에는 찢은 종이 질감.\n상품 색과 옷은 그대로 유지.”\n\n손발이 망가지면\n몸 전체보다 신발 한쪽만\n튀어나오게 줄여보셈."
+      ],
+      "link_comment": "3D 광고 프롬프트\n\nhttps://x.com/Wareenaa/status/2121448867476676692",
+      "sources": [
+        {
+          "url": "https://x.com/Wareenaa/status/2121448867476676692",
+          "title": "X 글: 와 신발이 포스터를 뚫었네",
+          "published_at": "2026-11-14T03:43:19+00:00",
+          "collected_at": "2026-11-28T12:13:12+09:00",
+          "verified_at": "2026-11-28T12:13:12+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261203-6.jpg",
+          "alt": "인물과 신발이 포스터 밖으로 나온 실제 패션 광고",
+          "credit": "인물과 신발이 포스터 밖으로 나온 실제 패션 광고 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/Wareenaa/status/2121448867476676692",
+          "sha256": "4cac493cc37577c3f80948e30990a1e037170264d37c51b41e6637396a16b8df"
+        }
+      ],
+      "supplemental": true
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
