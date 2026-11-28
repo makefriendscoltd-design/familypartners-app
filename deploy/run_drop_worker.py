@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 
 
 REPOSITORY = Path(__file__).resolve().parents[1]
@@ -15,6 +16,19 @@ STATE = Path(CONFIG["state_directory"]).expanduser()
 
 def git(directory, *args):
     return subprocess.check_output(["git", "-C", str(directory), *args], text=True).strip()
+
+
+def refresh_production():
+    # A transient GitHub outage once left the scheduled checkout stale.
+    for attempt in range(3):
+        try:
+            git(REPOSITORY, "fetch", "--quiet", "origin", "main")
+            break
+        except subprocess.CalledProcessError:
+            if attempt == 2:
+                raise
+            time.sleep(20 * (attempt + 1))
+    git(REPOSITORY, "merge", "--ff-only", "--quiet", "origin/main")
 
 
 def main(args):
@@ -27,8 +41,7 @@ def main(args):
             return 0
         # Only the dedicated cache fast-forwards. Manuscripts and generated files
         # belong to an individual run and can never block the next fetch.
-        git(REPOSITORY, "fetch", "--quiet", "origin", "main")
-        git(REPOSITORY, "merge", "--ff-only", "--quiet", "origin/main")
+        refresh_production()
         runs = STATE / "runs"
         runs.mkdir(exist_ok=True)
         with tempfile.TemporaryDirectory(dir=STATE, prefix="run-checkout-") as directory:
