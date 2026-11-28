@@ -9203,6 +9203,221 @@
           "sha256": "f1f17d87709e35c7281a146f781cffd9d2ccdb68534627d759018f472106b04c"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 435 · 아니 PDF를 이렇게 읽네",
+      "type": "evergreen",
+      "target": "자영업자",
+      "fmt": "문서 읽기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 PDF를 이렇게 읽네\n\nPDF를 사진처럼 읽는\nOCRia-nano-1이 나옴.\n표랑 글이 섞인 문서도\n글자로 뽑아준다고 함.\n\n아래에 이어서.",
+      "replies": [
+        "PDF를 올리면 페이지를\n그림처럼 훑고 글자를 뽑음.\n\nOCRia-nano-1은\nCPU에서도 돌릴 수 있어서\n견적서나 영수증처럼\n반복 문서에 붙여볼 만함.\n\n먼저 한 장으로 시험해보고\n표 칸이 안 밀리는지 보셈."
+      ],
+      "link_comment": "모델 설명과 예시\n\nhttps://github.com/run-llama/liteparse\n\nX 원문\n\nhttps://x.com/jerryjliu0/status/2126397093938172092",
+      "sources": [
+        {
+          "url": "https://x.com/jerryjliu0/status/2126397093938172092",
+          "title": "X 글: 아니 PDF를 이렇게 읽네",
+          "published_at": "2026-11-27T19:25:48+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        },
+        {
+          "url": "https://github.com/run-llama/liteparse",
+          "title": "LiteParse 공식 README",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-1.jpg",
+          "alt": "PDF 표와 문자를 읽는 OCR 모델 소개 화면",
+          "credit": "PDF 표와 문자를 읽는 OCR 모델 소개 화면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/jerryjliu0/status/2126397093938172092",
+          "sha256": "18b83589756e1ea8e7ca42ce9ba770ef8e07934ca74fac21f5b84027ea50afe1"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 436 · 와 글 고치는 순서가 다르네",
+      "type": "ai",
+      "target": "온라인 판매자",
+      "fmt": "글 다듬기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 글 고치는 순서가 다르네\n\n제미나이한테 글을\n한 번에 고치라 안 함.\n사실 확인과 문장 수정을\n두 번으로 나눠 시킴.\n\n아래에 이어서.",
+      "replies": [
+        "이렇게 두 번으로 나눠 적어봐.\n\n첫 답변은 고치지 말고\n금지 표현과 반복 문장과\n확인할 사실만 표시해줘.\n\n다음 답변에서는\n표시한 문장만 다시 써줘.\n가격과 상품명은 그대로 둬."
+      ],
+      "link_comment": "두 번 고치는 방법\n\nhttps://x.com/EXM7777/status/2126375264297083076",
+      "sources": [
+        {
+          "url": "https://x.com/EXM7777/status/2126375264297083076",
+          "title": "X 글: 와 글 고치는 순서가 다르네",
+          "published_at": "2026-11-27T17:59:03+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-2.jpg",
+          "alt": "제미나이 글쓰기 스킬의 두 단계 설명 화면",
+          "credit": "제미나이 글쓰기 스킬의 두 단계 설명 화면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/EXM7777/status/2126375264297083076",
+          "sha256": "c2c4c5ccf1aa65f493deb553460af3de7e55ec50dfc37785869180066cff4528"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 437 · 와 마케팅 일이 32개로 쪼개짐",
+      "type": "marketing",
+      "target": "1인 사업자",
+      "fmt": "마케팅 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 마케팅 일이 32개로 쪼개짐\n\nAI한테 붙이는\n무료 마케팅 스킬 32개가\n한 묶음으로 공개됐음.\n\n아래에 이어서.",
+      "replies": [
+        "브랜드 말투 정리와\n고객 조사부터 나뉘어 있음.\n\n검색 노출 점검과 광고 문구\n메일과 랜딩 페이지 작업도\n각 스킬로 따로 고를 수 있음.\n\n전부 넣기 전에\n지금 막힌 일 하나만 골라\n파일 내용을 먼저 확인하셈."
+      ],
+      "link_comment": "무료 스킬과 설치 명령\n\nhttps://github.com/boringmarketer/boring-marketing-skills\n\nX 원문\n\nhttps://x.com/RoundtableSpace/status/2126462323091239279",
+      "sources": [
+        {
+          "url": "https://x.com/RoundtableSpace/status/2126462323091239279",
+          "title": "X 글: 와 마케팅 일이 32개로 쪼개짐",
+          "published_at": "2026-11-27T23:45:00+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        },
+        {
+          "url": "https://github.com/boringmarketer/boring-marketing-skills",
+          "title": "마케팅 스킬 공식 README",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-3.jpg",
+          "alt": "무료 마케팅 스킬 32개 목록 화면",
+          "credit": "무료 마케팅 스킬 32개 목록 화면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/RoundtableSpace/status/2126462323091239279",
+          "sha256": "237f5fb802432991bc86cfff1705d75f6282ba28ca6c2b5816f87d9107ac8536"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 438 · 오 슬라이드부터 고르면 안 됨",
+      "type": "evergreen",
+      "target": "직장인",
+      "fmt": "발표 자료",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 슬라이드부터 고르면 안 됨\n\n발표 자료 만들 때\n예쁜 모양부터 찾지 말고\n이 장의 역할부터 고르라는\n구성표가 올라왔음.\n\n아래에 이어서.",
+      "replies": [
+        "한 문장만 강조할 장인지\n두 안을 비교할 장인지\n순서를 설명할 장인지 고름.\n\n그다음 역할에 맞는 틀을\nAI한테 지정하는 방식임.\n\n매출 보고라면\n숫자 하나는 강조형으로\n전월 비교는 비교형으로 두셈."
+      ],
+      "link_comment": "슬라이드 구성표\n\nhttps://x.com/kawai_design/status/2126287413051900028",
+      "sources": [
+        {
+          "url": "https://x.com/kawai_design/status/2126287413051900028",
+          "title": "X 글: 오 슬라이드부터 고르면 안 됨",
+          "published_at": "2026-11-27T12:09:58+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-4.jpg",
+          "alt": "역할별 슬라이드 여섯 종류와 완성 예시",
+          "credit": "역할별 슬라이드 여섯 종류와 완성 예시 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/kawai_design/status/2126287413051900028",
+          "sha256": "fd125d531928f60e74f9336fc54e9476961fcdd6866b5c8f81c8c08b82ed4472"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 439 · ㅋㅋ 캔바를 안 열고 끝냈네",
+      "type": "ai",
+      "target": "자영업자",
+      "fmt": "발표 자동화",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋ 캔바를 안 열고 끝냈네\n\n캔바 화면을 안 열고\n말로만 지시해서\n소개 슬라이드 12장을\n만든 사례가 나왔음.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 뉴스레터 소개용이라고\n목적과 장수를 적음.\n\n글과 사진을 넣은 뒤\n캔바 파일로 만들라고 시키고\n완성본만 열어 고치는 방식임.\n\n가게 소개 자료라면\n메뉴와 가격은 원문 그대로라고\n조건을 꼭 붙여야 함."
+      ],
+      "link_comment": "캔바 제작 과정\n\nhttps://x.com/tetumemo/status/2126151477555290118",
+      "sources": [
+        {
+          "url": "https://x.com/tetumemo/status/2126151477555290118",
+          "title": "X 글: ㅋㅋ 캔바를 안 열고 끝냈네",
+          "published_at": "2026-11-27T03:09:48+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-5.jpg",
+          "alt": "캔바 MCP로 만든 12장 슬라이드 실제 화면",
+          "credit": "캔바 MCP로 만든 12장 슬라이드 실제 화면 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/tetumemo/status/2126151477555290118",
+          "sha256": "8407af65c08874460ad88079b85d1f63b7687d2bc9197c307fea6b6badcdefa6"
+        }
+      ],
+      "supplemental": true
+    },
+    {
+      "date": "2026-11-29",
+      "title": "컨텐츠 440 · 와 짧은 대답도 알아듣네",
+      "type": "evergreen",
+      "target": "상담 많은 사장님",
+      "fmt": "회의 기록",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 짧은 대답도 알아듣네\n\n회의 녹음에서\n응 같은 짧은 말은 놓치고\n잡음을 말로 적는 문제를\nDeNA 음성 AI가 줄였음.\n\n아래에 이어서.",
+      "replies": [
+        "DeNA가 공개한\n일본어 음성 인식 모델임.\n짧은 맞장구와 잡음을\n구분하는 데 초점을 뒀다고 함.\n\n상담 녹취에 붙일 땐\n상품명과 사람 이름이\n제대로 적히는지 먼저 보고\n원본 녹음도 같이 남겨야 함."
+      ],
+      "link_comment": "공개 모델과 설명\n\nhttps://huggingface.co/dena-ai/models\n\nX 원문\n\nhttps://x.com/tetumemo/status/2126126370648653960",
+      "sources": [
+        {
+          "url": "https://x.com/tetumemo/status/2126126370648653960",
+          "title": "X 글: 와 짧은 대답도 알아듣네",
+          "published_at": "2026-11-27T01:30:02+00:00",
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        },
+        {
+          "url": "https://huggingface.co/dena-ai/models",
+          "title": "DeNA 공개 음성 모델",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:00:00+09:00",
+          "verified_at": "2026-11-28T12:00:00+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/easy-news-20261129-6.jpg",
+          "alt": "짧은 맞장구와 잡음을 구분하는 음성 모델 설명",
+          "credit": "짧은 맞장구와 잡음을 구분하는 음성 모델 설명 · X 원문 참고 화면, 파트너의 직접 실행 결과 아님",
+          "source_url": "https://x.com/tetumemo/status/2126126370648653960",
+          "sha256": "1fe2b28d056c35e785e77188a2da6348269b731d150f7090b033a6adc401e4bf"
+        }
+      ],
+      "supplemental": true
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
