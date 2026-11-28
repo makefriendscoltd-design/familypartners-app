@@ -272,6 +272,10 @@ def precheck(pack, posts):
     imp = sum(is_imperative_hook(p['body']) for p in posts)
     if imp > EASY.get('max_imperative_hooks', 1):
         errs.append(f'"~마셈/~지 마" 명령형 첫 줄 {imp}개 (하루 최대 {EASY.get("max_imperative_hooks", 1)}개) — 결과·손해·대상 지정·"~하는 법"·"이거 보셈"으로')
+    if pack.get('day', '') >= REACTION_FORMAT_FROM:
+        news = [p['body'].split('\n\n')[1:2] for p in posts]
+        if all(parts and '사장님이' in parts[0] for parts in news):
+            errs.append('여섯 편 모두 같은 독자 호칭으로 소개함. 각 원문의 도구, 결과나 입력 장면에서 시작해 다시 작성')
     if pack.get('day','') < REACTION_FORMAT_FROM:
         questions = sum(first_paragraph(p['body']).endswith('?') for p in posts)
         if questions > 1:

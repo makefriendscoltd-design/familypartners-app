@@ -41,7 +41,7 @@ must all differ. The ai post must name its real tool.
 ## Benchmark the source post closely (2026-11-15 user request)
 The main image is now the source X post's own attached image(s) (`media` in the
 source pack). So the post must follow that source post, not drift from it:
-- In the news paragraph, keep the source's concrete result and who it is for.
+- In the news paragraph, show the source's concrete result. The task or example can show who it helps.
 - Replies: follow the source's own order of steps/items. Keep its tool names,
   menu names, numbers and example prompts (translated to Korean if needed).
   Do not swap in generic steps the source does not have.
@@ -52,6 +52,7 @@ source pack). So the post must follow that source post, not drift from it:
 ## Voice and thread structure
 첫 문단은 소식을 보고 터진 감정 한 줄이다. “와 이거 대박이네 ㄷㄷ”, “ㅋㅋㅋ 이거 미쳤다”, “아니 이게 된다고?”처럼 입 밖에 낼 말로 쓰고 한 줄 비운다. 감정과 설명을 한 줄에 합치지 않는다.
 둘째 문단은 신기한 지점을 바로 보여준다. 무엇을 넣으면 화면에서 어떤 일이 벌어지는지 담백하게 쓰고, 세부 설명과 입력 예시는 댓글로 보낸다. 직접 써봤다는 경험을 꾸며내지 않는다.
+글 여섯 편을 나란히 읽는다. 독자는 이미 정해져 있다. “○○ 하는 사장님이”로 소개를 반복하지 말고 문서 한 장, 영상 한 컷, 그대로 넣을 한마디처럼 글마다 다른 장면에서 시작한다. “화면임”을 되풀이하거나 영문 단위의 큰 숫자만으로 감탄하지 않는다.
 다시 한 줄 비우고 셋째 문단은 “아래에 이어서.”로 끝낸다. 본문 이미지는 글에서 말한 결과, 동작, 메뉴 또는 예시를 실제로 보여줘야 한다. 글감마다 이미지와 문장을 대조한다.
 replies: 짧은 소식은 설명 댓글 하나로 끝낸다. 복사할 질문과 연결 조건처럼 내용이 다르면 둘로 나눈다.
 복잡한 경우만 실제로 필요한 만큼 더 쓴다. 번호·소제목은 순서나 목록이 있을 때만 쓴다. 링크 댓글은 별도다.
