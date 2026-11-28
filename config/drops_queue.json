@@ -9662,6 +9662,235 @@
           "sha256": "e92268f9a7a968b5e3b3ec6d7ed8d895163867db47c5fffc1465acbbb808a9ba"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 447 · 영상 제작 도구가 한 줄로 이어짐",
+      "type": "ai",
+      "target": "브랜드 영상 만드는 대표",
+      "fmt": "제작 도구 묶기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐, 영상 한 편이 조립되네\n\n클로드에 붙이는 도구부터\n대본과 움직임, 음악, 출력까지\n각자 맡는 오픈소스 18개를\n한 제작 흐름으로 묶은 사례임.\n\n아래에 이어서.",
+      "replies": [
+        "전부 한꺼번에 쓸 필요는 없음.\n\n먼저 huashu-motion으로\n짧은 출시 영상을 잡고,\nHyperFrames나\nRemotion으로 장면을 고친 뒤\nFFmpeg로 MP4를 뽑는 식임.\n\n처음엔 세 도구만 이어봐."
+      ],
+      "link_comment": "영상 제작 도구 원문\n\nhttps://github.com/alchaincyf/huashu-motion",
+      "sources": [
+        {
+          "url": "https://x.com/flxrnc/status/2124231511499026436",
+          "title": "X 글: 클로드에 붙이는 도구부터 대본과 움직임, 음악, 출력까지 각자 맡는 오픈소스 18개를 한 제작 흐름으로 묶은",
+          "published_at": "2026-11-21T20:00:33+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        },
+        {
+          "url": "https://github.com/alchaincyf/huashu-motion",
+          "title": "GitHub - alchaincyf/huashu-motion: 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — ",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-1.jpg",
+          "alt": "@flxrnc X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@flxrnc X 원글 이미지",
+          "source_url": "https://x.com/flxrnc/status/2124231511499026436",
+          "sha256": "cba08d402a8c79ea86c8e65cc27da1148b901d696ad06434a39589b169f7ae7e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 448 · 눌리는 유리 화면이 공개됨",
+      "type": "marketing",
+      "target": "예약 화면 고치는 사장님",
+      "fmt": "화면 질감 비교",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와, 유리창이 진짜 눌리네\n\n버튼 위에 유리 한 장을 얹은 듯한\nLiquid Glass 화면이\n공개됨.\n키보드와 입력칸도 작동하고\n소스까지 열려 있음.\n\n아래에 이어서.",
+      "replies": [
+        "예쁜 효과보다 먼저 볼 건\n손님이 실제로 누를 수 있냐는 거임.\n\n데모에서 Tab 키로 이동하고\n입력칸에 글을 적어봐.\n초점 표시와 버튼 눌림이\n질감 뒤에서도 보이면 됨."
+      ],
+      "link_comment": "Liquid Glass 데모\n\nhttps://liquid-glass-interface.pages.dev/",
+      "sources": [
+        {
+          "url": "https://x.com/bilalgursen777/status/2124806474492723244",
+          "title": "X 글: 버튼 위에 유리 한 장을 얹은 듯한 Liquid Glass 화면이 공개됨.",
+          "published_at": "2026-11-23T10:05:15+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        },
+        {
+          "url": "https://liquid-glass-interface.pages.dev/",
+          "title": "Liquid Glass UI",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-2.jpg",
+          "alt": "@bilalgursen777 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bilalgursen777 X 원글 이미지",
+          "source_url": "https://x.com/bilalgursen777/status/2124806474492723244",
+          "sha256": "a98f4b0e30f9ac344c00c7c973c47ff67125b44ce0d7888ad0fa24733a9ed0ec"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 449 · 영상을 프롬프트로 역분석함",
+      "type": "evergreen",
+      "target": "레퍼런스 영상 있는 대표",
+      "fmt": "영상 역분석",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아, 이 장면을 말로 풀어주네\n\n마음에 드는 영상을 올리면\n카메라와 조명, 움직임을 나눠서\n새 영상용 프롬프트로 바꾸는\n긴 입력문이 공유됨.\n\n아래에 이어서.",
+      "replies": [
+        "영상만 넣고 비슷하게 해달라면\n중요한 움직임이 빠지기 쉬움.\n\n먼저 장면 길이와 화면 비율,\n카메라 이동, 피사체 동작,\n조명 변화를 따로 뽑아달라고 해.\n그다음 내 상품만 바꿔 넣으면 됨."
+      ],
+      "link_comment": "영상 역분석 프롬프트\n\nhttps://x.com/abs_crea8or/status/2124454798187471059",
+      "sources": [
+        {
+          "url": "https://x.com/abs_crea8or/status/2124454798187471059",
+          "title": "X 글: 마음에 드는 영상을 올리면 카메라와 조명, 움직임을 나눠서 새 영상용 프롬프트로 바꾸는 긴 입력문이 공유됨.",
+          "published_at": "2026-11-22T10:47:49+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-3.png",
+          "alt": "메이크패밀리 제작 프롬프트 정리 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "메이크패밀리 제작 프롬프트 정리 이미지",
+          "source_url": "https://x.com/abs_crea8or/status/2124454798187471059",
+          "sha256": "bd6d54e375b3033cb0d6e62c9d0f6038c8a38eb60055c4a580e16a9c2255f709"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 450 · 한 번 입력해 3D 자동차를 만듦",
+      "type": "evergreen",
+      "target": "제품 시안 만드는 사람",
+      "fmt": "3D 제작 과정",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "잠깐, 차 한 대가 통째로 나옴\n\nGemini Neon에\n한 번 입력해서\nBlender 안에서\n닛산 GT-R을 만들고\n최종 렌더까지 뽑은 사례임.\n긴 입력문도 같이 공개함.\n\n아래에 이어서.",
+      "replies": [
+        "한 번에 됐다는 말보다\n입력문 안의 순서를 보는 게 좋음.\n\n먼저 차체 비율과 재질을 정하고\n카메라 각도, 조명, 배경을 붙인 뒤\n마지막 출력 크기를 적는 구조임.\n내 제품이면 이 다섯 칸만 바꿔봐."
+      ],
+      "link_comment": "3D 제작 입력문\n\nhttps://gist.github.com/oktavian3/806bc7084f2b0f80c11754de766119f1",
+      "sources": [
+        {
+          "url": "https://x.com/satyaXBT/status/2125526154962465132",
+          "title": "X 글: Gemini Neon에 한 번 입력해서 Blender 안에서 닛산 GT-R을 만들고 최종 렌더까지 뽑은 사례",
+          "published_at": "2026-11-25T09:45:00+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        },
+        {
+          "url": "https://gist.github.com/oktavian3/806bc7084f2b0f80c11754de766119f1",
+          "title": "gist:806bc7084f2b0f80c11754de766119f1",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-4.jpg",
+          "alt": "@satyaXBT X 원글 영상의 닛산 GT-R 장면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@satyaXBT X 원글 영상의 닛산 GT-R 장면",
+          "source_url": "https://x.com/satyaXBT/status/2125526154962465132",
+          "sha256": "f58fe0433be78162164c172766323292edc230f40803b6c38514f4e4cd648651"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 451 · AI에게 디자인 감각을 가르침",
+      "type": "evergreen",
+      "target": "AI 디자인 맡기는 대표",
+      "fmt": "디자인 검수 기준",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "오, AI한테 미감도 가르치네\n\n로고와 화면, 영상 만들 때 쓰는\n디자인 오픈소스 12개를\n한 목록으로 묶은 글이 올라옴.\nTaste Skill부터 시작함.\n\n아래에 이어서.",
+      "replies": [
+        "로고를 먼저 만들 거면\nTaste Skill로 방향을 잡고\nLogo Design으로\nSVG를 뽑아봐.\n\n그다음 unslop으로\n간격과 글자 크기를 다시 보게 해.\n색만 바꾸는 수정은 빼달라고\n처음부터 적는 게 포인트임."
+      ],
+      "link_comment": "디자인 도구 목록\n\nhttps://github.com/Leonxlnx/taste-skill",
+      "sources": [
+        {
+          "url": "https://x.com/woodxbt/status/2123035529121857982",
+          "title": "X 글: 로고와 화면, 영상 만들 때 쓰는 디자인 오픈소스 12개를 한 목록으로 묶은 글이 올라옴.",
+          "published_at": "2026-11-18T12:48:08+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        },
+        {
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "title": "GitHub - Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-5.jpg",
+          "alt": "@woodxbt X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@woodxbt X 원글 이미지",
+          "source_url": "https://x.com/woodxbt/status/2123035529121857982",
+          "sha256": "208f6cc2668e1c0bf739a6114e070ca7cd38b65d7ff99517d0eb3b7e60313e09"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "컨텐츠 452 · 반복 광고 편집을 한 흐름으로 묶음",
+      "type": "evergreen",
+      "target": "광고 여러 개 만드는 사장님",
+      "fmt": "반복 편집 줄이기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아, 광고 열 개를 또 손으로?\n\n상품 사진으로 이미지와 영상을 만들고\n자막, 음성 정리, 음악 넣기를\n한 편집 흐름으로 묶은 사례임.\n반복 광고용 과정임.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 상품 사진으로\n여러 장면을 만든 뒤\nCapCut 타임라인에 모아 넣음.\n\n그다음 음성 클립을 골라\n군더더기 제거와 자막, 음악을 맡기고\n마지막엔 타이밍과 음량을\n직접 확인한 뒤 내보내는 순서임."
+      ],
+      "link_comment": "반복 광고 편집 흐름\n\nhttps://dreamina.capcut.com/ai-tool/marketing-studio/",
+      "sources": [
+        {
+          "url": "https://x.com/ApexAIHighlight/status/2121479528853946716",
+          "title": "X 글: 상품 사진으로 이미지와 영상을 만들고 자막, 음성 정리, 음악 넣기를 한 편집 흐름으로 묶은 사례임.",
+          "published_at": "2026-11-14T05:45:09+00:00",
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        },
+        {
+          "url": "https://dreamina.capcut.com/ai-tool/marketing-studio/",
+          "title": "Dreamina: All-in-One AI Video & Image Generator",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:09:48.367944+09:00",
+          "verified_at": "2026-11-28T12:24:11+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261201-6.jpg",
+          "alt": "@ApexAIHighlight X 원글 영상의 광고 편집 타임라인 장면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ApexAIHighlight X 원글 영상의 광고 편집 타임라인 장면",
+          "source_url": "https://x.com/ApexAIHighlight/status/2121479528853946716",
+          "sha256": "2278e82b4804460f11a8bb7c644b76ec7c623e6e6c0f5c523128ed03e445f25f"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
