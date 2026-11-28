@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from deploy.check_drop_authoring import copy_text, digest, review_one  # noqa: E402
-from deploy.lint_drops import reaction_layout_errors
+from deploy.lint_drops import REACTION_FORMAT_FROM, reaction_layout_errors
 from deploy.easy_news_collect import collect  # noqa: E402
 
 CFG = json.loads((ROOT / 'config/drop_maintenance.json').read_text())
@@ -165,7 +165,7 @@ def is_imperative_hook(body):
     return bool(IMPERATIVE_NOT.search(' '.join(first_paragraph(body).split('\n')).rstrip()))
 
 
-def text_errors(i, p):
+def text_errors(i, p, day):
     """Mechanical brief rules that lint_drops does not cover."""
     errs = []
     label = f'post {i + 1}'
@@ -188,7 +188,10 @@ def text_errors(i, p):
     body_lines = [l for l in p['body'].split('\n') if l.strip()]
     if len(body_lines) > EASY['max_body_lines'] or len(''.join(body_lines)) > EASY['max_body_chars']:
         errs.append(f"{label}: 본문은 {EASY['max_body_lines']}줄·{EASY['max_body_chars']}자 이내")
-    errs.extend(f'{label}: {error}' for error in reaction_layout_errors(p['body']))
+    if day >= REACTION_FORMAT_FROM:
+        errs.extend(f'{label}: {error}' for error in reaction_layout_errors(p['body']))
+    elif len(first_paragraph(p['body']).splitlines()) > 3:
+        errs.append(f'{label}: 첫 장면 뒤 빈 줄 필요')
 
     if '댓글에 둠' in p['body']:
         errs.append(f'{label}: 본문에 "댓글에 둠" 금지 — "댓글에 이어서 정리함" 또는 "댓글에 이어서"로 쓸 것')
@@ -248,7 +251,7 @@ def precheck(pack, posts):
             errs.append(f'post {i + 1}: 바깥 링크 없는 소재는 이미지 카드(card_title/card_sub/card_rows 3~6개) 필요')
         if p['original_read'] is not True or p['six_checks_passed'] is not True:
             errs.append(f'post {i + 1}: original_read/six_checks_passed 가 true 가 아님')
-        errs += text_errors(i, p)
+        errs += text_errors(i, p, pack.get('day', ''))
     types = [p['type'] for p in posts]
     reg = EASY['regular_types']
     if sorted(types[:len(reg)]) != sorted(reg) or any(t != 'evergreen' for t in types[len(reg):]):
@@ -269,6 +272,10 @@ def precheck(pack, posts):
     imp = sum(is_imperative_hook(p['body']) for p in posts)
     if imp > EASY.get('max_imperative_hooks', 1):
         errs.append(f'"~마셈/~지 마" 명령형 첫 줄 {imp}개 (하루 최대 {EASY.get("max_imperative_hooks", 1)}개) — 결과·손해·대상 지정·"~하는 법"·"이거 보셈"으로')
+    if pack.get('day','') < REACTION_FORMAT_FROM:
+        questions = sum(first_paragraph(p['body']).endswith('?') for p in posts)
+        if questions > 1:
+            errs.append(f'질문형 첫 줄 {questions}개 (하루 최대 1개)')
     return errs
 
 
@@ -383,8 +390,10 @@ def link_comment(intro, url):
 
 def make_row(day, number, p, s, image, collected_at, verified_at, supplemental):
     """Schema post -> queue row, same shape as the 2026-11-10~13 easy_news rows."""
-    news = ' '.join(p['body'].split('\n\n')[1].splitlines())
-    hook = re.split(r'(?<=[.!?])\s', news, maxsplit=1)[0][:60]
+    hook = ' '.join(first_paragraph(p['body']).splitlines())
+    if day >= REACTION_FORMAT_FROM:
+        news = ' '.join(p['body'].split('\n\n')[1].splitlines())
+        hook = re.split(r'(?<=[.!?])\s', news, maxsplit=1)[0][:60]
     ext = s.get('external')
     sources = [{'url': s['url'], 'title': 'X 글: ' + hook[:60], 'published_at': s['published_at'],
                 'collected_at': collected_at, 'verified_at': verified_at}]
