@@ -306,13 +306,18 @@ def render_images(w, jobs):
 def original_media(urls, out):
     """원글(X)에 붙은 이미지를 받아 한 장으로 저장한다. 2~4장이면 원글처럼 격자로 붙인다."""
     import io, urllib.request
-    from PIL import Image, ImageOps
+    from PIL import Image, ImageOps, ImageStat
     ims = []
     for u in urls[:4]:
         try:
             req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
             with urllib.request.urlopen(req, timeout=30) as r:
-                ims.append(Image.open(io.BytesIO(r.read())).convert('RGB'))
+                frame = Image.open(io.BytesIO(r.read())).convert('RGB')
+                if 'video_thumb/' in u:
+                    preview = frame.convert('L').resize((64, 64))
+                    if ImageStat.Stat(preview).stddev[0] < 3:
+                        continue  # Fade-in or blank poster: use the source-page fallback.
+                ims.append(frame)
         except Exception:  # noqa: BLE001 — 못 받은 장은 빼고, 다 실패하면 기존 캡처/카드로 간다
             continue
     ims = [im for im in ims if min(im.size) >= 300]
