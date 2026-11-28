@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from deploy.check_drop_authoring import copy_text, digest, review_one  # noqa: E402
+from deploy.lint_drops import reaction_layout_errors
 from deploy.easy_news_collect import collect  # noqa: E402
 
 CFG = json.loads((ROOT / 'config/drop_maintenance.json').read_text())
@@ -64,7 +65,7 @@ def anchor_map(text, prefix, limit=400, skip=('URL:', 'datetime:', 'URL Source:'
 # ---------------------------------------------------------------- source pack
 def is_compliant_example(r):
     body_lines = [l for l in r.get('body', '').split('\n') if l.strip()]
-    if not body_lines or '댓글에 둠' in r.get('body', ''):
+    if reaction_layout_errors(r.get('body', '')):
         return False
     return (len(body_lines) <= EASY['max_body_lines']
             and len(''.join(body_lines)) <= EASY['max_body_chars']
@@ -146,10 +147,6 @@ def first_paragraph(body):
     return body.strip().split('\n\n', 1)[0].strip()
 
 
-def is_question(body):
-    return first_paragraph(body).rstrip().endswith('?')
-
-
 IMPERATIVE_NOT = re.compile(r'(마셈|마세요|마라|지 마|지마|말 것|말기)[.!]?$')
 
 
@@ -180,8 +177,7 @@ def text_errors(i, p):
     body_lines = [l for l in p['body'].split('\n') if l.strip()]
     if len(body_lines) > EASY['max_body_lines'] or len(''.join(body_lines)) > EASY['max_body_chars']:
         errs.append(f"{label}: 본문은 {EASY['max_body_lines']}줄·{EASY['max_body_chars']}자 이내")
-    if len(first_paragraph(p['body']).split('\n')) > 3:
-        errs.append(f'{label}: 첫 장면 뒤에 빈 줄을 두고 설명을 이어 쓸 것')
+    errs.extend(f'{label}: {error}' for error in reaction_layout_errors(p['body']))
 
     if '댓글에 둠' in p['body']:
         errs.append(f'{label}: 본문에 "댓글에 둠" 금지 — "댓글에 이어서 정리함" 또는 "댓글에 이어서"로 쓸 것')
@@ -244,9 +240,6 @@ def precheck(pack, posts):
     imp = sum(is_imperative_hook(p['body']) for p in posts)
     if imp > EASY.get('max_imperative_hooks', 1):
         errs.append(f'"~마셈/~지 마" 명령형 첫 줄 {imp}개 (하루 최대 {EASY.get("max_imperative_hooks", 1)}개) — 결과·손해·대상 지정·"~하는 법"·"이거 보셈"으로')
-    q = sum(is_question(p['body']) for p in posts)
-    if q > 1:
-        errs.append(f'질문형 첫 줄 {q}개 (하루 최대 1개)')
     return errs
 
 
@@ -315,7 +308,8 @@ def link_comment(intro, url):
 
 def make_row(day, number, p, s, image, collected_at, verified_at, supplemental):
     """Schema post -> queue row, same shape as the 2026-11-10~13 easy_news rows."""
-    hook = ' '.join(first_paragraph(p['body']).split('\n'))
+    news = ' '.join(p['body'].split('\n\n')[1].splitlines())
+    hook = re.split(r'(?<=[.!?])\s', news, maxsplit=1)[0][:60]
     ext = s.get('external')
     sources = [{'url': s['url'], 'title': 'X 글: ' + hook[:60], 'published_at': s['published_at'],
                 'collected_at': collected_at, 'verified_at': verified_at}]

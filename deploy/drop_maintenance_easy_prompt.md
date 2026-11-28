@@ -37,10 +37,9 @@ posts 5-6 are type evergreen. Within posts 1-4, `target` (구체적인 독자) a
 must all differ. The ai post must name its real tool.
 
 ## Voice and thread structure
-첫 화면에서 무슨 얘기인지 알게 쓴다. “와” 같은 감탄이 나오면 바로 옆에 실제로 놀랄 장면이나 결과가 있어야 한다.
-“이거 써보고 진짜 감탄했음”처럼 누구 경험인지 알 수 없는 후기는 쓰지 않는다.
-독자가 평소 쓰는 말로 풀어 쓴다. “반응을 수집한다”보다 “사람들이 댓글로 무슨 얘길 했는지 모아줌”처럼 쓴다.
-본문은 후킹, 사례나 쓸모, 이어 읽을 이유까지 담는다. 댓글을 예고할 땐 “뭐라고 물어보면 되는지 댓글에 이어서”처럼 실제 내용에 맞춘다.
+첫 문단은 소식을 보고 터진 감정 한 줄이다. “와 이거 대박이네 ㄷㄷ”, “ㅋㅋㅋ 이거 미쳤다”, “아니 이게 된다고?”처럼 입 밖에 낼 말로 쓰고 한 줄 비운다. 감정과 설명을 한 줄에 합치지 않는다.
+둘째 문단은 신기한 지점을 바로 보여준다. 무엇을 넣으면 화면에서 어떤 일이 벌어지는지 담백하게 쓰고, 세부 설명과 입력 예시는 댓글로 보낸다. 직접 써봤다는 경험을 꾸며내지 않는다.
+다시 한 줄 비우고 셋째 문단은 “아래에 이어서.”로 끝낸다. 본문 이미지는 글에서 말한 결과, 동작, 메뉴 또는 예시를 실제로 보여줘야 한다. 글감마다 이미지와 문장을 대조한다.
 replies: 짧은 소식은 설명 댓글 하나로 끝낸다. 복사할 질문과 연결 조건처럼 내용이 다르면 둘로 나눈다.
 복잡한 경우만 실제로 필요한 만큼 더 쓴다. 번호·소제목은 순서나 목록이 있을 때만 쓴다. 링크 댓글은 별도다.
 실제 결과와 따라 해 볼 입력 예시를 구분한다. 예시로 지어낸 사용자 반응이나 숫자를 관찰 결과처럼 쓰지 않는다.
@@ -60,9 +59,7 @@ link_intro: one short line (20자 이하, no URL) introducing the original link,
 - Follow the configured body limits supplied in the run request.
   Each reply max 500 characters.
 - No URLs or domains anywhere in body, replies or link_intro.
-- First line: result, loss, target call-out, "~하는 법", "이거 보셈" style. Never start
-  with a source person's name or platform ("X에서", "레딧의"), never end it with
-  소개함/공개했음/올렸음. At most ONE of the six first lines may be a question (ends "?").
+- A surprised question can be the opening reaction. Vary the reaction across posts.
 - No source-person or reaction intros anywhere: no "X에서 OO라는 분이", "라는 계정",
   "좋아요 N만", "조회수", "소개해서 퍼졌". State the method directly; the source lives
   only in the link comment.

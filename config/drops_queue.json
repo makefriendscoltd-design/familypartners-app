@@ -8983,9 +8983,9 @@
       "fmt": "사진 프롬프트",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "바다에 뜬 빨간 문이 두 개임.\n\n위는 사진, 아래는 그림인데\n뒤에 보이는 산까지 쏙 닮았음.\n가게 사진으로 해보고 싶으면\n챗GPT에 사진 한 장 넣고\n이렇게 부탁하면 됨.",
+      "body": "와 이거 액자로 걸고 싶다 ㄷㄷ\n\n위는 바다에서 찍은 사진이고\n아래는 옛날 여행 포스터 같음.\n챗GPT에 사진 한 장 주고\n위엔 원본을 그대로 두고\n아래만 그림으로 바꿔달란 거임.\n\n아래에 이어서.",
       "replies": [
-        "“세로 2:3으로 반 갈라줘.\n위에는 원본 사진을 넣고\n아래엔 같은 장면을 그려줘.\n물건 위치랑 각도는 그대로 두고\n큰 색종이를 오려 붙인 것처럼.\n베이지랑 먹색을 주로 쓰고\n종이에 잉크가 살짝 바랜 느낌.”\n\n가게 사진이라면 간판 자리가\n위아래 같은지 보면 됨."
+        "사진 한 장 올리고 이렇게 적어봐.\n\n“세로 2:3 포스터로 만들어줘.\n위쪽 절반엔 원본 사진을 두고\n아래엔 같은 풍경을 그려줘.\n물건 위치랑 보는 각도는 그대로.\n큰 색종이를 오려 붙인 느낌에\n종이랑 잉크는 살짝 바랜 것처럼.”\n\n가게 사진으로 할 땐\n간판이랑 창문이 위아래 같은 자리에\n남아 있는지 보면 됨."
       ],
       "link_comment": "영문 프롬프트와 사진\n\nhttps://x.com/Taaruk_/status/2124358326486269975",
       "sources": [
@@ -9015,9 +9015,9 @@
       "fmt": "영상 연출 예시",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "카메라야, 고개만 돌리라고.\n\nAI로 릴스 만들 때\n카메라 움직임을 말로 쓰기\n애매하면 이거 한번 보셈.\n맘에 드는 장면을 눈으로 고르면\n거기 쓴 프롬프트도 같이 나옴.",
+      "body": "ㅋㅋㅋ 이거 미쳤다\n\n촬영도 AI로 여기까지 되네.\n카메라가 천천히 옆을 훑는 컷도,\n휙 돌아서 딱 멈추는 컷도\n프롬프트 몇 줄이면 됨.\n맘에 드는 컷을 고르면\n거기 쓴 프롬프트도 볼 수 있음.\n\n아래에 이어서.",
       "replies": [
-        "카운터에서 옆 진열대까지\n쓱 훑고 싶으면\n‘Pan right’를 열어보셈.\n\n“카메라는 한자리에 두고\n오른쪽으로 천천히 돌려줘.\n수평을 유지하다가\n진열대가 보이면 멈춰.”\n\n반대로 휙 돌려서 딱 멈추는\n장면은 Whip pan right.\n둘 다 예시 영상으로 볼 수 있음."
+        "카운터에서 옆 진열대까지\n쓱 훑으려면 Pan right.\n\n“카메라는 한자리에 두고\n오른쪽으로 천천히 돌려줘.\n수평은 그대로, 진열대에서 멈춰.”\n\n같은 오른쪽이라도 휙 돌릴 땐\nWhip pan right를 골라봐.\n둘을 연달아 보면 차이가 바로 보임."
       ],
       "link_comment": "카메라 움직임 골라보기\n\nhttps://opendirector.co/learn/camera-movements-for-ai-video-prompts/",
       "sources": [
@@ -9038,11 +9038,11 @@
       ],
       "main_images": [
         {
-          "src": "/thread-img/fp-easy-20261128-2.png",
-          "alt": "OpenDirector 카메라 움직임 예시 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
-          "credit": "OpenDirector 카메라 움직임 예시 원문 화면",
-          "source_url": "https://opendirector.co/learn/camera-movements-for-ai-video-prompts/",
-          "sha256": "c8b5e970383004fa89984181a2bb398550dcf7457e0a294506463573923a8e36"
+          "src": "/thread-img/fp-20261128-430-pan.jpg",
+          "alt": "OpenDirector의 Pan right 예시 영상에서 뽑은 연속 세 장면",
+          "credit": "OpenDirector의 Pan right 예시 영상에서 뽑은 연속 세 장면",
+          "source_url": "https://storage.googleapis.com/surgegrowth-media/browser/videos/3c345097/camlib-02-pan-right-hq.mp4",
+          "sha256": "e0f1feba2ee96c4be3cc9afa3a35b1b083e00f540f589e5a9a4371a68789cb9f"
         }
       ]
     },
@@ -9054,9 +9054,9 @@
       "fmt": "실습실 안내",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "클로드가 EBS에 있었네.\n\n챗GPT랑 제미나이도\n옆에 나란히 있음.\n같은 질문을 던져 보고\n어느 답이 내 말투랑 가까운지\n골라봐도 됨.",
+      "body": "아니 이게 EBS에 있다고?\n\n챗GPT랑 클로드랑 제미나이를\nEBS 실습실에서 골라 쓸 수 있음.\n같은 부탁을 셋한테 해보면\n누가 내 가게 말투에 가깝게 쓰는지\n금방 보일 듯.\n\n아래에 이어서.",
       "replies": [
-        "EBS AI이솦에서 ‘실습’을 열고\n‘AI 실습’으로 들어가면 됨.\n처음엔 본인인증과 동의가 필요함.\n\n비교할 문장은 짧아도 됨.\n“토요일은 가게를 한 시간 늦게\n열어. 문에 붙일 안내 써줘.”\n이걸 그대로 각각 넣어보셈."
+        "EBS AI이솦에서 ‘실습’을 누르고\n‘AI 실습’으로 들어가면 돼.\n처음엔 본인인증이랑 동의가 필요함.\n\n예를 들면 이런 부탁.\n“토요일엔 평소보다 한 시간 늦게\n문 열어. 가게 앞에 붙일 안내문을\n두 줄만 써줘.”\n셋한테 같은 문장으로 물어봐."
       ],
       "link_comment": "EBS AI이솦 실습실\n\nhttps://www.ebsai.co.kr/",
       "sources": [
@@ -9093,9 +9093,9 @@
       "fmt": "광고 문구 고치기",
       "format": "case_thread",
       "editorial_kind": "easy_news",
-      "body": "단골 문자에 웬 ‘귀하’.\n\n클로드 마케팅 플러그인에\n평소 쓰던 글이랑 초안을 주면\n우리 가게 말투랑 다른 데를\n짚어주는 명령이 있음.",
+      "body": "아 이거 진작 알았으면ㅋㅋ\n\n단골한테 보낼 문자를 AI가 쓰면\n가끔 ‘귀하’ 같은 말이 튀어나옴.\n클로드에 평소 보내던 문자도 주고\n이번 초안에서 우리 가게 말투랑\n다른 데만 짚어달라면 됨.\n\n아래에 이어서.",
       "replies": [
-        "마케팅 플러그인을 열고\n이걸 먼저 입력함.\n/brand-review\n\n그다음 평소 보낸 문자랑\n이번에 쓴 초안을 붙여 넣고\n이렇게 부탁하면 됨.\n\n“우린 손님한테 ‘귀하’ 안 써.\n평소보다 딱딱한 데만 짚고\n바꿀 말도 옆에 적어줘.”"
+        "클로드 마케팅 플러그인에서\n이걸 먼저 입력해봐.\n/brand-review\n\n평소 보낸 문자랑 초안을 붙이고\n이렇게 부탁해봐.\n“우린 손님한테 ‘귀하’ 안 써.\n평소보다 딱딱한 데만 짚고\n바꿀 말도 옆에 적어줘.”"
       ],
       "link_comment": "마케팅 플러그인 사용법\n\nhttps://github.com/anthropics/knowledge-work-plugins/tree/main/marketing",
       "sources": [
@@ -9116,11 +9116,11 @@
       ],
       "main_images": [
         {
-          "src": "/thread-img/fp-easy-20261128-4.png",
-          "alt": "Anthropic 마케팅 플러그인 사용법 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
-          "credit": "Anthropic 마케팅 플러그인 사용법 원문 화면",
-          "source_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing",
-          "sha256": "88c8e1210b26fd634905be4c814fa51d76863a09e2573596a1d91dbbff07fe12"
+          "src": "/thread-img/fp-20261128-432-commands.png",
+          "alt": "Anthropic 마케팅 플러그인의 /brand-review 명령과 설명",
+          "credit": "Anthropic 마케팅 플러그인의 /brand-review 명령과 설명",
+          "source_url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing#commands",
+          "sha256": "07511b6ad09a6e65d552ce314c5feda520c749e819015bcc1c080ae816a06875"
         }
       ]
     },
@@ -9133,9 +9133,9 @@
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "비행기 뜨던 날 사진까지 찾음.\n\n옛날 사진을 찾아서\n어디서 가져왔는지 적어두고\n내레이션에 맞춰 화면을 움직임.\n라이트 형제의 첫 비행을 담은\n90초 다큐 제작 예시임.",
+      "body": "와 이걸 사진으로 만들었네 ㄷㄷ\n\n라이트 형제가 처음 날던 날\n찍은 사진으로 만든 90초 다큐임.\n옛 사진이랑 출처는 AI가 찾고\n내레이션에 맞춰 지도를 훑다가\n첫 비행 사진을 딱 보여줌.\n\n아래에 이어서.",
       "replies": [
-        "영상이 어떻게 나올지 보려면\n깃허브에 뜨는 첫 장면부터 보셈.\n만드는 중간에 확인할 게 셋임.\n\n먼저 대본 옆에\n그때 보여줄 장면을 적어둠.\n그다음 화면 분위기를 고르고\n30초짜리 초안을 먼저 봄.\n\n말하는 장면과 사진이 맞는지\n이때 보고 고치면 됨."
+        "깃허브 맨 위에 첫 장면이 나옴.\n그 밑엔 다큐 마지막 화면도 있음.\n\n만들다가 세 번 멈춤.\n처음엔 대사마다 뭘 보여줄지 보고\n그다음엔 화면 분위기를 고름.\n마지막엔 30초짜리 초안으로\n말이랑 사진이 맞는지 확인함."
       ],
       "link_comment": "라이트 형제 다큐 예시\n\nhttps://github.com/Moh4696/cinematic-skill",
       "sources": [
@@ -9173,9 +9173,9 @@
       "format": "case_thread",
       "editorial_kind": "easy_news",
       "supplemental": true,
-      "body": "예쁘게가 대체 어떻게 예쁘게?\n\n예약 페이지 만들다 막히면\nUizze에서 세 칸만 채워보셈.\n뭘 만들지, 누가 쓸지,\n거기서 뭘 끝내야 할지 적으면\nAI한테 줄 글로 묶어줌.",
+      "body": "오 이건 좀 반갑다ㅋㅋ\n\nAI한테 예약 화면 만들어달랄 때\n‘예쁘게’ 다음에 쓸 말이 없잖아.\nUizze는 세 칸만 채우면\nAI한테 그대로 줄\n디자인 요청서가 나옴.\n\n아래에 이어서.",
       "replies": [
-        "예약 페이지라면 이렇게 채워보셈.\n\n만들 것, 미용실 예약 화면.\n쓸 사람, 퇴근 중인 손님.\n할 일, 빈 시간을 골라 예약하기.\n\n더 적고 싶으면 이런 것도 됨.\n‘자리가 다 찬 날은 어떻게 보여?’\nBuild my UI brief\n이걸 눌러 나온 글을 복사하면 끝."
+        "미용실 예약 화면이면 이 정도임.\n\n만들 화면은 미용실 예약창.\n쓸 사람은 퇴근 중인 손님.\n할 일은 빈 시간 골라 예약하기.\n\n자리가 다 찬 날도 보여줘야 하면\n그것까지 한 줄 더 적으면 됨.\nBuild my UI brief\n이 버튼을 누르고\n나온 글을 복사해서 AI에 주면 끝."
       ],
       "link_comment": "디자인 요청서 채우기\n\nhttps://uizze.com/tools/ui-design-prompt-builder",
       "sources": [
@@ -9196,11 +9196,11 @@
       ],
       "main_images": [
         {
-          "src": "/thread-img/fp-easy-20261128-6.png",
-          "alt": "Uizze 디자인 요청서 도구 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
-          "credit": "Uizze 디자인 요청서 도구 원문 화면",
+          "src": "/thread-img/fp-20261128-434-brief.png",
+          "alt": "Uizze에서 만들 화면과 사용자, 목적을 적는 실제 입력란",
+          "credit": "Uizze에서 만들 화면과 사용자, 목적을 적는 실제 입력란",
           "source_url": "https://uizze.com/tools/ui-design-prompt-builder",
-          "sha256": "5618b01767d5af1c6d681ab2a6ed60dacb193e9f1ab6465bb0be131337429560"
+          "sha256": "f1f17d87709e35c7281a146f781cffd9d2ccdb68534627d759018f472106b04c"
         }
       ]
     }

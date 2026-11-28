@@ -201,6 +201,17 @@ EASY_SOURCE_PERSON = re.compile(
     r"좋아요 [\d.]+만|조회수 [\d.]+만|소개해서 퍼졌)")
 
 
+REACTION_FORMAT_FROM = "2026-11-28"
+
+
+def reaction_layout_errors(body: str) -> list[str]:
+    paragraphs = body.strip().split("\n\n")
+    if (len(paragraphs) != 3 or not all(p.strip() for p in paragraphs)
+            or "\n" in paragraphs[0] or paragraphs[-1] != "아래에 이어서."):
+        return ["감정 한 줄, 빈 줄, AI 소식, 빈 줄, 아래에 이어서. 순서로 작성"]
+    return []
+
+
 def check_easy_news_text(d: dict) -> list[str]:
     out = []
     parts = [d.get("body") or ""] + list(d.get("replies") or []) + [d.get("link_comment") or ""]
@@ -211,6 +222,10 @@ def check_easy_news_text(d: dict) -> list[str]:
             if len(line) > (32 if line.isascii() else EASY_MAX_LINE):  # 영문은 폭이 좁다
                 out.append(f"쉬운 소식 한 줄 {EASY_MAX_LINE}자 초과: {line[:24]}")
                 break
+    if (d.get("date") or "") >= REACTION_FORMAT_FROM:
+        out.extend(reaction_layout_errors(d.get("body") or ""))
+        if not d.get("main_images"):
+            out.append("본문에 소식과 관련된 이미지가 필요함")
     body_lines = [l for l in (d.get("body") or "").split("\n") if l.strip()]
     if len(body_lines) > EASY_MAX_BODY_LINES or len("".join(body_lines)) > EASY_MAX_BODY_CHARS:
         out.append(f"쉬운 소식 본문은 {EASY_MAX_BODY_LINES}줄·{EASY_MAX_BODY_CHARS}자 이하 — 설명은 댓글로")
@@ -238,7 +253,9 @@ def check_hook(d: dict) -> list[str]:
 def check_day_hooks(group: list[dict]) -> list[str]:
     """하루 4건 첫 줄이 같은 질문 틀로 반복되는지 본다."""
     firsts = [(lines_of(d.get("body") or "") or [""])[0] for d in group
-              if d.get("format") == "case_thread"]
+              if d.get("format") == "case_thread"
+              and not (d.get("editorial_kind") == "easy_news"
+                       and (d.get("date") or "") >= REACTION_FORMAT_FROM)]
     questions = sum(1 for f in firsts if f.rstrip().endswith("?"))
     return [f"질문형 첫 줄 {questions}건 (하루 최대 1건)"] if questions > 1 else []
 
