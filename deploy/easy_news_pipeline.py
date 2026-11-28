@@ -21,6 +21,10 @@ KST = dt.timezone(dt.timedelta(hours=9))
 # 브리프 금지 문자: 이모지, 화살표, 가운뎃점, ※, 체크 표시
 BANNED = re.compile('[←-⇿➡⬅-⬇·‧・※✅❌✔⭐️'
                     '\U0001f000-\U0001faff☀-➿]')
+EXCLUDE_TOPIC_WORDS = [
+    '토익', '토스', '오픽', '컴활', '운전면허', '수능', '면접', '자격증',
+    '필기시험', '실기시험', '학과시험', '학점', '취준생', '대학생'
+]
 CREDIT_TAIL = ' · 원본 참고 화면, 파트너의 직접 실행 결과 아님'
 
 
@@ -77,6 +81,12 @@ def source_pack(w: Path, day: str, queue: dict, discovery=None) -> dict:
     if discovery and Path(discovery).resolve() != target.resolve():
         shutil.copytree(discovery, target)  # snapshots must live under the review folder
     if not (target / 'discovery.json').exists():
+        general = w / 'community-research'
+        probe = subprocess.run([sys.executable, str(ROOT / 'deploy/collect_drop_sources.py'),
+                                '--out', str(general)], cwd=ROOT, capture_output=True, text=True)
+        (w / 'community-research.log').write_text(probe.stdout + probe.stderr)
+        if not (general / 'discovery.json').is_file():
+            raise RuntimeError('community discovery failed; see community-research.log')
         collect(target, queue, EASY)  # CollectError (Aside down etc.) stops the run
     data = json.loads((target / 'discovery.json').read_text())
     cands = data['candidates']
@@ -90,7 +100,7 @@ def source_pack(w: Path, day: str, queue: dict, discovery=None) -> dict:
                'file': str(xfile.relative_to(w)), 'reactions': c.get('reactions', {}),
                'handle': c.get('handle') or c['url'].split('/')[3].lower(),
                'category_hint': c.get('category_hint'), 'has_prompts': c.get('has_prompts', False),
-               'evidence_anchors': anchor_map(xtext, 'x'), 'external': None}
+               'evidence_anchors': anchor_map(xtext, 'x'), 'external': None, 'media': c.get('media') or []}
         if c.get('external'):
             efile = target / c['external']['file']
             etext = efile.read_text()
@@ -132,7 +142,7 @@ def author(w: Path, pack: dict, out: Path, feedback=None):
     (w / f'{name}.prompt.txt').write_text(prompt)
     save(w / 'easy-output-schema.json', output_schema())
     env = dict(os.environ, LOOPGUARD_CODEX_MODEL=CFG['model'])
-    cmd = [CFG['agent_runner'], '--only', 'codex', '--request-scoped-timeout', '--timeout', str(CFG['model_timeout_seconds']),
+    cmd = [str(Path(CFG['agent_runner']).expanduser()), '--only', 'codex', '--request-scoped-timeout', '--timeout', str(CFG['model_timeout_seconds']),
            '--cwd', str(ROOT), '--output-schema', str(w / 'easy-output-schema.json'), '-o', str(out), '--json', '-']
     p = subprocess.run(cmd, input=prompt, cwd=ROOT, text=True, capture_output=True, env=env,
                        timeout=CFG['model_timeout_seconds'] + 90)
@@ -174,6 +184,7 @@ def text_errors(i, p):
     intro = p['link_intro'].strip()
     if not intro or '\n' in intro or len(intro) > EASY['max_line_chars']:
         errs.append(f'{label}: link_intro 는 {EASY["max_line_chars"]}자 이하 한 줄')
+
     body_lines = [l for l in p['body'].split('\n') if l.strip()]
     if len(body_lines) > EASY['max_body_lines'] or len(''.join(body_lines)) > EASY['max_body_chars']:
         errs.append(f"{label}: 본문은 {EASY['max_body_lines']}줄·{EASY['max_body_chars']}자 이내")
@@ -181,6 +192,24 @@ def text_errors(i, p):
 
     if '댓글에 둠' in p['body']:
         errs.append(f'{label}: 본문에 "댓글에 둠" 금지 — "댓글에 이어서 정리함" 또는 "댓글에 이어서"로 쓸 것')
+    for part in parts:
+        for line in part.split('\n'):
+            if line.startswith(('https://', 'npx ', 'npm ', 'git ', 'pip ', '/')):
+                continue
+            if len(line) > (32 if line.isascii() else EASY['max_line_chars']):
+                errs.append(f'{label}: 한 줄 {EASY["max_line_chars"]}자 초과: "{line[:24]}" — 모바일 가독성을 위해 15~18자 이내로 줄바꿈')
+                break
+
+    for part in parts:
+        hit = [w for w in EXCLUDE_TOPIC_WORDS if w in part]
+        if hit:
+            errs.append(f'{label}: 1인 사업자 대상이 아닌 시험/수험/자격증 단어 "{hit[0]}" 금지')
+            break
+
+    for rep in p.get('replies', []):
+        if re.search(r'\(상품\)[^\n]*\(사진\)', rep):
+            errs.append(f'{label}: 대댓글에 빈 괄호 나열식 프롬프트 금지 — 구체적인 변수와 품질 제약조건을 명시할 것')
+
     for row in p.get('card_rows') or []:
         for line in [row['label'], *row['text'].split('|')]:
             if len(line) > 30 or BANNED.search(line):
@@ -248,7 +277,9 @@ def render_images(w, jobs):
     if not jobs:
         return {}
     spec = w / 'image-jobs.json'
-    save(spec, {'playwright': EASY['playwright_module'], 'jobs': jobs})
+    save(spec, {'playwright': str(ROOT / EASY['playwright_module']), 'jobs': jobs})
+    guard = Path.home() / 'orca/projects/error/mac-stability/chrome_guard.py'
+    subprocess.run([sys.executable, str(guard), 'check'], check=True, timeout=20)
     p = subprocess.run(['node', str(ROOT / 'deploy/easy_news_images.mjs'), str(spec)], text=True,
                        capture_output=True, timeout=120 + 60 * len(jobs))
     with (w / 'images.log').open('a') as log:
@@ -261,21 +292,62 @@ def render_images(w, jobs):
     return results
 
 
+def original_media(urls, out):
+    """원글(X)에 붙은 이미지를 받아 한 장으로 저장한다. 2~4장이면 원글처럼 격자로 붙인다."""
+    import io, urllib.request
+    from PIL import Image, ImageOps
+    ims = []
+    for u in urls[:4]:
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                ims.append(Image.open(io.BytesIO(r.read())).convert('RGB'))
+        except Exception:  # noqa: BLE001 — 못 받은 장은 빼고, 다 실패하면 기존 캡처/카드로 간다
+            continue
+    ims = [im for im in ims if min(im.size) >= 300]
+    if not ims:
+        return False
+    # 격자 칸과 비율이 너무 다른 사진(가로로 긴 화면 캡처 등)이 섞이면 잘려서 글씨가 안 보인다 → 첫 장만 통째로 쓴다.
+    cell = {2: 960 / 1080, 3: 960 / 540, 4: 960 / 540}.get(len(ims), 1)
+    if len(ims) > 1 and any(max(im.width / im.height / cell, cell / (im.width / im.height)) > 1.8 for im in ims):
+        ims = ims[:1]
+    if len(ims) == 1:
+        canvas = ims[0]
+    else:
+        W, H, gap = 1920, 1080, 8
+        cells = {2: [(0, 0, .5, 1), (.5, 0, .5, 1)], 3: [(0, 0, .5, 1), (.5, 0, .5, .5), (.5, .5, .5, .5)],
+                 4: [(0, 0, .5, .5), (.5, 0, .5, .5), (0, .5, .5, .5), (.5, .5, .5, .5)]}[len(ims)]
+        canvas = Image.new('RGB', (W, H), 'white')
+        for im, (x, y, cw, ch) in zip(ims, cells):
+            box = (int(x * W) + (gap // 2 if x else 0), int(y * H) + (gap // 2 if y else 0))
+            size = (int(cw * W) - gap // 2, int(ch * H) - gap // 2)
+            canvas.paste(ImageOps.fit(im, size, centering=(0.5, 0.25 if im.height > im.width else 0.5)), box)  # 세로 사진은 얼굴이 잘리지 않게 위쪽 기준
+    canvas.save(out, quality=92)
+    return Path(out).stat().st_size >= 20000
+
+
 def image_for(w, pack, posts, tag):
-    """Screenshot the outside original when there is one, else a prompt card."""
+    """원글 이미지 → 바깥 원문 캡처 → 프롬프트 카드 순으로 쓴다."""
     dest = ROOT / 'assets/thread-images'
     dest.mkdir(parents=True, exist_ok=True)
     shots, cards, plan = [], [], []
+    res = {}
     for i, p in enumerate(posts):
         s = pack['sources'][p['source_key']]
         out = str(dest / f'fp-easy-{tag}-{i + 1}.png')
         card = {'title': p['card_title'], 'sub': p['card_sub'], 'rows': [[r['label'], r['text']] for r in p['card_rows']]}
-        if s.get('external'):
+        photos = [m for m in s.get('media') or [] if '/media/' in m]  # 영상 첫 화면은 뭉개져서, 바깥 링크가 있으면 캡처를 쓴다
+        media = photos or ([] if s.get('external') else s.get('media') or [])
+        if media and original_media(media, out.replace('.png', '.jpg')):
+            out = out.replace('.png', '.jpg')
+            res[out] = {'ok': True, 'kind': 'media'}
+        elif s.get('external'):
             shots.append({'kind': 'shot', 'url': s['external']['url'], 'out': out})
         else:
             cards.append({'kind': 'card', 'card': card, 'out': out})
         plan.append((out, s, card))
-    res = render_images(w, shots + cards)
+    if shots or cards:
+        res.update(render_images(w, shots + cards))
     retry = [{'kind': 'card', 'card': c, 'out': o} for o, s, c in plan
              if s.get('external') and not res.get(o, {}).get('ok') and c['rows']]
     if retry:
@@ -288,7 +360,10 @@ def image_for(w, pack, posts, tag):
                         (' — 원문 캡처가 막히면 card_rows 를 채워야 함' if s.get('external') else ''))
             images.append(None)
             continue
-        if r['kind'] == 'shot':
+        if r['kind'] == 'media':
+            credit = f"@{s['handle']} X 원글 이미지"
+            source_url = s['url']
+        elif r['kind'] == 'shot':
             ext = s['external']
             where = ext['title'].split(':', 1)[0].strip() if ext['kind'] == 'github' else re.sub(r'\s*\([^)]*$', '', (ext['title'] or ext['url'])[:60]).strip()
             credit = f'{where} 원문 화면'
@@ -413,7 +488,10 @@ def write_preview(w: Path, rows: list) -> Path:
         for s in r['sources']:
             out.append(f'- source: {s["url"]} (published_at: {s["published_at"]})')
         for im in r['main_images']:
-            out.append(f'- image: {ROOT / "assets/thread-images" / Path(im["src"]).name}  (credit: {im["credit"]})')
+            image_path = w / "images" / Path(im["src"]).name
+            if not image_path.is_file():
+                image_path = ROOT / "assets/thread-images" / image_path.name
+            out.append(f'- image: {image_path}  (credit: {im["credit"]})')
         out.append('\n### 본문\n\n```\n' + r['body'] + '\n```')
         for n, reply in enumerate(r['replies'], 1):
             out.append(f'\n### 댓글 {n}\n\n```\n{reply}\n```')

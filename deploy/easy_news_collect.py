@@ -10,7 +10,7 @@
 - 결과: <out>/discovery.json, <out>/snap/*.txt. 수집기는 후보만 찾는다. 작성·검증·발행은 하지 않는다.
 """
 from __future__ import annotations
-import argparse, base64, datetime as dt, json, re, subprocess, sys, time
+import argparse, datetime as dt, json, re, subprocess, sys, time
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit, parse_qsl, urlencode
 
@@ -57,6 +57,7 @@ POST_JS = r"""()=>[...document.querySelectorAll('article')].slice(0,14).map(a=>{
  const times=[...a.querySelectorAll('time')].map(x=>{const y=x.closest('a');return {dt:x.getAttribute('datetime'),href:y?y.href:''}});
  return {url:l?l.href:null,dt:t?t.getAttribute('datetime'):null,user:u?u.innerText:'',times,
   text:a.innerText.slice(0,5000),
+  media:[...a.querySelectorAll('[data-testid="tweetPhoto"] img[src*="pbs.twimg.com/media"], video[poster]')].map(x=>x.tagName==='VIDEO'?x.poster:x.src),
   links:[...a.querySelectorAll('a[href]')].map(x=>x.href).filter(h=>!/^https:\/\/(x|twitter)\.com/.test(h))}})"""
 
 
@@ -142,7 +143,9 @@ def used_urls(queue: dict) -> set[str]:
 
 
 def search(keyword: str, cfg: dict, since: str) -> list[dict]:
-    q = f"{keyword} lang:ko since:{since} min_faves:{cfg['min_faves']} -filter:replies"
+    language = cfg.get('search_language', 'ko')
+    scope = ' lang:' + language if language else ''
+    q = f"{keyword}{scope} since:{since} min_faves:{cfg['min_faves']} -filter:replies"
     url = 'https://x.com/search?q=' + quote(q) + '&src=typed_query&f=top'
     rows = aside_eval(url, SEARCH_JS, wait_s=cfg.get('wait_seconds', 10), scrolls=cfg.get('search_scrolls', 2))
     out = []
@@ -179,16 +182,34 @@ def snapshot_post(url: str, cfg: dict) -> dict:
         for h in a.get('links') or []:
             if h not in links:
                 links.append(h)
-    return {'datetime': main['dt'], 'text': text.replace('\r\n', '\n'), 'raw_links': links}
+    # 2026-11-15 사용자 요청: 글감 이미지는 원글에 붙은 이미지를 우선 쓴다(사진, 영상이면 대표 화면).
+    media = []
+    for a in [main, *thread]:
+        for m in a.get('media') or []:
+            m = re.sub(r'name=\w+', 'name=large', m) if 'pbs.twimg.com/media' in m else m
+            if m not in media:
+                media.append(m)
+        if media:
+            break
+    return {'datetime': main['dt'], 'text': text.replace('\r\n', '\n'), 'raw_links': links, 'media': media[:4]}
 
 
 def fetch_github(owner: str, repo: str) -> tuple[str, str]:
-    info = json.loads(subprocess.run(['gh', 'api', f'repos/{owner}/{repo}'], text=True, capture_output=True,
-                                     check=True, timeout=40).stdout)
-    readme = ''
-    p = subprocess.run(['gh', 'api', f'repos/{owner}/{repo}/readme'], text=True, capture_output=True, timeout=40)
-    if p.returncode == 0:
-        readme = base64.b64decode(json.loads(p.stdout).get('content', '')).decode('utf-8', 'replace')
+    # Public repositories do not require a GitHub CLI login on the writer.
+    endpoint = f'https://api.github.com/repos/{owner}/{repo}'
+    def public_get(url, accept):
+        return subprocess.check_output(
+            ['curl', '--fail', '--silent', '--show-error', '--max-time', '25',
+             '-H', 'Accept: ' + accept, url], timeout=30)
+    try:
+        info = json.loads(subprocess.check_output(['gh', 'api', f'repos/{owner}/{repo}'],
+                          stderr=subprocess.DEVNULL, timeout=20))
+        readme = subprocess.check_output(['gh','api','-H','Accept: application/vnd.github.raw+json',
+                                          f'repos/{owner}/{repo}/readme'],stderr=subprocess.DEVNULL,timeout=25)
+    except (FileNotFoundError, subprocess.SubprocessError):
+        info = json.loads(public_get(endpoint, 'application/vnd.github+json'))
+        readme = public_get(endpoint + '/readme', 'application/vnd.github.raw+json')
+    readme = readme.decode('utf-8','replace')
     title = f"GitHub - {info['full_name']}: {info.get('description') or ''}".strip()
     text = (f"Title: {title}\n\nURL Source: {info['html_url']}\n\nstars: {info.get('stargazers_count')}\n"
             f"language: {info.get('language')}\nlicense: {(info.get('license') or {}).get('spdx_id')}\n"
@@ -240,7 +261,7 @@ def collect(out: Path, queue: dict, cfg: dict, now: dt.datetime | None = None) -
             if snowflake_time(r['url'].rsplit('/', 1)[1]) < now - dt.timedelta(days=cfg['days']):
                 continue
             found.setdefault(r['url'], r)
-    if not log['searches'] or not any(s['results'] for s in log['searches']):
+    if not any(s['results'] for s in log['searches']) and not cfg.get('fallback_keywords'):
         raise CollectError('x_search_returned_nothing')
     ranked = sorted(found.values(), key=lambda r: -r['reactions'].get('like', 0))
     candidates = []
@@ -315,7 +336,24 @@ def collect(out: Path, queue: dict, cfg: dict, now: dt.datetime | None = None) -
                            'has_prompts': prompts, 'datetime': post['datetime'],
                            'published_at': post['datetime'].replace('.000Z', '+00:00').replace('Z', '+00:00'),
                            'reactions': r['reactions'], 'keyword': r['keyword'],
-                           'file': f'snap/{key}.txt', 'external': external})
+                           'file': f'snap/{key}.txt', 'external': external, 'media': post.get('media') or []})
+    if len(candidates) < cfg['min_candidates'] and cfg.get('fallback_keywords'):
+        follow_cfg = dict(cfg, keywords=cfg['fallback_keywords'], fallback_keywords=[], search_language='')
+        seen = [{'sources': [{'url': u} for u in [c['url'], (c['external'] or {}).get('url', '')] if u]}
+                for c in candidates]
+        try:
+            follow = collect(out, {'drops': queue['drops'] + seen}, follow_cfg, now)
+        except CollectError as exc:
+            if str(exc) != 'x_search_returned_nothing':
+                raise
+            log['excluded'].append({'reason': str(exc), 'search_language': 'all'})
+        else:
+            log['searches'].extend(follow['searches'])
+            log['excluded'].extend(follow['excluded'])
+            for c in follow['candidates']:
+                if per_handle.get(c['handle'],0) < cfg.get('max_per_handle',3):
+                    per_handle[c['handle']] = per_handle.get(c['handle'],0) + 1
+                    candidates.append(c)
     result = {**log, 'finished_at': dt.datetime.now(KST).isoformat(), 'candidates': candidates}
     (out / 'discovery.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     return result

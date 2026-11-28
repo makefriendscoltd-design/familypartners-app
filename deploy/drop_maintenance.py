@@ -16,7 +16,8 @@ from deploy.check_drop_authoring import copy_text,digest,review_one
 from deploy.lint_drops import check_day,check_one
 CFG=json.loads((ROOT/'config/drop_maintenance.json').read_text())
 KST=dt.timezone(dt.timedelta(hours=9))
-STATE=Path(CFG['state_directory'])
+STATE=Path(CFG['state_directory']).expanduser()
+CFG['remote_host']=os.environ.get('FP_DROP_REMOTE_HOST',CFG['remote_host'])
 
 def stamp():return dt.datetime.now(KST).isoformat()
 def save(path,value):
@@ -64,8 +65,8 @@ class Copy(html.parser.HTMLParser):
         if self.active:self.parts[-1]+=s
 def image_path(article):
     url=article['image']
-    if url.startswith('/api/worldclass/assets/'):return Path(CFG['source_assets'])/url.split('/api/worldclass/assets/',1)[1]
-    return Path('/Users/apple/orca/workspaces/minsoo/패밀리라운지/memberapps-worldclass/public')/url.lstrip('/')
+    if url.startswith('/api/worldclass/assets/'):return Path(CFG['source_assets']).expanduser()/url.split('/api/worldclass/assets/',1)[1]
+    return (Path.home()/'orca/workspaces/minsoo/패밀리라운지/memberapps-worldclass/public')/url.lstrip('/')
 def text_snapshots(w,pack):
     """Keep JSON originals, and expose literal decoded text to evidence gates."""
     for s in pack['sources'].values():
@@ -109,7 +110,7 @@ def source_pack(w,day,queue,before,discovery=None):
         raise
     (w/'browser.log').write_text(p.stdout+'\n'+p.stderr)
     social=json.loads((w/'reddit-verified.json').read_text())
-    all_notes={a['slug']:a for a in json.loads(Path(CFG['source_feed']).read_text())['articles']}
+    all_notes={a['slug']:a for a in json.loads(Path(CFG['source_feed']).expanduser().read_text())['articles']}
     notes=[]
     for item in data['resources']:
         a=all_notes.get(item['slug'])
@@ -153,7 +154,7 @@ def author(w,pack):
     for key in ('replies','before_replies'):
         fields[key].update(minItems=limits['min'],maxItems=limits['max'])
     save(w/'output-schema.json',schema)
-    cmd=[CFG['agent_runner'],'--only','codex','--request-scoped-timeout','--timeout',str(CFG['model_timeout_seconds']),'--cwd',str(ROOT),'--output-schema',str(w/'output-schema.json'),'-o',str(w/'model-output.json'),'--json','-']
+    cmd=[str(Path(CFG['agent_runner']).expanduser()),'--only','codex','--request-scoped-timeout','--timeout',str(CFG['model_timeout_seconds']),'--cwd',str(ROOT),'--output-schema',str(w/'output-schema.json'),'-o',str(w/'model-output.json'),'--json','-']
     p=subprocess.run(cmd,input=prompt,cwd=ROOT,text=True,capture_output=True,env=env,timeout=CFG['model_timeout_seconds']+90)
     (w/'agent.log').write_text(p.stdout+'\n'+p.stderr)
     if p.returncode:raise RuntimeError('author_engine_failed; see '+str(w/'agent.log'))
@@ -277,7 +278,7 @@ def deploy(w,base,before,candidate,rows,paths):
             with urllib.request.urlopen(CFG['public_base']+im['src'],timeout=30) as response:assert response.status==200 and hashlib.sha256(response.read()).hexdigest()==im['sha256']
     report={'day':rows[0]['date'],'new_posts':6,'commit':commit,'existing_rows_preserved':len(before['hashes']),'queue_exact':True,'copy_verified':True,'images_verified':6,'verified_at':stamp()}
     save(w/'production-verification.json',report)
-    tracker='/Users/apple/orca/projects/aimax-crm-observability/bin/aimax-crm-track'
+    tracker=str(Path.home()/'orca/projects/aimax-crm-observability/bin/aimax-crm-track')
     if rows[0]['date']<=today:
         run([tracker,'emit','--source-system','familypartners','--channel','web','--stage','sent','--status','success','--campaign','partner-drop-maintenance','--count','6','--evidence-path',str(w/'production-verification.json'),'--dedupe-key','fp-maintenance-'+commit])
     return report
@@ -326,7 +327,7 @@ def main():
                 if gap['partial']:raise RuntimeError('partial_day_needs_review; existing_rows_preserved')
                 run_id='drop-maintenance-'+('dry-' if a.dry_run else '')+dt.datetime.now(KST).strftime('%Y%m%d-%H%M%S')+'-'+gap['day']
                 resume=bool(a.resume_run and n==0)
-                w=a.resume_run.resolve() if resume else ROOT/'_workspace'/run_id
+                w=a.resume_run.resolve() if resume else Path(os.environ.get('FP_DROP_RUNS',ROOT/'_workspace'))/run_id
                 if resume:
                     prior=json.loads((w/'production-before.json').read_text())
                     if prior['hashes']!=before['hashes'] or prior['queue']!=queue:raise RuntimeError('resume_baseline_changed')
@@ -352,6 +353,8 @@ def main():
                 runtime_check(w,queue,candidate,rows,paths)
                 if a.dry_run:
                     from deploy import easy_news_pipeline as easy
+                    (w/'images').mkdir(exist_ok=True)
+                    for path in paths:shutil.copy2(path,w/'images'/path.name)
                     preview=easy.write_preview(w,rows)
                     result={'day':rows[0]['date'],'dry_run':True,'candidate':str(w/'candidate.json'),'preview':str(preview),'new_posts':len(rows)}
                     report['completed_days'].append(result);save(status_file,report);print(json.dumps(result,ensure_ascii=False),flush=True)

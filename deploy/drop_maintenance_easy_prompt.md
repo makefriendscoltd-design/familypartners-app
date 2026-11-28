@@ -22,7 +22,9 @@ Choose six DIFFERENT source keys. Every post must be one of three kinds and you 
   b = an official feature, free course or free material (official page/video)
   c = a copy-paste prompt collection that is in the X post itself (has_prompts true)
 Do NOT write advice/opinion posts ("엑셀 버리지 마라", "기록 습관 들여라"), plan or
-discount promotions, events, or student-only perks. At most 2 posts from the same
+discount promotions, events, or student-only perks. Do NOT write exam/study prep
+posts (토익, 토스, 오픽, 컴활, 운전면허, 수능, 면접, 자격증, 필기/실기 시험 대비),
+school/student homework, or developer-only coding SDKs. At most 2 posts from the same
 `handle`. Prefer a and b; use c only for genuinely reusable prompt collections.
 Keep the original's purpose: only add the scene where 사장님 would use it for that same
 purpose. Never twist a tool into a different use (e.g. a study/exam tool turned into
@@ -35,6 +37,17 @@ Order: posts 1-4 must have types ai, marketing, evergreen, evergreen (any order)
 posts 5-6 are type evergreen. Within posts 1-4, `target` (구체적인 독자) and `fmt`
 (짧은 형태명 like "깃허브 스킬 소개", "프롬프트 모음", "기능 사용법"; never "리스트형")
 must all differ. The ai post must name its real tool.
+
+## Benchmark the source post closely (2026-11-15 user request)
+The main image is now the source X post's own attached image(s) (`media` in the
+source pack). So the post must follow that source post, not drift from it:
+- In the news paragraph, keep the source's concrete result and who it is for.
+- Replies: follow the source's own order of steps/items. Keep its tool names,
+  menu names, numbers and example prompts (translated to Korean if needed).
+  Do not swap in generic steps the source does not have.
+- The body must describe what the attached image shows (the result or screen in
+  the source post), so image and text match.
+- Prefer sources that have `media` (photos) over ones without.
 
 ## Voice and thread structure
 첫 문단은 소식을 보고 터진 감정 한 줄이다. “와 이거 대박이네 ㄷㄷ”, “ㅋㅋㅋ 이거 미쳤다”, “아니 이게 된다고?”처럼 입 밖에 낼 말로 쓰고 한 줄 비운다. 감정과 설명을 한 줄에 합치지 않는다.

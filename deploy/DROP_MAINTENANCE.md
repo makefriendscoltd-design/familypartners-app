@@ -31,3 +31,9 @@ LaunchAgent는 `com.local.familypartners-drop-maintenance`이며 RunAtLoad=false
 동일 작업 중복 설치는 거부한다. 기존 다른 작업·로그·세션에는 손대지 않는다.
 Mac이 꺼져 있거나 계정·브라우저 연결이 끊기면 실패할 수 있으므로 상태 파일과
 launchd 종료 코드를 함께 본다. 검증을 없애거나 실패를 성공으로 바꾸지 않는다.
+
+## 2026-11-28 M1 글감 작성기
+
+M1 계정의 전용 저장소는 `~/.local/share/familypartners-drop-maintenance/repository`다. 편집용 미러와 분리하고 매 실행 때 운영 main의 새 복제본으로 시작한다. 리뷰와 상태는 같은 상위 폴더의 `runs/` 및 `status.json`에 남는다. 매일 09:00·21:00에 오늘부터 5일 뒤까지 확인한다. 부족한 X 후보는 추가 검색 후 같은 원문·날짜·중복 기준으로 판정한다. 새 결과는 한 날짜 단위로 검증한다.
+
+M1에서 예약 환경과 같은 읽기 전용 재고 확인은 `FP_DROP_REMOTE_HOST=100.69.85.89 /usr/bin/python3 ~/.local/share/familypartners-drop-maintenance/repository/deploy/run_drop_worker.py --check`로 실행한다. 실제 작성·배포 전 검증 옵션은 `--run --dry-run --max-days 1`이다. 설치 전 전용 저장소에서 `npm ci --ignore-scripts --prefix deploy/perf_collector`로 캡처 의존성을 준비한다. Git, Codex 로그인, X 검색 세션, 운영 서버 읽기, 윤문 도구를 각각 확인한다. M1의 `com.local.familypartners-drop-maintenance`만 예약 실행한다.

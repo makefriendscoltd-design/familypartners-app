@@ -14,12 +14,12 @@
     21
   ],
   "minutes": 0,
-  "state_directory": "/Users/apple/.local/share/familypartners-drop-maintenance",
-  "agent_runner": "/Users/apple/orca/projects/loopguard/bin/agent-run",
+  "state_directory": "~/.local/share/familypartners-drop-maintenance",
+  "agent_runner": "~/orca/projects/loopguard/bin/agent-run",
   "model": "gpt-5.6-sol",
   "model_timeout_seconds": 1800,
-  "source_feed": "/Users/apple/.local/share/ai-overseas-note/feed.json",
-  "source_assets": "/Users/apple/.local/share/ai-overseas-note/assets",
+  "source_feed": "~/.local/share/ai-overseas-note/feed.json",
+  "source_assets": "~/.local/share/ai-overseas-note/assets",
   "remote_host": "oracle-direct",
   "remote_directory": "/home/ubuntu/familypartners",
   "public_base": "https://familypartners.aimax.ai.kr",
@@ -62,7 +62,7 @@
     "wait_seconds": 10,
     "snapshot_limit": 50,
     "min_candidates": 8,
-    "playwright_module": "/Users/apple/orca/projects/familypartners/deploy/perf_collector/node_modules/playwright-core/index.mjs",
+    "playwright_module": "deploy/perf_collector/node_modules/playwright-core/index.mjs",
     "max_candidates": 20,
     "max_per_handle": 3,
     "max_per_handle_per_day": 2,
@@ -93,6 +93,14 @@
     ],
     "max_imperative_hooks": 1,
     "max_body_chars": 160,
-    "max_body_lines": 9
+    "max_body_lines": 9,
+    "fallback_keywords": [
+      "\"prompt:\" (\"product photo\" OR packaging OR poster)",
+      "\"prompt:\" (infographic OR slides OR spreadsheet)",
+      "(\"github.com\" OR \"official guide\") (presentation OR animation OR transcription)",
+      "(\"Claude\" OR \"NotebookLM\") (template OR workbook OR \"prompt:\")",
+      "(\"product video\" OR \"camera movement\") prompt",
+      "(\"AI\" OR \"Claude\") (\"workflows\" OR \"spreadsheets\") template"
+    ]
   }
 }
