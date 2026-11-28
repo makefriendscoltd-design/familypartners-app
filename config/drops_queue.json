@@ -9418,6 +9418,250 @@
         }
       ],
       "supplemental": true
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 441 · Gemini API CLI를 붙이면 에이전트가 만든 이미지와 음성을 작업 폴더에 바로 저장할 수 있음.",
+      "type": "ai",
+      "target": "콘텐츠 만드는 사장님",
+      "fmt": "깃허브 도구 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이게 파일로 바로 떨어지네\n\nGemini API CLI를 붙이면\n에이전트가 만든 이미지와\n음성을 작업 폴더에\n바로 저장할 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "맥과 리눅스, 윈도용\n도구를 먼저 설치하고\nAPI 키를 연결함.\n\n그다음 에이전트에\n스킬을 넣으면 됨.\n\ngemini-api install-skill",
+        "에이전트가 만들 수 있는 건\n이미지, 음성, 음악, 영상임.\nPDF와 녹음도 읽을 수 있음.\n\n결과물은 지정한 폴더에\n파일로 바로 저장됨."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/google-gemini/gemini-api-cli",
+      "sources": [
+        {
+          "url": "https://x.com/roundtablespace/status/2125443107269587038",
+          "title": "X 글: Gemini API CLI를 붙이면 에이전트가 만든 이미지와 음성을 작업 폴더에 바로 저장할 수 있음.",
+          "published_at": "2026-11-25T04:15:00+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://github.com/google-gemini/gemini-api-cli",
+          "title": "Gemini API CLI 공식 README",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-1.jpg",
+          "alt": "@roundtablespace X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@roundtablespace X 원글 이미지",
+          "source_url": "https://x.com/roundtablespace/status/2125443107269587038",
+          "sha256": "bc87045c8648326930a8cbc66f359f0308d69bc78f3127458b9acce1851a8d95"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 442 · 소셜 자료 357억 건에서 말로 조건을 적어 필요한 것만 골라 받는 서비스가 소개됐음.",
+      "type": "marketing",
+      "target": "시장 조사하는 사장님",
+      "fmt": "데이터 필터 기능",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 소셜 자료가 357억 건\n\n소셜 자료 357억 건에서\n말로 조건을 적어\n필요한 것만 골라 받는\n서비스가 소개됐음.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 찾을 대상을 적음.\n업종, 지역, 기간처럼\n거를 조건을 붙이면 됨.\n\n큰 자료에서 조건에 맞는\n항목만 좁혀 받는 방식임.",
+        "내보내는 형식은\nJSON, CSV, Parquet임.\n\n저장 위치는\nSnowflake, S3,\nAzure 등을 고를 수 있음."
+      ],
+      "link_comment": "공식 데이터 안내\n\nhttps://brightdata.com/products/datasets",
+      "sources": [
+        {
+          "url": "https://x.com/rohanpaul_ai/status/2126030533700596206",
+          "title": "X 글: 소셜 자료 357억 건에서 말로 조건을 적어 필요한 것만 골라 받는 서비스가 소개됐음.",
+          "published_at": "2026-11-26T19:09:13+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://brightdata.com/products/datasets",
+          "title": "Bright Data 데이터셋 공식 설명",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-2.png",
+          "alt": "Bright Data 데이터셋 공식 설명 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "Bright Data 데이터셋 공식 설명 원문 화면",
+          "source_url": "https://brightdata.com/products/datasets",
+          "sha256": "88dd51d1ae4e3fbd11b5a8919e167f5b503413360a11cc3ee2b8ea8e8c624094"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 443 · 클로드 안에서 구글 드라이브 파일을 고르는 테스트 화면이 포착됐음.",
+      "type": "evergreen",
+      "target": "구글 시트 쓰는 사장님",
+      "fmt": "워크스페이스 연결",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "어? 여기서 파일을 고르네\n\n클로드 안에서\n구글 드라이브 파일을 고르는\n테스트 화면이 포착됐음.\n\n아래에 이어서.",
+      "replies": [
+        "파일 고르는 화면은 테스트 중.\n지금 유료 플랜에 나온 건\n구글 파일을 열고 고치는\n공개 베타 기능임.\n\n문서 링크를 붙이거나\n새 문서, 시트, 슬라이드를\n만들어 달라고 하면 됨.",
+        "구글 문서에서 쓰려면\n구글 마켓에서\n확장 기능을 설치한 뒤\n파일을 열고 Extensions,\nClaude, Open Claude\n순서로 누르면 됨.\n\n기본값은 수정 전에\n승인 카드가 뜨는 방식임."
+      ],
+      "link_comment": "클로드 공식 안내\n\nhttps://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+      "sources": [
+        {
+          "url": "https://x.com/testingcatalog/status/2126014729273405625",
+          "title": "X 글: 클로드 안에서 구글 드라이브 파일을 고르는 테스트 화면이 포착됐음.",
+          "published_at": "2026-11-26T18:06:25+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+          "title": "Claude Google Workspace 공식 설명",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-3.jpg",
+          "alt": "@testingcatalog X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@testingcatalog X 원글 이미지",
+          "source_url": "https://x.com/testingcatalog/status/2126014729273405625",
+          "sha256": "c336e76669a3cdc3fe63796ef20196cfa79c7ef482088f2ddd8ae62c5c79607c"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 444 · Gemini API에 파일을 올리고 PDF 쪽수나 시트 셀처럼 읽을 범위만 지정하는 기능이 추가됐음.",
+      "type": "evergreen",
+      "target": "긴 자료 다루는 사장님",
+      "fmt": "파일 범위 지정",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 필요한 부분만 딱 읽네\n\nGemini API에 파일을 올리고\nPDF 쪽수나 시트 셀처럼\n읽을 범위만 지정하는\n기능이 추가됐음.\n\n아래에 이어서.",
+      "replies": [
+        "파일은 한 번 올린 뒤\n같은 파일 주소를 다시 씀.\n\n처음엔 글이나 미리보기로\n넓게 훑고 필요한 곳만\n고화질로 다시 읽히는 식임.",
+        "문서와 슬라이드는\n시작 쪽과 끝 쪽을 고름.\n시트는 탭과 셀 범위,\n영상과 음성은\n시작과 끝 시간을 고름.\n\n자료 전체가 아니라\n읽은 부분만 과금됨."
+      ],
+      "link_comment": "제미나이 공식 설명\n\nhttps://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "sources": [
+        {
+          "url": "https://x.com/officiallogank/status/2124938672399384681",
+          "title": "X 글: Gemini API에 파일을 올리고 PDF 쪽수나 시트 셀처럼 읽을 범위만 지정하는 기능이 추가됐음.",
+          "published_at": "2026-11-23T18:50:33+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+          "title": "Gemini 파일 범위 지정 공식 설명",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-4.png",
+          "alt": "Gemini 파일 범위 지정 공식 설명 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "Gemini 파일 범위 지정 공식 설명 원문 화면",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+          "sha256": "278c0d73b83212b5fd83a1e8a018f5dc8efe1b7fb404e6bfe1dd2b3e654ff2af"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 445 · Scrapling을 붙이면 공개 웹페이지에서 필요한 정보만 읽어 파일로 정리할 수 있음.",
+      "type": "evergreen",
+      "target": "웹 자료 모으는 사장님",
+      "fmt": "에이전트 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "오 웹페이지가 바로 표가 되네\n\nScrapling을 붙이면\n공개 웹페이지에서\n필요한 정보만 읽어\n파일로 정리할 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "파이썬 3.10 이상에서\nAI용 기능을 설치함.\n\npip install \"scrapling[ai]\"\n\n그러면 에이전트가\n공개 페이지에서 필요한\n항목을 골라 읽을 수 있음.",
+        "한 페이지만 가져오거나\n사이트를 여러 쪽 훑을 수 있음.\n\n결과는 Markdown,\nJSON, JSONL, CSV,\nXML로 내보낼 수 있음.",
+        "수집 전에 사이트 약관과\n개인정보 기준을 확인하셈.\n로그인 벽이나 막힌 곳을\n억지로 가져오면 안 됨."
+      ],
+      "link_comment": "Scrapling 원문\n\nhttps://github.com/D4Vinci/Scrapling",
+      "sources": [
+        {
+          "url": "https://x.com/tetumemo/status/2126458561417121890",
+          "title": "X 글: Scrapling을 붙이면 공개 웹페이지에서 필요한 정보만 읽어 파일로 정리할 수 있음.",
+          "published_at": "2026-11-27T23:30:03+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://github.com/D4Vinci/Scrapling",
+          "title": "Scrapling 공식 README",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-5.jpg",
+          "alt": "@tetumemo X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tetumemo X 원글 이미지",
+          "source_url": "https://x.com/tetumemo/status/2126458561417121890",
+          "sha256": "01e10583185d39eca648f8f51ff852ae2b791d6010e56913b9b86307bf69a7b0"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "컨텐츠 446 · SAM.gov 공고를 놓고 업종과 지역 조건에 맞는 후보를 추리게 하는 프롬프트가 공개됐음.",
+      "type": "evergreen",
+      "target": "미국 납품 찾는 사장님",
+      "fmt": "계약 검색 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "오 공고 후보부터 추려주네\n\nSAM.gov 공고를 놓고\n업종과 지역 조건에 맞는\n후보를 추리게 하는\n프롬프트가 공개됐음.\n\n아래에 이어서.",
+      "replies": [
+        "클로드에 아래처럼 넣으셈.\n\n미국 정부 계약 공고에서\n우리 서비스와 맞는\n새 공고 후보를 찾아줘.\n\n업종과 제공 지역은\n아래 자료를 기준으로 봐줘.\n\n업종:\n제공 지역:",
+        "각 공고마다\n1. 맞는 서비스\n2. 지원 요건 확인 항목\n3. 우선순위\n4. 근거를 정리해줘.\n\n자격은 단정하지 말고\n확인 필요로 표시해줘.",
+        "SAM.gov에서는 계정 없이\n계약 공고를 검색할 수 있음.\n계정이 있으면 검색을\n저장하고 변경을 따라감.\n\n지원 자격과 마감일은\n공식 공고에서 직접 확인하셈."
+      ],
+      "link_comment": "공식 계약 공고\n\nhttps://sam.gov/content/opportunities",
+      "sources": [
+        {
+          "url": "https://x.com/roundtablespace/status/2126107485744267286",
+          "title": "X 글: SAM.gov 공고를 놓고 업종과 지역 조건에 맞는 후보를 추리게 하는 프롬프트가 공개됐음.",
+          "published_at": "2026-11-27T00:15:00+00:00",
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        },
+        {
+          "url": "https://sam.gov/content/opportunities",
+          "title": "SAM.gov 계약 기회 공식 페이지",
+          "published_at": null,
+          "collected_at": "2026-11-28T12:20:00+09:00",
+          "verified_at": "2026-11-28T12:18:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261130-6.png",
+          "alt": "SAM.gov 계약 기회 공식 페이지 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "SAM.gov 계약 기회 공식 페이지 원문 화면",
+          "source_url": "https://sam.gov/content/opportunities",
+          "sha256": "e92268f9a7a968b5e3b3ec6d7ed8d895163867db47c5fffc1465acbbb808a9ba"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
