@@ -347,8 +347,10 @@ def image_for(w, pack, posts, tag):
         s = pack['sources'][p['source_key']]
         out = str(dest / f'fp-easy-{tag}-{i + 1}.png')
         card = {'title': p['card_title'], 'sub': p['card_sub'], 'rows': [[r['label'], r['text']] for r in p['card_rows']]}
-        photos = [m for m in s.get('media') or [] if '/media/' in m]  # 영상 첫 화면은 뭉개져서, 바깥 링크가 있으면 캡처를 쓴다
-        media = photos or ([] if s.get('external') else s.get('media') or [])
+        # A link may lead to source code while the original video shows the result.
+        attached = s.get('media') or []
+        photos = [url for url in attached if '/media/' in url]
+        media = photos or attached
         if media and original_media(media, out.replace('.png', '.jpg')):
             out = out.replace('.png', '.jpg')
             res[out] = {'ok': True, 'kind': 'media'}
