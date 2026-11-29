@@ -10321,6 +10321,250 @@
         }
       ],
       "supplemental": true
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 465 · 클로드에 스킬을 붙이면 앱 4곳 인기 글을 훑고 내 브랜드 추천 피드가 뜸.",
+      "type": "ai",
+      "target": "콘텐츠 만드는 1인 사업자",
+      "fmt": "클로드 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 다 모인다고?\n\n클로드에 스킬을 붙이면\n앱 4곳 인기 글을 훑고\n내 브랜드 추천 피드가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "클로드 코드에선\n두 줄을 차례로 넣으셈.\n\n/plugin marketplace add bradautomates/content-ideas\n/plugin install content-ideas@content-ideas",
+        "처음 켜면 세 가지를 받음.\n\n1. API 키\n2. 내 채널 주소\n3. 지켜볼 계정\n\nAPI 키 하나로\nX와 인스타와 틱톡,\n유튜브까지 읽는 방식임.",
+        "설정 뒤엔 이걸 입력함.\n\n/content-ideas\n\n최근 글을 반응순으로 묶고\n아이디어는 10개까지 줌.\n\n대본은 대신 안 씀.\n각도와 형식은 직접 정하셈."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/bradautomates/content-ideas",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2126526503609647533",
+          "title": "X 글: 클로드에 스킬을 붙이면 앱 4곳 인기 글을 훑고 내 브랜드 추천 피드가 뜸.",
+          "published_at": "2026-11-28T04:00:02+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://github.com/bradautomates/content-ideas",
+          "title": "GitHub - bradautomates/content-ideas: Track competitors across X, Instagram, TikTok, and YouTube,  see what they post, w",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-1.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2126526503609647533",
+          "sha256": "15bc717b51a62618f6b2ea8343a430072d1330d5737e1c697ec946d1c031ab0d"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 466 · 긴 영상 링크를 넣으면 쇼츠 클립과 자막, 표지와 글까지 한꺼번에 뜸.",
+      "type": "marketing",
+      "target": "인터뷰 올리는 대표",
+      "fmt": "롱폼 쇼츠 변환",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 링크 하나면 끝남?\n\n긴 영상 링크를 넣으면\n쇼츠 클립과 자막,\n표지와 글까지 한꺼번에 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "가장 쉬운 건\n데스크톱 앱으로 쓰는 거임.\n\n맥은 애플 실리콘,\n윈도는 10과 11에서 씀.\n\n설치판을 받은 뒤\nSettings를 열고\n제공자를 골라 저장함.",
+        "이제 영상 링크를 붙이고\n플랫폼을 고른 뒤\nGenerate를 누르면 됨.\n\n말하는 사람을 따라 자르고\n자막과 표지를 붙여서\n쇼츠와 릴스와 틱톡용\n클립으로 내보냄."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/zhouxiaoka/autoclip",
+      "sources": [
+        {
+          "url": "https://x.com/magic_ai_skill/status/2124792638297854191",
+          "title": "X 글: 긴 영상 링크를 넣으면 쇼츠 클립과 자막, 표지와 글까지 한꺼번에 뜸.",
+          "published_at": "2026-11-23T09:10:16+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "title": "GitHub - zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-2.jpg",
+          "alt": "@magic_ai_skill X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@magic_ai_skill X 원글 이미지",
+          "source_url": "https://x.com/magic_ai_skill/status/2124792638297854191",
+          "sha256": "38af7531c54d085d47b7ae894d1e449274db073ce2b8edbafe1f7bda93d9eca8"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 467 · 글로 설명만 넣었는데 흐름도와 인포그래픽이 회사 자료 같은 화면으로 뜸.",
+      "type": "evergreen",
+      "target": "제안서 만드는 컨설턴트",
+      "fmt": "다이어그램 만들기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 자료가 잡지 같네\n\n글로 설명만 넣었는데\n흐름도와 인포그래픽이\n회사 자료 같은 화면으로 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 스킬을 한 번 붙임.\n\nnpx skills add cathrynlavery/diagram-design\n\n그다음 평소 말로\n원하는 그림을 설명하셈.",
+        "예를 들면 이렇게 시킴.\n\n매장 주문이 들어와서\n포장과 배송으로 갈리는\n흐름도를 만들어줘.\n\n스킬이 52가지 중\n맞는 그림을 고르고\nHTML 한 장으로 내보냄.",
+        "사이트 색을 맞추려면\n주소도 함께 주면 됨.\n\n색과 글꼴을 읽어서\n바꿀 내용을 먼저 보여주고\n확인한 뒤 적용하는 흐름임."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/cathrynlavery/diagram-design",
+      "sources": [
+        {
+          "url": "https://x.com/magic_ai_skill/status/2125174752616894784",
+          "title": "X 글: 글로 설명만 넣었는데 흐름도와 인포그래픽이 회사 자료 같은 화면으로 뜸.",
+          "published_at": "2026-11-24T10:28:39+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "title": "GitHub - cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory ",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-3.jpg",
+          "alt": "@magic_ai_skill X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@magic_ai_skill X 원글 이미지",
+          "source_url": "https://x.com/magic_ai_skill/status/2125174752616894784",
+          "sha256": "0dd95cdabc85f162ea5faa893e9b49034cd99d1ee82fa841e30fb0f64590742a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 468 · 동작과 옷과 얼굴을 고르면 마네킹과 실사 자료가 한 화면에 나란히 뜸.",
+      "type": "evergreen",
+      "target": "AI 영상 만드는 판매자",
+      "fmt": "캐릭터 자료 찾기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 인물 자료가 세 묶음임\n\n동작과 옷과 얼굴을 고르면\n마네킹과 실사 자료가\n한 화면에 나란히 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "위에서부터 이 순서임.\n\n1. 동작 포즈 1,439장\n2. 의상 코디 3,224세트\n3. 인물 헤어 1,499장\n\n포즈는 마네킹과 뎁스맵,\n인물은 헤어 51종이 있음.",
+        "영상 한 장면을 잡을 땐\n세 칸에서 하나씩 골라\n캐릭터 자료로 묶어보셈.\n\n로그인 없이 훑어보고\n상단에서 English로\n바꿀 수 있음."
+      ],
+      "link_comment": "공식 자료 페이지\n\nhttps://ai-pose-gallery.anhao.app/",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2126298149191143872",
+          "title": "X 글: 동작과 옷과 얼굴을 고르면 마네킹과 실사 자료가 한 화면에 나란히 뜸.",
+          "published_at": "2026-11-27T12:52:38+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://ai-pose-gallery.anhao.app/",
+          "title": "POSE & CHARACTER Atlas｜AI 角色三合一参考库（姿势 · 服装 · 人像）",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-4.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2126298149191143872",
+          "sha256": "2707f79582010e5e5a265af53494f6010575aa7241d126aa50911af22c23727c"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 469 · 상품 사진 한 장도 낮은 각도와 머리 위 구도로 서로 다른 장면처럼 바뀜.",
+      "type": "evergreen",
+      "target": "상품 영상 제작자",
+      "fmt": "앵글 프롬프트 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 같은 상품이 확 달라짐\n\n상품 사진 한 장도\n낮은 각도와 머리 위 구도로\n서로 다른 장면처럼 바뀜.\n\n아래에 이어서.",
+      "replies": [
+        "앞의 여섯 개부터\n골라 쓰면 됨.\n\n1. 눈높이\n2. 아래에서 올려다보기\n3. 위에서 내려다보기\n4. 화면 기울이기\n5. 머리 위에서 보기\n6. 바닥에서 올려다보기",
+        "상품을 힘있게 보이게 할 땐\n이렇게 넣어보셈.\n\n낮은 각도 촬영,\n위로 30도 올려다봄.\n신제품을 크게 배치.\n빛의 대비를 강하게 함.\n\n배치를 보여주려면\n머리 위 구도로 바꾸면 됨."
+      ],
+      "link_comment": "공식 프롬프트 모음\n\nhttps://lumalabs.ai/news/camera-angle-prompts",
+      "sources": [
+        {
+          "url": "https://x.com/VibeEverything/status/2126281683888722240",
+          "title": "X 글: 상품 사진 한 장도 낮은 각도와 머리 위 구도로 서로 다른 장면처럼 바뀜.",
+          "published_at": "2026-11-27T11:47:12+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://lumalabs.ai/news/camera-angle-prompts",
+          "title": "Camera Angle Prompts: 30 Shots to Reframe Any Scene",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-5.jpg",
+          "alt": "@vibeeverything X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@vibeeverything X 원글 이미지",
+          "source_url": "https://x.com/VibeEverything/status/2126281683888722240",
+          "sha256": "bf6a111bb983bc0ae032bcb8be6f7e0b936a49b73f9923445a0f88fee3ad40c7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "컨텐츠 470 · 클로드 화면에서 커넥터와 스킬을 플러그인 한곳에서 고름.",
+      "type": "evergreen",
+      "target": "업무 도구 연결할 대표",
+      "fmt": "공식 플러그인 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "어? 연결 메뉴가 하나 됐네\n\n클로드 화면에서\n커넥터와 스킬을\n플러그인 한곳에서 고름.\n\n아래에 이어서.",
+      "replies": [
+        "이제 나뉜 메뉴를 찾기보다\nPlugins를 열면 됨.\n\n도구를 연결하거나\n새 스킬을 가르치는 걸\n한곳에서 찾는 방식임.",
+        "공식 목록에는\n플러그인이 1만 개 넘게 뜸.\n\n문서와 디자인과 개발,\n영업과 생산성 도구를\n용도별로 골라보셈."
+      ],
+      "link_comment": "공식 플러그인 목록\n\nhttps://claude.ai/plugins",
+      "sources": [
+        {
+          "url": "https://x.com/lucas_flatwhite/status/2125009602706334097",
+          "title": "X 글: 클로드 화면에서 커넥터와 스킬을 플러그인 한곳에서 고름.",
+          "published_at": "2026-11-23T23:32:24+00:00",
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        },
+        {
+          "url": "https://claude.ai/plugins",
+          "title": "Sign in or create an account | Claude.ai",
+          "published_at": null,
+          "collected_at": "2026-11-29T09:21:06.683114+09:00",
+          "verified_at": "2026-11-29T09:26:50+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261204-6.jpg",
+          "alt": "@lucas_flatwhite X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucas_flatwhite X 원글 이미지",
+          "source_url": "https://x.com/lucas_flatwhite/status/2125009602706334097",
+          "sha256": "150743c29662cddccfe1bd7234aa0b9cfd1a836e4abaae1307dece4b2fdbeaa0"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
