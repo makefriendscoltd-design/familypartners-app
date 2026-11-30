@@ -10565,6 +10565,252 @@
           "sha256": "150743c29662cddccfe1bd7234aa0b9cfd1a836e4abaae1307dece4b2fdbeaa0"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 471 · SNS 문구와 해시태그부터 주간 캘린더까지 한 화면에 같이 보임.",
+      "type": "marketing",
+      "target": "인스타 글 돌려 쓰는 대표",
+      "fmt": "마케팅 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이걸 네 개로 묶었네\n\nSNS 문구와 해시태그부터\n주간 캘린더까지\n한 화면에 같이 보임.\n\n아래에 이어서.",
+      "replies": [
+        "위에서부터 이 순서임.\n\n1.\nSocial Media Posting\n2. Marketing Agent\n3. B2C Marketing\n4. GTM Skill",
+        "첫 스킬은 플랫폼별\n글과 해시태그와\n발행 일정을 짬.\n\n둘째는 바이럴 글과\n영상 대본과 전략을,\n셋째는 계정 세팅과\n웜업과 훅을 다룸.\n\n넷째는 고객 조사와\n콜드메일과 딜 관리를\n한 묶음으로 다룸.",
+        "전체 목록을 먼저 보면 됨.\n\nnpx skills add seb1n/awesome-ai-agent-skills --list\n\nSocial Media Posting\n골라 붙이면 됨."
+      ],
+      "link_comment": "깃허브 스킬 원문\n\nhttps://github.com/seb1n/awesome-ai-agent-skills/blob/HEAD/marketing-and-seo/social-media-posting/SKILL.md",
+      "sources": [
+        {
+          "url": "https://x.com/BBBang9900/status/2124978799817421216",
+          "title": "X 글: SNS 문구와 해시태그부터 주간 캘린더까지 한 화면에 같이 보임.",
+          "published_at": "2026-11-23T21:30:00+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://github.com/seb1n/awesome-ai-agent-skills/blob/HEAD/marketing-and-seo/social-media-posting/SKILL.md",
+          "title": "GitHub - seb1n/awesome-ai-agent-skills: 103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Curs",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-1.jpg",
+          "alt": "@bbbang9900 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bbbang9900 X 원글 이미지",
+          "source_url": "https://x.com/BBBang9900/status/2124978799817421216",
+          "sha256": "2d1e863e3f62c591b7ed16d4b9f4d1963d3fa5d1fbfbbe0d9594b768e0a4bd67"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 472 · 굵기와 둥글기를 밀면 같은 글자가 화면에서 바로 다른 인상으로 바뀜.",
+      "type": "evergreen",
+      "target": "웹 글꼴 고르는 대표",
+      "fmt": "무료 폰트 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 이게 둥글어지네\n\n굵기와 둥글기를 밀면\n같은 글자가 화면에서\n바로 다른 인상으로 바뀜.\n\n아래에 이어서.",
+      "replies": [
+        "사이트에서 직접 밀어보셈.\n\n1. 굵기 100부터 900\n2. 둥글기 0부터 100\n3. 글자 크기는 자동 조절\n4. 굵기마다 오블리크",
+        "I와 l과 1,\n0과 O를 나눠 보여줌.\n\n분수와 위첨자가 있고\n기호를 치면\n화살표 글자로 바뀜.\n\n가격은 0달러임.\n70개 넘는 언어를\n지원함."
+      ],
+      "link_comment": "공식 폰트 페이지\n\nhttps://allo.joshpuckett.me/",
+      "sources": [
+        {
+          "url": "https://x.com/designer_hyosin/status/2126762537236762825",
+          "title": "X 글: 굵기와 둥글기를 밀면 같은 글자가 화면에서 바로 다른 인상으로 바뀜.",
+          "published_at": "2026-11-28T19:37:56+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://allo.joshpuckett.me/",
+          "title": "Allo, your friendly neighborhood font",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-2.jpg",
+          "alt": "@designer_hyosin X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@designer_hyosin X 원글 이미지",
+          "source_url": "https://x.com/designer_hyosin/status/2126762537236762825",
+          "sha256": "8c8b94de303ec28b9ab60106478db74e4f5a964ef2765ae6d62517702ccd9a60"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 473 · UI 카드 480개에서 하나를 누르면 클로드용 프롬프트와 코드가 뜸.",
+      "type": "ai",
+      "target": "웹 화면 고치는 1인 대표",
+      "fmt": "UI 복사 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 다 움직이네?\n\nUI 카드 480개에서\n하나를 누르면 클로드용\n프롬프트와 코드가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "로그인과 결제와 FAQ,\nAI 프롬프트 입력창까지\n직접 눌러 볼 수 있음.\n\n마음에 드는 카드에서\nClaude로 복사를 누르면\n프롬프트가 복사됨.",
+        "스킬로 쓰려면\n터미널에 한 줄 넣으셈.\n\nnpx skills add Seokwoooo/lucian-uxui\n\n그다음 번호를 말하면\n해당 요소를 꺼내 씀."
+      ],
+      "link_comment": "공식 UI 모음\n\nhttps://lucianlabs.dev/uxui-prompt/",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2124854788546588837",
+          "title": "X 글: UI 카드 480개에서 하나를 누르면 클로드용 프롬프트와 코드가 뜸.",
+          "published_at": "2026-11-23T13:17:14+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://lucianlabs.dev/uxui-prompt/",
+          "title": "Lucian UX/UI Prompt",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-3.jpg",
+          "alt": "@lucian__03 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucian__03 X 원글 이미지",
+          "source_url": "https://x.com/lucian__03/status/2124854788546588837",
+          "sha256": "17e01d5b8584a4524f85670a5151512bcb364da7612acbf2e4d29d3d0355a8a7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 474 · 유튜브 링크를 모아 넣으면 노트북LM이 여러 영상을 한꺼번에 분석해 줌.",
+      "type": "evergreen",
+      "target": "유튜브 주제 찾는 판매자",
+      "fmt": "북마클릿 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이걸 한 번에 보네\n\n유튜브 링크를 모아 넣으면\n노트북LM이 여러 영상을\n한꺼번에 분석해 줌.\n\n아래에 이어서.",
+      "replies": [
+        "크롬 북마크 관리자를\n이 순서로 여셈.\n\nCtrl + Shift + O\n\n새 북마크 추가를 눌러\n두 기능을 등록함.\n\n1. 유튜브 링크 일괄 복사\n2. 노트북LM 소스 저장",
+        "유튜브에서 주제를 찾고\n필터를 이렇게 맞춤.\n\n3분에서 20분 롱폼\n조회수 인기순\n\n링크 복사 북마클릿을\n누르면 화면의 영상\n링크가 한꺼번에 복사됨.",
+        "노트북LM에서\n무엇을 조사할지 묻는 칸에\n복사한 링크를 붙임.\n\n노트북 북마클릿을 누르면\n영상 내용이 함께 분석됨.\n\n그 핵심으로 대본을\n다듬는 순서임."
+      ],
+      "link_comment": "공식 노트북LM\n\nhttps://notebooklm.google.com/",
+      "sources": [
+        {
+          "url": "https://x.com/ai_catbug/status/2125937620375028174",
+          "title": "X 글: 유튜브 링크를 모아 넣으면 노트북LM이 여러 영상을 한꺼번에 분석해 줌.",
+          "published_at": "2026-11-26T13:00:01+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://notebooklm.google.com/",
+          "title": "Gemini Notebook | Note Taking & Research Assistant Powered by AI",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-4.jpg",
+          "alt": "@ai_catbug X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ai_catbug X 원글 이미지",
+          "source_url": "https://x.com/ai_catbug/status/2125937620375028174",
+          "sha256": "c46fdd1c102413bf252ddd402996785a10734c98edcd637f3aeb8350789ce04a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 475 · 문장과 문서와 PDF까지 용도별 스킬 네 개로 나눠 둔 화면이 뜸.",
+      "type": "evergreen",
+      "target": "해외 문서 보는 판매자",
+      "fmt": "번역 스킬 비교",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헐 이게 네 개나 있네\n\n문장과 문서와 PDF까지\n용도별 스킬 네 개로\n나눠 둔 화면이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "위에서부터 이렇게 나뉨.\n\n1. Baoyu Translate\n2. Localhero\n3. I18n Ready\n4. Translate PDF",
+        "Baoyu Translate는\n문장과 문서를 번역함.\n\nLocalhero는 번역 뒤\n현지 표현으로 다듬음.\n\nI18n Ready는\n누락된 번역을 찾음.\n\nTranslate PDF는\nPDF를 통째로 번역함.",
+        "Baoyu 묶음은\n터미널 한 줄로 더함.\n\nnpx skills add jimliu/baoyu-skills\n\n전부 넣기보다 필요한\n스킬만 고르라고 적혀 있음."
+      ],
+      "link_comment": "깃허브 번역 원문\n\nhttps://github.com/jimliu/baoyu-skills",
+      "sources": [
+        {
+          "url": "https://x.com/BBBang9900/status/2124782507606573551",
+          "title": "X 글: 문장과 문서와 PDF까지 용도별 스킬 네 개로 나눠 둔 화면이 뜸.",
+          "published_at": "2026-11-23T08:30:01+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://github.com/jimliu/baoyu-skills",
+          "title": "GitHub - JimLiu/baoyu-skills:",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-5.png",
+          "alt": "GitHub - JimLiu/baoyu-skills 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - JimLiu/baoyu-skills 원문 화면",
+          "source_url": "https://github.com/jimliu/baoyu-skills",
+          "sha256": "b33f816437604aa91951e64ffce3aaff0b8af366eb00ffc37f6754bb464f4922"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "컨텐츠 476 · Claude-BugHunter를 열면 보안 스킬 85개와 명령어 16개가 같이 뜸.",
+      "type": "evergreen",
+      "target": "바이브코딩 서비스 운영자",
+      "fmt": "보안 스킬 설치법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "ㅋㅋㅋ 이게 한 묶음임\n\nClaude-BugHunter를 열면\n보안 스킬 85개와\n명령어 16개가 같이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "묶음 안에는 이게 있음.\n\n1. 보안 스킬 85개\n2. 명령어 16개\n3. 취약점 분류 24종\n4. 검증과 보고서 작성",
+        "클로드 코드 안에서\n두 줄을 차례로 넣으셈.\n\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
+        "본인 서비스의 범위를 적고\n보안 취약점을 점검해 달라\n요청하면 됨.\n\n설명한 주제에 맞는 스킬을\n자동으로 불러옴."
+      ],
+      "link_comment": "깃허브 보안 원문\n\nhttps://github.com/elementalsouls/Claude-BugHunter",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2125791871415013423",
+          "title": "X 글: Claude-BugHunter를 열면 보안 스킬 85개와 명령어 16개가 같이 뜸.",
+          "published_at": "2026-11-26T03:20:52+00:00",
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        },
+        {
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "title": "GitHub - elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 ski",
+          "published_at": null,
+          "collected_at": "2026-11-30T09:22:46.581572+09:00",
+          "verified_at": "2026-11-30T09:36:41+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261205-6.jpg",
+          "alt": "@lucian__03 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucian__03 X 원글 이미지",
+          "source_url": "https://x.com/lucian__03/status/2125791871415013423",
+          "sha256": "e5cb58c0efd58d3acefb034c5ad1a33a63b1470dc2401bf4865fc23081e55080"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
