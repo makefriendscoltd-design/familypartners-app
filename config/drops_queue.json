@@ -10811,6 +10811,252 @@
           "sha256": "e5cb58c0efd58d3acefb034c5ad1a33a63b1470dc2401bf4865fc23081e55080"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 477 · 자사몰 주소를 넣으면 챗GPT 인용 준비 점수와 고칠 순서가 화면에 뜸.",
+      "type": "ai",
+      "target": "자사몰 검색 점검할 대표",
+      "fmt": "AI 검색 점검법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 검색 점수가 바로 뜨네\n\n자사몰 주소를 넣으면\n챗GPT 인용 준비 점수와\n고칠 순서가 화면에 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "geo-seo-claude는\n클로드 코드용 스킬임.\n\n먼저 Python 3.10 이상,\nGit과 클로드 코드를\n준비해야 함.\n\n화면까지 뽑으려면\nPlaywright는 선택임.",
+        "맥과 리눅스는\n저장소의 설치 명령을\n터미널에 한 줄 넣음.\n\n윈도우는 Git Bash에서\n윈도우용 설치 파일을\n돌려야 함.",
+        "설치 뒤 클로드 코드를 열고\n사이트 주소로 실행함.\n\n/geo audit 내 사이트 주소\n\n홈과 사이트맵을 읽고\n인용 준비 점수와\n먼저 고칠 일을 뽑아줌."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/zubair-trabzada/geo-seo-claude",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2126888888786665813",
+          "title": "X 글: 자사몰 주소를 넣으면 챗GPT 인용 준비 점수와 고칠 순서가 화면에 뜸.",
+          "published_at": "2026-11-29T04:00:01+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+          "title": "GitHub - zubair-trabzada/geo-seo-claude: GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for a",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-1.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2126888888786665813",
+          "sha256": "fcf30ce9e60ca327dc82c81ee27000289cc1548a19bcf37ae63a0c8896c6fde3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 478 · 사진 한 장과 한마디로 고개를 숙였다 웃고 카메라를 보는 영상이 됨.",
+      "type": "marketing",
+      "target": "상품 인물컷 쓰는 대표",
+      "fmt": "감정 영상 기능 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋ 표정이 계속 바뀌네\n\n사진 한 장과 한마디로\n고개를 숙였다 웃고\n카메라를 보는 영상이 됨.\n\n아래에 이어서.",
+      "replies": [
+        "원문 결과는 차분한 표정에서\n천천히 고개를 숙이고\n수줍게 웃는 순서임.\n\n볼이 붉어지고\n손을 귀 옆으로 올린 뒤\n카메라 쪽으로 돌아봄.",
+        "Grok Imagine에서\n사진으로 영상을 만들고\n감정 한 줄을 넣으면 됨.\n\n상품 인물컷이라면\n이렇게 바꿔 넣어보셈.\n\n사진 속 인물이\n신제품을 처음 본 뒤\n놀라며 웃는 감정을\n영상으로 표현해 줘."
+      ],
+      "link_comment": "공식 영상 페이지\n\nhttps://grok.com/imagine/post/dde76851-f392-442b-87c2-e89f9f06e5f5",
+      "sources": [
+        {
+          "url": "https://x.com/noahvisualsx/status/2126546125234851953",
+          "title": "X 글: 사진 한 장과 한마디로 고개를 숙였다 웃고 카메라를 보는 영상이 됨.",
+          "published_at": "2026-11-28T05:18:00+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://grok.com/imagine/post/dde76851-f392-442b-87c2-e89f9f06e5f5",
+          "title": "Make your own video with Grok Imagine",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-2.jpg",
+          "alt": "@noahvisualsx X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@noahvisualsx X 원글 이미지",
+          "source_url": "https://x.com/noahvisualsx/status/2126546125234851953",
+          "sha256": "5fd839144a113e719d4e95e5266b0cb52137f38712601224d585c196c9c2c5ca"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 479 · 노트는 내 컴퓨터에 남고 화면엔 폴더 카드가 차곡차곡 보이는 Quiet임.",
+      "type": "evergreen",
+      "target": "자료 기록 쌓인 대표",
+      "fmt": "로컬 메모 앱 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 노트가 내 폴더에 남네\n\n노트는 내 컴퓨터에 남고\n화면엔 폴더 카드가\n차곡차곡 보이는 Quiet임.\n\n아래에 이어서.",
+      "replies": [
+        "노트는 내 컴퓨터의\n.md나 .xml 파일로 남음.\n\n계정 없이 쓸 수 있고\n아이클라우드나 Git으로\n원하는 방식대로 동기화함.",
+        "#이나 -를 치면\n마크다운 서식이 바뀜.\n\n노트 안에 화이트보드도\n바로 넣을 수 있고\n기존 옵시디언 자료도\n가져올 수 있음.",
+        "quiet 명령을 붙이면\nAI가 노트를 찾고 읽고\n고치는 내용이 바로 보임.\n\n저장할 때마다\n이전 내용도 버전으로 남음.\n\n아직 베타라는 점은\n먼저 확인하면 됨."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/s1dashu/quiet-md",
+      "sources": [
+        {
+          "url": "https://x.com/doodi_dev/status/2127255047461622231",
+          "title": "X 글: 노트는 내 컴퓨터에 남고 화면엔 폴더 카드가 차곡차곡 보이는 Quiet임.",
+          "published_at": "2026-11-30T04:15:00+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://github.com/s1dashu/quiet-md",
+          "title": "GitHub - s1dashu/quiet-md: Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with ",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-3.jpg",
+          "alt": "@doodi_dev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@doodi_dev X 원글 이미지",
+          "source_url": "https://x.com/doodi_dev/status/2127255047461622231",
+          "sha256": "952f1645bcb09498aa9c615814ebf80afbcd750c23dda0cbc65ae976df458b23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 480 · AI이솦 화면에서 챗GPT와 제미나이, 클로드 등 5종을 고름.",
+      "type": "evergreen",
+      "target": "AI 도구 처음 고를 대표",
+      "fmt": "무료 비교 실습 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 비교창이 한곳이네\n\nAI이솦 화면에서\n챗GPT와 제미나이,\n클로드 등 5종을 고름.\n\n아래에 이어서.",
+      "replies": [
+        "공식 사이트에서\n무료 회원가입부터 함.\n\n가입 뒤 AI 역량 진단을\n받으면 초급과 중급,\n고급 중 레벨을 알려줌.",
+        "AI 실습창에서는\n챗GPT와 제미나이,\n클로드와 엑사원,\n솔라를 바꿔 써볼 수 있음.\n\n그다음 추천 강좌와\n교재를 골라 보면 됨."
+      ],
+      "link_comment": "EBS 공식 페이지\n\nhttps://ebsai.co.kr/",
+      "sources": [
+        {
+          "url": "https://x.com/feednote_X/status/2127152340054782432",
+          "title": "X 글: AI이솦 화면에서 챗GPT와 제미나이, 클로드 등 5종을 고름.",
+          "published_at": "2026-11-29T21:26:53+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://ebsai.co.kr/",
+          "title": "AI이솦 | EBS 소프트웨어·인공지능 교육",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-4.jpg",
+          "alt": "@feednote_x X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@feednote_x X 원글 이미지",
+          "source_url": "https://x.com/feednote_X/status/2127152340054782432",
+          "sha256": "e274e8f2dbf4b18ab06e79e5f1aafa2f09af2272da49d8036e6f0a7a12558574"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 481 · AI 화면의 간격과 색을 151개 규칙으로 훑고 고칠 곳을 순서대로 찍음.",
+      "type": "evergreen",
+      "target": "랜딩페이지 납품할 대표",
+      "fmt": "깃허브 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아니 어긴 곳을 다 찍네\n\nAI 화면의 간격과 색을\n151개 규칙으로 훑고\n고칠 곳을 순서대로 찍음.\n\n아래에 이어서.",
+      "replies": [
+        "이름은\nrefactoring-ui-skill\n비공식 클로드 스킬임.\n\n디자인 규칙 151개를\n진단 기준으로 삼음.\n\n화면을 데스크톱과\n모바일로 띄워 훑음.",
+        "보는 순서는 이거임.\n\n1. 계층\n2. 간격\n3. 글자\n4. 색\n5. 깊이\n6. 이미지\n7. 마무리\n\n문제마다 심각도와\n규칙 번호와 현재 상태,\n고칠 값을 붙여줌.",
+        "설치는 클로드 코드에서\n두 줄 넣으면 됨.\n\n/plugin marketplace add edisonmbli/refactoring-ui-skill\n/plugin install refactoring-ui"
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/edisonmbli/refactoring-ui-skill",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2125363842805088368",
+          "title": "X 글: AI 화면의 간격과 색을 151개 규칙으로 훑고 고칠 곳을 순서대로 찍음.",
+          "published_at": "2026-11-24T23:00:02+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://github.com/edisonmbli/refactoring-ui-skill",
+          "title": "GitHub - edisonmbli/refactoring-ui-skill: Unofficial Claude Skill derived from the book Refactoring UI — a design rulebo",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-5.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2125363842805088368",
+          "sha256": "432ea69f7fde611cf1638e745862b91f62855a89c0bae338d707d057f2a66ccc"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "컨텐츠 482 · 회의록 폴더를 고르면 결정과 다음 일을 담은 1쪽 브리핑 파일이 생김.",
+      "type": "evergreen",
+      "target": "회의 기록 많은 대표",
+      "fmt": "데스크톱 도구 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 회의록이 한 장이 됐네\n\n회의록 폴더를 고르면\n결정과 다음 일을 담은\n1쪽 브리핑 파일이 생김.\n\n아래에 이어서.",
+      "replies": [
+        "OpenWorker 앱을 열고\nSettings에서\nModels & Keys를 고름.\n\n쓸 모델을 연결한 뒤\n회의록 폴더에만\n접근 권한을 주면 됨.",
+        "첫 요청은 이렇게 넣어보셈.\n\n이 폴더 회의록을 읽고\n결정한 일과 미정인 일,\n담당자와 다음 일을\n1쪽으로 정리해 줘.\n\n원본은 바꾸지 말고\n쓰기 전 확인을 받아.",
+        "결과는 브리핑 파일로 남고\n쓴 내용을 검토하면 됨.\n\n파일을 쓰거나 보내는 일은\n승인 화면에서 확인함.\n\n윈도우 설치 파일은\n아직 코드 서명 전이라\n경고창이 뜰 수 있음."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/andrewyng/openworker",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2127211345393394125",
+          "title": "X 글: 회의록 폴더를 고르면 결정과 다음 일을 담은 1쪽 브리핑 파일이 생김.",
+          "published_at": "2026-11-30T01:21:21+00:00",
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        },
+        {
+          "url": "https://github.com/andrewyng/openworker",
+          "title": "GitHub - andrewyng/openworker:",
+          "published_at": null,
+          "collected_at": "2026-12-01T21:22:29.959861+09:00",
+          "verified_at": "2026-12-01T21:29:10+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261206-6.png",
+          "alt": "GitHub - andrewyng/openworker 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - andrewyng/openworker 원문 화면",
+          "source_url": "https://github.com/andrewyng/openworker",
+          "sha256": "6a31fd6f736f84f1a466b3f2d3501dbf700c5b02558c5ff22dc6652d4bee7773"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
