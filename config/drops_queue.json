@@ -11057,6 +11057,253 @@
           "sha256": "6a31fd6f736f84f1a466b3f2d3501dbf700c5b02558c5ff22dc6652d4bee7773"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 483 · 아이디어를 클로드에 넣자 이사회와 가상 고객 등 11개 검토 결과가 뜸.",
+      "type": "ai",
+      "target": "사업 아이디어 검토하는 대표",
+      "fmt": "클로드 스킬 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 사업팀이 통째로 붙네\n\n아이디어를 클로드에 넣자\n이사회와 가상 고객 등\n11개 검토 결과가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 이사회부터 봄\n\n/founder-board\n\n아이디어를 던지면\n이사 3명이 채점하고\n투자와 보류와 거절로\n투표함.",
+        "2. 가상 고객을 붙임\n\n/founder-consumer\n\n소득과 습관이 다른\n100명의 거절 이유를\n모아 보여줌.\n\n실제 반응은 아니니\n왜 안 사는지만 보셈.",
+        "3. 숫자까지 이어봄\n\n/founder-cfo\n\n건당 공헌이익과\n하루 손익분기점,\n1년 월별 현금흐름을\n계산함.",
+        "4. 나머지 부서도 붙음\n\n경쟁사와 가격,\n오퍼와 브랜드,\n마케팅과 운영,\n런칭과 사업계획서를 봄.\n\n결과는 파일로 남아\n다음 담당자가 이어받음.",
+        "클로드 코드에서\n두 줄을 차례로 넣으셈.\n\n/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill"
+      ],
+      "link_comment": "스킬 사용법 원문\n\nhttps://seedtoon.app/column?p=dde1b3ca-c245-44fa-9337-36a2fbe71aa8",
+      "sources": [
+        {
+          "url": "https://x.com/Luicas_seedtoon/status/2125498775091446040",
+          "title": "X 글: 아이디어를 클로드에 넣자 이사회와 가상 고객 등 11개 검토 결과가 뜸.",
+          "published_at": "2026-11-25T07:56:12+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        },
+        {
+          "url": "https://seedtoon.app/column?p=dde1b3ca-c245-44fa-9337-36a2fbe71aa8",
+          "title": "AI 정보 - 씨앗툰",
+          "published_at": null,
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-1.jpg",
+          "alt": "@luicas_seedtoon X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@luicas_seedtoon X 원글 이미지",
+          "source_url": "https://x.com/Luicas_seedtoon/status/2125498775091446040",
+          "sha256": "f6d338daf0a6da87d4e8a68832e33f9d54291cecdc6f200e2107861f1c558d7b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 484 · 브랜드 캐릭터를 넣자 코발트빛 바다와 분홍 노을이 한 장에 뜸.",
+      "type": "marketing",
+      "target": "브랜드 캐릭터 만드는 대표",
+      "fmt": "시티팝 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 노을빛이 딱 앨범임\n\n브랜드 캐릭터를 넣자\n코발트빛 바다와\n분홍 노을이 한 장에 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 구도부터 넣으셈.\n\n1980년대 시티팝 감성\n넓은 가로 구도\n빈티지 오픈카 운전석\n차 밖 운전석 쪽 시점\n캐릭터는 앞을 봄",
+        "2. 배경을 붙이셈.\n\n코발트빛 바다\n야자수와 먼 도시\n분홍빛 주황 노을\n머리카락에 바닷바람",
+        "3. 질감을 마무리하셈.\n\n아날로그 필름 입자\n바랜 색과 망점 인쇄\n부드러운 빛 번짐\n낡은 앨범 재킷\n글자와 타이포 없음"
+      ],
+      "link_comment": "원문 프롬프트\n\nhttps://x.com/bad_sajang/status/2127423348070363560",
+      "sources": [
+        {
+          "url": "https://x.com/bad_sajang/status/2127423348070363560",
+          "title": "X 글: 브랜드 캐릭터를 넣자 코발트빛 바다와 분홍 노을이 한 장에 뜸.",
+          "published_at": "2026-11-30T15:23:46+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-2.jpg",
+          "alt": "@bad_sajang X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bad_sajang X 원글 이미지",
+          "source_url": "https://x.com/bad_sajang/status/2127423348070363560",
+          "sha256": "9e82897a0cd30cce65614df099cbd7f62c58932a4ab1c9a6fde044311866f4a6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 485 · 참고할 PPT를 올리면 먼저 HTML 미리보기, 그다음 수정할 PPTX가 뜸.",
+      "type": "evergreen",
+      "target": "제안서 자주 고치는 대표",
+      "fmt": "PPT 변환 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 PPT가 바로 고쳐짐?\n\n참고할 PPT를 올리면\n먼저 HTML 미리보기,\n그다음 수정할 PPTX가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 참고 자료부터 올리셈.\n\nPPT나 PDF,\n스크린샷과 함께\n개요나 발표 대본을 넣음.",
+        "2. 바로 PPT로 안 감.\n\nHTML로 먼저 보고\n확인 뒤 PPTX로 받음.",
+        "3. 이렇게 말해보셈.\n\n$ref-to-pptx로\n6페이지 보고서 만들어줘\n\n페이지마다 실제 내용에\n맞춰 달라고 덧붙이셈.",
+        "4. 마지막 파일도 대조함.\n\nPPT Master로 내보내고\n글꼴과 줄바꿈,\n사진 잘림과 위치를 봄.",
+        "설치 전 필요한 건\nPython 3.12 이상,\nNode.js 20 이상임.\n\n깃허브의 ZIP을 받아\nref-to-pptx로\n폴더 이름을 바꾸고\n스킬 폴더에 넣으셈."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/forguse/ref-to-pptx-skill",
+      "sources": [
+        {
+          "url": "https://x.com/doodi_dev/status/2127587236023513488",
+          "title": "X 글: 참고할 PPT를 올리면 먼저 HTML 미리보기, 그다음 수정할 PPTX가 뜸.",
+          "published_at": "2026-12-01T02:15:00+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        },
+        {
+          "url": "https://github.com/forguse/ref-to-pptx-skill",
+          "title": "GitHub - forguse/ref-to-pptx-skill: Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+          "published_at": null,
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-3.jpg",
+          "alt": "@doodi_dev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@doodi_dev X 원글 이미지",
+          "source_url": "https://x.com/doodi_dev/status/2127587236023513488",
+          "sha256": "83229fd519de58c623a21ee3806716ee23eb928837254004b045a4680313bece"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 486 · 앱 심사 점검 화면에서 개인정보와 결제, 회원탈퇴 위험을 먼저 잡음.",
+      "type": "evergreen",
+      "target": "앱 출시 앞둔 1인 대표",
+      "fmt": "앱 심사 점검법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "이야 치명적이면 제출을 막네\n\n앱 심사 점검 화면에서\n개인정보와 결제,\n회원탈퇴 위험을 먼저 잡음.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 다섯 곳을 봄\n\n개인정보와 권한\n인앱 결제 정책\n회원탈퇴 기능\n스토어 등록 정보\n플랫폼 심사 기준",
+        "2. 제출 전에 검사함\n\n위험한 부분과\n고칠 곳까지 알려줌.\n\n치명적이면 Hook이\n제출 명령을 막음.",
+        "3. 코드 몰라도 열어봄\n\n원문 체크리스트의\n첫 두 항목부터 보면 됨.\n\n실행되는 데모 계정,\n앱 동작에 맞는\n개인정보 양식을 봄."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/mjmirza/app-store-compliance",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2125847774067343789",
+          "title": "X 글: 앱 심사 점검 화면에서 개인정보와 결제, 회원탈퇴 위험을 먼저 잡음.",
+          "published_at": "2026-11-26T07:03:00+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        },
+        {
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "title": "GitHub - mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submissi",
+          "published_at": null,
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-4.jpg",
+          "alt": "@lucian__03 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucian__03 X 원글 이미지",
+          "source_url": "https://x.com/lucian__03/status/2125847774067343789",
+          "sha256": "c19badef7e50ed9724a10a3cf664c2b346f63ca6dd6db3c77eddc4e446ce9678"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 487 · 홍콩 4박 3일을 넣자 지도와 하루 동선, 예약할 일이 한 장에 뜸.",
+      "type": "evergreen",
+      "target": "휴가 준비 미룬 대표",
+      "fmt": "여행 페이지 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "ㅋㅋ 일정표가 지도까지 됨\n\n홍콩 4박 3일을 넣자\n지도와 하루 동선,\n예약할 일이 한 장에 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "지도에는 번호와\n점선 동선이 붙음.\n\n아침과 점심과 저녁,\n예약 마감 할 일도 뜸.",
+        "1. 처음부터 짜려면\n목적지와 날짜를 넣으셈.\n\n홍콩 4박 3일\n여행 계획 만들어줘",
+        "2. 이미 일정이 있으면\n그대로 붙여넣으셈.\n\n페이지로 바뀌고\n보완할 점도 몇 개 뜸.",
+        "3. 고칠 땐 HTML을\n다시 넣고 말하면 됨.\n\n셋째 날 일정을\n넷째 날로 옮겨줘\n\n글자는 오프라인에서도\n볼 수 있지만 지도와\n사진은 인터넷이 필요함.\n\n예약 전 공식 앱을 보셈."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/zexuanw958-svg/travel-plan-viz",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2127160686837162096",
+          "title": "X 글: 홍콩 4박 3일을 넣자 지도와 하루 동선, 예약할 일이 한 장에 뜸.",
+          "published_at": "2026-11-29T22:00:03+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        },
+        {
+          "url": "https://github.com/zexuanw958-svg/travel-plan-viz",
+          "title": "GitHub - zexuanw958-svg/travel-plan-viz: Migo · 旅行领航 —— 把旅行行程生成为单文件、可离线、手机优先的 HTML（交互地图+每日时间轴+出发前提醒）。Claude Code / Codex",
+          "published_at": null,
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-5.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2127160686837162096",
+          "sha256": "5d9789f7373eaf6e1be6e5775a8a5f283879aecb1125498d8625b5ea0f1cc207"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "컨텐츠 488 · 실제 미국 공공 데이터가 25km 육각 격자에 도시와 자원으로 표시됨.",
+      "type": "evergreen",
+      "target": "미국 지역 비교하는 대표",
+      "fmt": "데이터 지도 체험",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "대박 미국이 문명 지도가 됨\n\n실제 미국 공공 데이터가\n25km 육각 격자에\n도시와 자원으로 표시됨.\n\n아래에 이어서.",
+      "replies": [
+        "Opus 5.5가\n공공 데이터 31개를\n내려받아 맞춘 결과임.\n\n7시간과 코드 4만 5천 줄로\n작동하는 지도가 됨.",
+        "1. 화면을 움직여 봄\n\n끌어서 지도를 옮기고\n휠로 확대하면 됨.\n\n도시를 누르면 도시,\n땅을 누르면 주가 열림.",
+        "2. 렌즈를 바꿔봄\n\n지형과 인구, 소득,\n학위 렌즈를 골라봄.\n\nR을 누르면 자원이\n보였다가 숨겨짐.",
+        "3. 숫자 근거를 봄\n\nAlmanac을 열면\n공공 데이터 출처가 뜸.\n\n같은 화면은 링크로\n다시 열 수 있고\n이미지로도 받게 됨."
+      ],
+      "link_comment": "공식 지도 페이지\n\nhttps://karpathy.ai/usaciv/",
+      "sources": [
+        {
+          "url": "https://x.com/lucas_flatwhite/status/2125808594646106528",
+          "title": "X 글: 실제 미국 공공 데이터가 25km 육각 격자에 도시와 자원으로 표시됨.",
+          "published_at": "2026-11-26T04:27:19+00:00",
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        },
+        {
+          "url": "https://karpathy.ai/usaciv/",
+          "title": "usaciv — the United States as a strategy game",
+          "published_at": null,
+          "collected_at": "2026-12-02T09:20:59.024263+09:00",
+          "verified_at": "2026-12-02T09:36:32+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261207-6.jpg",
+          "alt": "@lucas_flatwhite X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucas_flatwhite X 원글 이미지",
+          "source_url": "https://x.com/lucas_flatwhite/status/2125808594646106528",
+          "sha256": "ef95fc05726c45a316b052ad058d2f7022c645e7c2a5b97dd8ef9e4265ad5de8"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
