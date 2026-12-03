@@ -11304,6 +11304,253 @@
           "sha256": "ef95fc05726c45a316b052ad058d2f7022c645e7c2a5b97dd8ef9e4265ad5de8"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 489 · 클로드 입력창에서 예약과 반복 확인을 명령어로 바로 돌림.",
+      "type": "ai",
+      "target": "클로드로 반복업무 돌리는 대표",
+      "fmt": "숨은 명령어 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 된다고?\n\n클로드 입력창에서\n예약과 반복 확인을\n명령어로 바로 돌림.\n기능 7개가 한 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "1. Tab\n회색 제안을 그대로 입력함.\n\n2. Esc 두 번\n빈 입력창에서 두 번 누르고\n코드와 대화 중\n돌릴 대상을 고름.\n\n3. 예약\n/schedule 평일 오전 9시에 주문 문의 5개 요약해줘\n\n컴퓨터를 꺼둬도\n정해둔 시간에 실행됨.",
+        "4. 곁다리 질문\n/btw 아까 원고 파일 이름이 뭐였지?\n\n하던 일은 그대로 두고\n짧은 답만 따로 받음.\n본 대화에도 안 쌓임.",
+        "5. 반복 확인\n/loop 10m 상품 영상 업로드 끝났는지 확인해줘\n\n현재 대화방이 켜져야\n계속 확인함.\n\n6. 단축키 보기\n맥은 Cmd+/\n윈도우는 Ctrl+/\n\n7. 자동 요약\n/autocompact 400k"
+      ],
+      "link_comment": "기능 30개 원문\n\nhttps://m.cafe.naver.com/claudeschool/7",
+      "sources": [
+        {
+          "url": "https://x.com/Luicas_seedtoon/status/2127309518073946410",
+          "title": "X 글: 클로드 입력창에서 예약과 반복 확인을 명령어로 바로 돌림.",
+          "published_at": "2026-11-30T07:51:27+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://m.cafe.naver.com/claudeschool/7",
+          "title": "클로드만 매일 쓰는 사람들도 은근히 모르는 비밀 코드 30가지",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-1.png",
+          "alt": "클로드만 매일 쓰는 사람들도 은근히 모르는 비밀 코드 30가지 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "클로드만 매일 쓰는 사람들도 은근히 모르는 비밀 코드 30가지 원문 화면",
+          "source_url": "https://m.cafe.naver.com/claudeschool/7",
+          "sha256": "95f5b843a9122c758209fe6241d91026cfd37d237b5584b05d11ea3c8db51a3a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 490 · Easel 작업대에서 소재를 찾고 만든 뒤 올리고 반응까지 읽음.",
+      "type": "marketing",
+      "target": "혼자 SNS 운영하는 브랜드 대표",
+      "fmt": "오픈소스 작업대 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 팀 하나네 ㄷㄷ\n\nEasel 작업대에서\n소재를 찾고 만든 뒤\n올리고 반응까지 읽음.\n다섯 단계가 한 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "1. 찾기\n실검과 업계 뉴스를 모아\n계정에 맞는 소재를 고름.\n\n2. 기획\n제목과 첫 줄과 대본을\n달력에 넣음.\n\n3. 만들기\n카드뉴스와 영상과\n음성을 실제 파일로 만듦.",
+        "4. 올리기\n제목과 글자 수와 비율을\n플랫폼에 맞춰 바꿈.\n\n5. 복기\n조회수와 댓글을 읽고\n계정 정보에 다시 쌓음.\n\n인스타와 유튜브와\n네이버는 목록에 없음.\n샤오홍슈 자동 발행은\n미리 보고 직접 올리셈.",
+        "웹 작업대는\n깃허브 원문에서 받은 뒤\n설치 파일을 실행함.\n\nbash setup.sh\n\n설치가 끝나면\neasel web\n\n브라우저 설정에서\n모델 키를 넣으면 됨."
+      ],
+      "link_comment": "Easel 깃허브 원문\n\nhttps://github.com/ZJU-REAL/Easel",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2127002131970277550",
+          "title": "X 글: Easel 작업대에서 소재를 찾고 만든 뒤 올리고 반응까지 읽음.",
+          "published_at": "2026-11-29T11:30:00+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://github.com/ZJU-REAL/Easel",
+          "title": "GitHub - ZJU-REAL/Easel: An open-source AI agent for social media — discover trends, create content, publish everywhere,",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-2.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2127002131970277550",
+          "sha256": "bd4d19fc8a9bf1c68c42a68ba6ed3b6f5996909861744befb9e53c2d7a2a150b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 491 · 상품 사진 세 장을 넣으면 라벨과 병 모양을 지킨 광고 영상으로 이어짐.",
+      "type": "evergreen",
+      "target": "상품 영상을 만드는 쇼핑몰 대표",
+      "fmt": "영상 프롬프트 공식",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 콘티가 프롬프트네\n\n상품 사진 세 장을 넣으면\n라벨과 병 모양을 지킨\n광고 영상으로 이어짐.\nMAGI-2 예시 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 비디오에서\n비디오 만들기를 누르고\n모델에 MAGI-2를 넣음.\n\n텍스트와 프레임과\n레퍼런스 중 하나를 고름.\n사진은 올린 뒤\nImage 1처럼 이름 붙임.",
+        "프롬프트 순서는 여섯 개임.\n\n1. 피사체\n2. 장면\n3. 액션\n4. 조명\n5. 카메라\n6. 사운드\n\n대사는 그대로 적고\n소리마다 이름을 붙임.",
+        "상품 광고라면\n정면과 좌우 사진을 넣고\n각 사진의 역할을 적으셈.\n\n라벨과 병 모양은 고정,\n배경과 조명은 따로 적음.\n\n움직이는 것과\n고정할 것도 나눠 적으셈."
+      ],
+      "link_comment": "공식 MAGI-2 가이드\n\nhttps://higgsfield.ai/ko/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work",
+      "sources": [
+        {
+          "url": "https://x.com/VibeEverything/status/2126624160558579951",
+          "title": "X 글: 상품 사진 세 장을 넣으면 라벨과 병 모양을 지킨 광고 영상으로 이어짐.",
+          "published_at": "2026-11-28T10:28:05+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://higgsfield.ai/ko/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work",
+          "title": "MAGI-2 프롬프트 가이드: 효과가 검증된 프롬프트와 설정 10가지 (2026)",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-3.jpg",
+          "alt": "@vibeeverything X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@vibeeverything X 원글 이미지",
+          "source_url": "https://x.com/VibeEverything/status/2126624160558579951",
+          "sha256": "45f5f8319763bb9d8053c4fa5f6e71fbf77a7cb9752a8faf3d8099da45e992f9"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 492 · Firecrawl MCP가 검색과 페이지 수집, 사이트 주소 목록을 한 화면에서 다룸.",
+      "type": "evergreen",
+      "target": "경쟁 상품을 조사하는 셀러",
+      "fmt": "웹 수집 도구 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋ 웹을 통째로 읽네\n\nFirecrawl MCP가\n검색과 페이지 수집,\n사이트 주소 목록을\n한 화면에서 다룸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 검색과 긁기\n검색 결과와 페이지 본문을\n함께 가져옴.\n\n2. 사이트 훑기\ncrawl은 여러 페이지,\nmap은 주소 목록을 뽑음.\n\n3. 읽기 좋게 정리\n본문을 마크다운으로 바꾸고\nPDF와 문서도 읽음.",
+        "원문에 있는 원격 서버를\nMCP 지원 앱에 연결함.\n\n무료 구간에서는\n검색과 긁기와 문서 읽기\n세 기능을 쓸 수 있음.",
+        "경쟁 상품을 볼 때는\n이용약관부터 확인하고\n페이지 주소별로\n가격과 구성을 모아\n표로 정리하라고 시키셈."
+      ],
+      "link_comment": "Firecrawl 깃허브\n\nhttps://github.com/firecrawl/firecrawl-mcp-server",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2126639745765691666",
+          "title": "X 글: Firecrawl MCP가 검색과 페이지 수집, 사이트 주소 목록을 한 화면에서 다룸.",
+          "published_at": "2026-11-28T11:30:01+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+          "title": "GitHub - firecrawl/firecrawl-mcp-server: Official Firecrawl MCP server, the context API for AI agents: search, scrape, a",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-4.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2126639745765691666",
+          "sha256": "972bf2c1a0a1d09fa3b873d24696f75cef1da48c18187503b5f2a0718dca0773"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 493 · Blender Skills 화면에 모델링부터 렌더링까지 스킬 28개가 단계별로 뜸.",
+      "type": "evergreen",
+      "target": "3D 상품컷이 필요한 제작자",
+      "fmt": "블렌더 스킬 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 3D 공정이 다 있네\n\nBlender Skills 화면에\n모델링부터 렌더링까지\n스킬 28개가 단계별로 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "스킬은 이 순서로 이어짐.\n\n1. 모델링과 UV\n2. 텍스처와 베이킹\n3. 리깅과 애니메이션\n4. 옷과 머리카락\n5. 날씨와 시뮬레이션\n6. 렌더링과 검사",
+        "블렌더 5.2 이상이\n먼저 깔려 있어야 함.\n\n클로드 코드에서는\n아래 두 줄을 입력함.\n\n/plugin marketplace add EL4CTEO/blender-skills\n/plugin install blender-agent-skills@blender-agent-skills\n\nMCP가 연결돼 있으면\n열린 블렌더에서 돌고,\n없으면 뒤에서 실행됨."
+      ],
+      "link_comment": "블렌더 스킬 원문\n\nhttps://github.com/EL4CTEO/blender-skills",
+      "sources": [
+        {
+          "url": "https://x.com/unjeon_auto/status/2127720905392693303",
+          "title": "X 글: Blender Skills 화면에 모델링부터 렌더링까지 스킬 28개가 단계별로 뜸.",
+          "published_at": "2026-12-01T11:06:09+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://github.com/EL4CTEO/blender-skills",
+          "title": "GitHub - EL4CTEO/blender-skills: Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, ",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-5.jpg",
+          "alt": "@unjeon_auto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@unjeon_auto X 원글 이미지",
+          "source_url": "https://x.com/unjeon_auto/status/2127720905392693303",
+          "sha256": "768c5ec896f37238142f240f97fa4b2c6b4bce470b7196768959434dce5b93da"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "컨텐츠 494 · ui taste를 부르면 실제 제품 화면에서 글꼴과 색 값을 찾고 가까운 화면 3개를 꺼냄.",
+      "type": "evergreen",
+      "target": "직접 랜딩페이지를 고치는 대표",
+      "fmt": "화면 레퍼런스 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헐 화면 맛이 다르겠네\n\nui taste를 부르면\n실제 제품 화면에서\n글꼴과 색 값을 찾고\n가까운 화면 3개를 꺼냄.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 보기\nDESIGN.md와 토큰,\n구성요소부터 살펴봄.\n\n2. 화면 찾기\n가까운 화면을 3개까지\n값과 함께 꺼냄.\n\n3. 화면 만들기\n기존 구성요소로 만듦.\n\n4. 다시 보기\n1440과 390 폭에서\n화면을 점검함.",
+        "클로드 코드에서\n아래 두 줄을 넣음.\n\n/plugin marketplace add rob1-alt/ui-taste\n/plugin install ui-taste@ui-taste\n\n설치 뒤 이렇게 시키셈.\n\n상품 가격 페이지가\n너무 뻔해 보임.\n비슷한 화면을 찾아\n우리 디자인에 맞게 고쳐줘.",
+        "프로젝트에 DESIGN.md나\n디자인 토큰이 있으면\n그 기준이 먼저임.\n\n코드와 설명은 MIT지만\n참고 화면은 가져다 쓰지 마셈.\n\n화면 검색에는 Python 3,\n점검은 Playwright가 필요함."
+      ],
+      "link_comment": "ui taste 깃허브\n\nhttps://github.com/rob1-alt/ui-taste",
+      "sources": [
+        {
+          "url": "https://x.com/aeng_kkang/status/2127925464077603141",
+          "title": "X 글: ui taste를 부르면 실제 제품 화면에서 글꼴과 색 값을 찾고 가까운 화면 3개를 꺼냄.",
+          "published_at": "2026-12-02T00:39:00+00:00",
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        },
+        {
+          "url": "https://github.com/rob1-alt/ui-taste",
+          "title": "GitHub - rob1-alt/ui-taste: UI taste for coding agents: real screens from well-designed products, measured tokens, refer",
+          "published_at": null,
+          "collected_at": "2026-12-03T09:21:22.351944+09:00",
+          "verified_at": "2026-12-03T09:30:03+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261208-6.png",
+          "alt": "GitHub - rob1-alt/ui-taste 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - rob1-alt/ui-taste 원문 화면",
+          "source_url": "https://github.com/rob1-alt/ui-taste",
+          "sha256": "c118ae44ce5e5bc2f54e236929663c84b13a2936ecfb57c11af9403516d5957c"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
