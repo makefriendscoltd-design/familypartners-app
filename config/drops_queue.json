@@ -11551,6 +11551,251 @@
           "sha256": "c118ae44ce5e5bc2f54e236929663c84b13a2936ecfb57c11af9403516d5957c"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 495 · AI가 짠 저장소를 넣자 왜 이렇게 만들었냐는 질문이 차례로 뜨는 화면임.",
+      "type": "ai",
+      "target": "AI 홈페이지를 넘겨받은 대표",
+      "fmt": "클로드 코드 이해 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 질문만 던진다고?\n\nAI가 짠 저장소를 넣자\n왜 이렇게 만들었냐는\n질문이 차례로 뜨는 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "rederive는 답을\n대신 풀어주지 않음.\n\n저장소의 목적부터 묻고\n각 부분을 다시\n설계하게 질문함.\n\n배경 에이전트는\n파일과 연결 관계,\n바뀐 기록을 읽음.",
+        "먼저 프로젝트 폴더에서\n이 명령을 넣음.\n\nnpx skills add EricJujianZou/rederive\n\n클로드 코드에서\n/rederive\n\n문제가 5개에서 10개로\n만들어진 뒤 차례로 뜸.\n\n두 번 틀리면\n풀이 그림도 제안함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/EricJujianZou/rederive",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2128504537036288097",
+          "title": "X 글: AI가 짠 저장소를 넣자 왜 이렇게 만들었냐는 질문이 차례로 뜨는 화면임.",
+          "published_at": "2026-12-03T15:00:01+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://github.com/EricJujianZou/rederive",
+          "title": "GitHub - EricJujianZou/rederive: Explain code that AI wrote for you, in an interview or at work. An open source Claude C",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-1.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2128504537036288097",
+          "sha256": "86ae4bbf1138345466948fc4aa51d4da6335954050d9e0277e6a4eb869db06b8"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 496 · 관심사를 일로 묶는 일곱 가지 생각이 세 장 화면으로 이어짐.",
+      "type": "marketing",
+      "target": "관심사를 상품으로 묶을 1인 대표",
+      "fmt": "무료 사업 글 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 관심사가 다 재료였네\n\n관심사를 일로 묶는\n일곱 가지 생각이\n세 장 화면으로 이어짐.\n\n아래에 이어서.",
+      "replies": [
+        "글은 먼저\n전문화의 한계를 짚고\n세 가지를 꺼냄.\n\n1. 자기 교육\n2. 자기 이익\n3. 자급자족",
+        "그다음 관심사를\n따로 버리지 말고\n서로 연결해 만들라고 함.\n\n심리와 디자인,\n영업과 철학처럼\n교차점에서 관점을 찾음.\n\n공식 페이지에는\n무료 책도 함께 열려 있음."
+      ],
+      "link_comment": "공식 뉴스레터\n\nhttps://letters.thedankoe.com/",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2127299159627895008",
+          "title": "X 글: 관심사를 일로 묶는 일곱 가지 생각이 세 장 화면으로 이어짐.",
+          "published_at": "2026-11-30T07:10:17+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://letters.thedankoe.com/",
+          "title": "future/proof | DAN KOE | Substack",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-2.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2127299159627895008",
+          "sha256": "85357199d4e23b0673d6f2aa8c34b633538c481b162dfaa99a53de6534d449c5"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 497 · 머리 메시와 참고 그림을 넣자 색과 결이 입혀진 게임용 GLB가 보임.",
+      "type": "evergreen",
+      "target": "3D 캐릭터를 파는 제작자",
+      "fmt": "머리 재질 도구 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 머리카락이 구워지네\n\n머리 메시와 참고 그림을\n넣자 색과 결이 입혀진\n게임용 GLB가 보임.\n\n아래에 이어서.",
+      "replies": [
+        "형태는 머리 메시가 정함.\n참고 그림은 색과\n머리 결을 정함.\n\n앞에서 안 보이는\n뒤와 안쪽 면은\n앞면 색을 이어 채움.\n\n원문 결과는\n테스트 작업물임.",
+        "파이썬 3을 준비하고\n폴더에서 설치함.\n\npip install -r requirements.txt\n\n그다음 머리 GLB와\n헤어스타일 그림을 넣음.\n\n결과는 baked 폴더의\nhair.glb로 나옴.",
+        "그림은 정수리와 앞머리,\n옆과 끝까지 보여야 함.\n\n얼굴은 빼고\n투명 배경이나\n단색 배경을 써야 함.\n\n실루엣 차이가 크면\n색을 쓰지 않고 경고함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/criel2019/hair-material",
+      "sources": [
+        {
+          "url": "https://x.com/Goguma_93/status/2128130693687599520",
+          "title": "X 글: 머리 메시와 참고 그림을 넣자 색과 결이 입혀진 게임용 GLB가 보임.",
+          "published_at": "2026-12-02T14:14:30+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://github.com/criel2019/hair-material",
+          "title": "GitHub - criel2019/hair-material: Bake hair materials from a base mesh and a reference image",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-3.jpg",
+          "alt": "@goguma_93 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@goguma_93 X 원글 이미지",
+          "source_url": "https://x.com/Goguma_93/status/2128130693687599520",
+          "sha256": "f22c2290c4c1d8b74d077115a73f1be5a588294a3dbefa8548443838efcf037f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 498 · 바위 가장자리에 북실한 이끼가 움직이고 32겹 단면이 잡힌 화면임.",
+      "type": "evergreen",
+      "target": "3D 배경을 만드는 스튜디오",
+      "fmt": "이끼 셰이더 적용",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋ 잎이 한 장도 없네\n\n바위 가장자리에\n북실한 이끼가 움직이고\n32겹 단면이 잡힌 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "이끼를 따로 만들지 않고\n바위 표면을 조금씩\n바깥으로 밀어냄.\n\n이끼 단면을 32겹\n쌓아 북실한 끝을 만듦.",
+        "연결할 파일은 둘임.\n\n1. Shell.gdshader\n2. instanciateShell.gd\n\nGodot 프로젝트에 넣고\n밀도와 껍질 수,\n길이와 간격을 조절함.\n\n잔디와 털에도 쓰는\n셀 텍스처 방식임."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Neokoldstudio/shell-texturing",
+      "sources": [
+        {
+          "url": "https://x.com/OhChadol/status/2127072358506864867",
+          "title": "X 글: 바위 가장자리에 북실한 이끼가 움직이고 32겹 단면이 잡힌 화면임.",
+          "published_at": "2026-11-29T16:09:04+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://github.com/Neokoldstudio/shell-texturing",
+          "title": "GitHub - Neokoldstudio/shell-texturing: This is an implementation of a simple shell texturing material to simulate fur, ",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-4.jpg",
+          "alt": "@ohchadol X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ohchadol X 원글 이미지",
+          "source_url": "https://x.com/OhChadol/status/2127072358506864867",
+          "sha256": "29f92b9780eac5d61c879dcabc1e68330536396f34a0e701d90be8d4beeafc69"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 499 · 아마존 Ergo 화면에 1.1조와 550억, 100만 맥락창이 같이 뜸.",
+      "type": "evergreen",
+      "target": "AI 개발 외주를 관리하는 대표",
+      "fmt": "오픈 모델 사양 보기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 맥락창이 100만이네\n\n아마존 Ergo 화면에\n1.1조와 550억,\n100만 맥락창이 같이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "Ergo는 코딩과\n에이전트 작업용\n오픈 가중치 모델임.\n\n전체 1.1조 중\n토큰마다 550억이\n활성화되는 구조임.",
+        "공식 화면에서는\nAmazon Bedrock과\n직접 내려받기를 고름.\n\n직접 받는 파일은\n정밀도에 따라\n626GB부터 2.22TB임.",
+        "이미지는 못 읽고\n텍스트만 다룸.\n\n긴 작업도 결과는\n직접 시험하고\n검토하라고 적혀 있음."
+      ],
+      "link_comment": "공식 모델 페이지\n\nhttps://huggingface.co/Amazon-FMR/Ergo",
+      "sources": [
+        {
+          "url": "https://x.com/Alisvolatprop12/status/2127994360369435047",
+          "title": "X 글: 아마존 Ergo 화면에 1.1조와 550억, 100만 맥락창이 같이 뜸.",
+          "published_at": "2026-12-02T05:12:46+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "title": "Amazon-FMR/Ergo · Hugging Face",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-5.jpg",
+          "alt": "@alisvolatprop12 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@alisvolatprop12 X 원글 이미지",
+          "source_url": "https://x.com/Alisvolatprop12/status/2127994360369435047",
+          "sha256": "b472270741f47975904c42b6687cc98eb9e6d3578246278d219de0f84308b028"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "컨텐츠 500 · Heretic 깃허브 맨 위에 읽기 전용 안내가 뜨고 기능 목록은 그대로 남음.",
+      "type": "evergreen",
+      "target": "로컬 AI 답변을 다듬는 대표",
+      "fmt": "로컬 모델 조정 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 저장소가 봉인됐네\n\nHeretic 깃허브 맨 위에\n읽기 전용 안내가 뜨고\n기능 목록은 그대로 남음.\n\n아래에 이어서.",
+      "replies": [
+        "원래 기능은\n로컬 언어 모델의\n말투와 행동을 바꾸는 것임.\n\n기본값은 거절 줄이기임.\n다른 설정으로\n기계 말투와 아첨,\n답변 길이를 조절함.",
+        "파이썬 3.10 이상과\nPyTorch 2.6 이상을\n먼저 준비함.\n\npip install -U heretic-llm\n\n이어서 바꿀 모델을\n명령 뒤에 붙여 실행함.\n\n저장과 시험 대화,\n벤치마크를 고를 수 있음.",
+        "원 저장소는\n읽기 전용으로 봉인됐고\n후계자도 정하지 않음.\n\n기여자들이 각자\n포크를 내기 시작함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/p-e-w/heretic/issues/601",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2127208238663786882",
+          "title": "X 글: Heretic 깃허브 맨 위에 읽기 전용 안내가 뜨고 기능 목록은 그대로 남음.",
+          "published_at": "2026-11-30T01:09:00+00:00",
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        },
+        {
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "title": "GitHub - p-e-w/heretic: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, ",
+          "published_at": null,
+          "collected_at": "2026-12-04T09:21:32.100097+09:00",
+          "verified_at": "2026-12-04T09:29:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261209-6.png",
+          "alt": "GitHub - p-e-w/heretic 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - p-e-w/heretic 원문 화면",
+          "source_url": "https://github.com/p-e-w/heretic/issues/601",
+          "sha256": "b1306472aaf01515a610687af42d7fab780f61d1ffe76967873d99cdff6c58bb"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
