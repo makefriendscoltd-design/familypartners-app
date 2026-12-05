@@ -11796,6 +11796,250 @@
           "sha256": "b1306472aaf01515a610687af42d7fab780f61d1ffe76967873d99cdff6c58bb"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 501 · 영상을 챗GPT에 넣자 광고 초안이 생기고 색과 장면을 다시 고치는 편집 화면이 이어짐.",
+      "type": "ai",
+      "target": "상품 영상을 고치는 자사몰 대표",
+      "fmt": "챗GPT 영상 편집",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이건 진짜 반갑다\n\n영상을 챗GPT에 넣자\n광고 초안이 생기고\n색과 장면을 다시 고치는\n편집 화면이 이어짐.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 챗GPT에\n상품 영상을 올리고\n광고 콘셉트를 적음.\n\n캡컷이 초안을 만들면\n제품 색을 바꾸고\n장면과 전환을 고침.",
+        "연결 순서는 이거임.\n\n1. 챗GPT 데스크톱에서\nCodex 모드로 바꿈.\n2. 공식 설치 문구를\n붙여넣고 연결함.\n3. 주제와 길이,\n형식과 영상을 넣음.\n4. 초안을 고친 뒤\n캡컷에서 내보냄."
+      ],
+      "link_comment": "캡컷 공식 안내\n\nhttps://www.capcut.com/tools/capcut-x-codex",
+      "sources": [
+        {
+          "url": "https://x.com/Ai_Vaidehi/status/2127598983782772848",
+          "title": "X 글: 영상을 챗GPT에 넣자 광고 초안이 생기고 색과 장면을 다시 고치는 편집 화면이 이어짐.",
+          "published_at": "2026-12-01T03:01:41+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://www.capcut.com/tools/capcut-x-codex",
+          "title": "ChatGPT Video Generator & Editor: Make Videos in ChatGPT | CapCut",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-1.jpg",
+          "alt": "@ai_vaidehi X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ai_vaidehi X 원글 이미지",
+          "source_url": "https://x.com/Ai_Vaidehi/status/2127598983782772848",
+          "sha256": "20c028edfad2c606964c6524c4327b977a73ddce1c3dbe8dbb6095e19c0b5b73"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 502 · 포스터 한 장을 넣자 글자와 제품, 배경이 투명 PNG로 따로 갈린 결과가 나란히 보임.",
+      "type": "marketing",
+      "target": "포스터를 자주 바꾸는 쇼핑몰 운영자",
+      "fmt": "무료 레이어 분리",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 된다고?\n\n포스터 한 장을 넣자\n글자와 제품, 배경이\n투명 PNG로 따로 갈린\n결과가 나란히 보임.\n\n아래에 이어서.",
+      "replies": [
+        "완성된 그림을 넣으면\n배경과 소품,\n글자와 캐릭터가 갈림.\n\n2D 캐릭터라면\n눈과 입, 머리와 옷,\n팔다리까지 나뉨.",
+        "설치할 건 없음.\n\n1. 브라우저에서\n무료 데모를 엶.\n2. 사진을 올림.\n3. 나눌 레이어 수를 고름.\n4. 투명 PNG로 저장함."
+      ],
+      "link_comment": "허깅페이스 데모\n\nhttps://huggingface.co/spaces/inclusionAI/Ming-Image-0.2-Design-Layer",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2128652776020541689",
+          "title": "X 글: 포스터 한 장을 넣자 글자와 제품, 배경이 투명 PNG로 따로 갈린 결과가 나란히 보임.",
+          "published_at": "2026-12-04T00:49:04+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://huggingface.co/spaces/inclusionAI/Ming-Image-0.2-Design-Layer",
+          "title": "Ming Image Layer Decomposition Studio - a Hugging Face Space by inclusionAI",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-2.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2128652776020541689",
+          "sha256": "11ed804737a8eae3c428cf241b688473817bb08de89284b66b42c861e3bfda88"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 503 · 클로드 스킬을 붙이자 둥근 카드와 네온 대신 비대칭 격자와 여백이 잡힌 사이트가 뜸.",
+      "type": "evergreen",
+      "target": "사이트를 직접 만드는 1인 창업자",
+      "fmt": "클로드 디자인 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이건 제대로네\n\n클로드 스킬을 붙이자\n둥근 카드와 네온 대신\n비대칭 격자와 여백이\n잡힌 사이트가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "순서는 세 단계임.\n\n1. frontend-design을\n.claude/skills에 넣음.\n2. 미학과 배치,\n색을 먼저 잡으라 함.\n3. 첫 결과의\nAI 클리셰를 고치게 함.",
+        "빼는 건 세 묶음임.\n\n보라와 파랑 그라데이션\n네온 그림자\n둥근 카드 3열\n대문자 영문 라벨",
+        "대신 네 기준을 넣음.\n\n1. 바탕과 잉크 2색\n포인트 1색\n2. 비대칭 격자\n세로 제목 한 덩어리\n3. 명조 제목과 본문\n숫자는 tabular-nums\n4. 테두리 대신 여백\n선은 1줄만 둠."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/anthropics/skills",
+      "sources": [
+        {
+          "url": "https://x.com/bujaro_ai/status/2127824757886271724",
+          "title": "X 글: 클로드 스킬을 붙이자 둥근 카드와 네온 대신 비대칭 격자와 여백이 잡힌 사이트가 뜸.",
+          "published_at": "2026-12-01T17:58:50+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://github.com/anthropics/skills",
+          "title": "GitHub - anthropics/skills: Public repository for Agent Skills",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-3.jpg",
+          "alt": "@bujaro_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bujaro_ai X 원글 이미지",
+          "source_url": "https://x.com/bujaro_ai/status/2127824757886271724",
+          "sha256": "776d5963465b682a7ae2a618551bbb7f09959bdf5a667b5ff000369e73b126bd"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 504 · 무료 사진 속 원들이 같은 자리에 맞춰져 5초 매치 컷으로 이어지는 영상이 나옴.",
+      "type": "evergreen",
+      "target": "브랜드 영상을 만드는 콘텐츠 제작자",
+      "fmt": "매치 컷 만들기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 눈을 못 떼겠네\n\n무료 사진 속 원들이\n같은 자리에 맞춰져\n5초 매치 컷으로\n이어지는 영상이 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "1. 클로드에\n퍼블릭 도메인 사진만\n쓰라고 먼저 박아둠.\n\n위키미디어 커먼즈\n유로피아나\n인터넷 아카이브\n미국 의회도서관\n스미스소니언 오픈 액세스\n레이크스 미술관\n메트로폴리탄 미술관",
+        "2. 이렇게 부탁함.\n\n이 무료 사진들로\n원형 상품이 이어지는\n5초 매치 컷을 만들어주셈.\n\n3. 클로드가\n둥근 물체를 찾아\n같은 자리에 맞추고\n최종 영상을 렌더링함.\n\n4. 원 대신\n삼각형이나 별을 넣어\n다른 버전으로 바꿈."
+      ],
+      "link_comment": "무료 원문 안내\n\nhttps://simplifyingai.co/",
+      "sources": [
+        {
+          "url": "https://x.com/simplifyinAI/status/2127604374159630714",
+          "title": "X 글: 무료 사진 속 원들이 같은 자리에 맞춰져 5초 매치 컷으로 이어지는 영상이 나옴.",
+          "published_at": "2026-12-01T03:23:06+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://simplifyingai.co/",
+          "title": "Home | Simplifying AI",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-4.jpg",
+          "alt": "@simplifyinai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@simplifyinai X 원글 이미지",
+          "source_url": "https://x.com/simplifyinAI/status/2127604374159630714",
+          "sha256": "786be296eadb3dd245b510d91ee74b17281442388022d1dda515a99dbc6f1ae3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 505 · 글이나 사진을 넣자 조명과 그림자가 움직이는 6초 픽셀 영상이 생김.",
+      "type": "evergreen",
+      "target": "레트로 홍보물을 만드는 공방 대표",
+      "fmt": "픽셀 영상 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이건 진짜 소름 돋네\n\n글이나 사진을 넣자\n조명과 그림자가 움직이는\n6초 픽셀 영상이 생김.\n\n아래에 이어서.",
+      "replies": [
+        "픽셀 그림을 붙이는 대신\n깊이와 재질을 나누고\n빛과 그림자를 계산함.\n\n정해 둔 팔레트에 맞춰\n픽셀로 다시 찍어냄.",
+        "글이나 사진,\n스케치 한 장이면 됨.\n주제와 분위기,\n색과 크기, 길이를 적음.\n\n저녁 공방의 쇼윈도를\n6초 픽셀 영상으로\n만들어주셈.\nMP4와 GIF로 받음.",
+        "마지막에 스킬을 붙임.\n\nnpx skills add xikhar/pixelcore\n\n브라우저는 WebGL2,\n실행은 Node.js 22 이상과\n크롬이 필요함.\n\nMP4와 GIF에는\nffmpeg가 선택 사항임."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/xikhar/pixelcore",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2128837225509199957",
+          "title": "X 글: 글이나 사진을 넣자 조명과 그림자가 움직이는 6초 픽셀 영상이 생김.",
+          "published_at": "2026-12-04T13:02:01+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://github.com/xikhar/pixelcore",
+          "title": "GitHub - xikhar/pixelcore: An Agent Skill for making pixel art games and animations",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-5.jpg",
+          "alt": "@s21walker X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s21walker X 원글 이미지",
+          "source_url": "https://x.com/s21walker/status/2128837225509199957",
+          "sha256": "07333e56f0aafab16d8821aebcdbae6f768a6078bd28572767feaf9ed52bbe13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "컨텐츠 506 · Grok Bot 안내서 19편이 무료로 한곳에 묶였고 메일과 일정, 영업과 CS 설정이 차례로 보임.",
+      "type": "evergreen",
+      "target": "영업과 고객관리를 혼자 맡은 1인 대표",
+      "fmt": "공식 업무 안내서",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 이걸 통째로 풀었네\n\nGrok Bot 안내서 19편이\n무료로 한곳에 묶였고\n메일과 일정, 영업과 CS\n설정이 차례로 보임.\n\n아래에 이어서.",
+      "replies": [
+        "19편은 이렇게 나뉨.\n\n1. 입문 3편\n2. 세일즈와 마케팅 7편\n3. 개발과 제품 5편\n4. 디자인과 CS,\n채용과 법무 4편\n\n처음 볼 건 안내서 2번임.\n실무 생산성을 다룸.\n메일과 일정,\n데일리 브리핑과\n총괄 비서 문구가 있음.",
+        "101 안내서는 먼저\n봇 이름과 제목,\n설명을 적게 함.\n\n업무 순서를 글로 쓰거나\n화면 녹화로 가르침.\n\n쓰는 방법은 세 가지임.\n1. 채팅\n2. 반복 일정과 신호\n3. 다른 봇과 연결\n\n실행 전 권한과\n허용, 차단 규칙도 적음."
+      ],
+      "link_comment": "공식 안내서\n\nhttps://x.ai/bot/guides/grok-bot-101",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2128491722716164473",
+          "title": "X 글: Grok Bot 안내서 19편이 무료로 한곳에 묶였고 메일과 일정, 영업과 CS 설정이 차례로 보임.",
+          "published_at": "2026-12-03T14:09:06+00:00",
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        },
+        {
+          "url": "https://x.ai/bot/guides/grok-bot-101",
+          "title": "Grok Bot 101 · Grok Bot",
+          "published_at": null,
+          "collected_at": "2026-12-05T09:34:02.837877+09:00",
+          "verified_at": "2026-12-05T09:45:45+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261210-6.png",
+          "alt": "Grok Bot 101 · Grok Bot 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "Grok Bot 101 · Grok Bot 원문 화면",
+          "source_url": "https://x.ai/bot/guides/grok-bot-101",
+          "sha256": "d15df91dd375381a2cf298a5ccf57875900d80dee7f9abf22bbcae55f334d134"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
