@@ -12040,6 +12040,251 @@
           "sha256": "d15df91dd375381a2cf298a5ccf57875900d80dee7f9abf22bbcae55f334d134"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 507 · 앱 화면을 참고로 넣음.",
+      "type": "ai",
+      "target": "첫 앱 화면을 기획하는 서비스 대표",
+      "fmt": "앱 디자인 흐름",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 다 나온다고?\n\n앱 화면을 참고로 넣음.\n클로드가 디자인 10개를\n아티팩트로 만들고\n하나를 고르는 장면임.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 Appllama에서\n비슷한 앱 화면을 고름.\n홈과 온보딩,\n결제 화면 흐름까지\n참고로 쓸 수 있음.\n\n마음에 든 화면을\n클로드에 넣고\n디자인 10개를\n만들어 달라고 시킴.",
+        "다음은 아티팩트임.\n넣을 말은 이 정도임.\n\n이 화면들을 참고해\n내 예약 앱 디자인\n10개를 만들고\n아티팩트로 묶어주셈.\n\n결과가 펼쳐지면\n그중 하나를 고름."
+      ],
+      "link_comment": "공식 화면 모음\n\nhttps://appllama.io/",
+      "sources": [
+        {
+          "url": "https://x.com/jaimintf/status/2128527238291402856",
+          "title": "X 글: 앱 화면을 참고로 넣음.",
+          "published_at": "2026-12-03T16:30:14+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://appllama.io/",
+          "title": "Appllama - Discover winning app designs, then build your own",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-1.jpg",
+          "alt": "@jaimintf X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@jaimintf X 원글 이미지",
+          "source_url": "https://x.com/jaimintf/status/2128527238291402856",
+          "sha256": "dc1b339f01f4028dbc42d8961717b0acaf7479318b85b62b5550207189e47717"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 508 · X 아이디만 넣음.",
+      "type": "marketing",
+      "target": "X로 손님을 모으는 쇼핑몰 운영자",
+      "fmt": "노출 제한 점검",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 막힌 곳이 따로 보이네\n\nX 아이디만 넣음.\n검색 추천과 노출,\n답글 숨김과 순위가\n각각 판정돼서 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 무료 검사를 엶.\n로그인 없이\n공개 X 아이디만 넣음.\n\n화면에는 네 가지가 뜸.\n검색 추천 제한\n검색 노출 제한\n답글 숨김\n답글 순위 하락\n\n각 판정의 신뢰도도 봄.",
+        "2. 그다음 X의\nUnder the Hood를 엶.\n지난달 계정과 게시물의\n공식 라벨을 확인함.\n보고서를 내려받아\nAI에 읽혀도 됨.\n\n가입 1년 이상,\n그달 글 10개 이상이어야\n보고서가 나옴.\n달이 끝난 뒤\n약 10일 지나 나옴.\n\n무료 검사는 오늘,\n공식 보고서는 지난달임."
+      ],
+      "link_comment": "무료 검사 페이지\n\nhttps://shadowbanradar.com/ko",
+      "sources": [
+        {
+          "url": "https://x.com/Veritaslibert11/status/2128401483645522042",
+          "title": "X 글: X 아이디만 넣음.",
+          "published_at": "2026-12-03T08:10:32+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://shadowbanradar.com/ko",
+          "title": "트위터(X) 서치밴 확인 사이트 | 쉐도우밴·고스트밴 무료 검사 | Shadowban Radar",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-2.jpg",
+          "alt": "@veritaslibert11 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@veritaslibert11 X 원글 이미지",
+          "source_url": "https://x.com/Veritaslibert11/status/2128401483645522042",
+          "sha256": "8ce6f305eb6e82367a95fb369aef0892aeee9c440a3db8a5250db209d5655627"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 509 · Orca를 열면 클로드 코드와 코덱스가 대화와 파일 탭 안에 한꺼번에 뜨는 화면임.",
+      "type": "evergreen",
+      "target": "파일 업무를 AI에 맡기는 1인 대표",
+      "fmt": "데스크톱 설치법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 한 창에 다 들어가네\n\nOrca를 열면\n클로드 코드와 코덱스가\n대화와 파일 탭 안에\n한꺼번에 뜨는 화면임.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 하나를 고름.\nNode.js가 있으면\nnpm i -g @anthropic-ai/claude-code\nnpm i -g @openai/codex\n설치 뒤\nclaude나 codex로\n로그인해 답을 확인함.\n그다음 Orca 설치 파일을\n운영체제에 맞춰 받음.",
+        "2. 처음 열면\n열기 방식은 채팅,\n기본 에이전트는\n방금 설치한 걸 고름.\n\nYolo 모드는 끄고\n설정, 에이전트, 권한에서\n승인 요청을 고름.\n\n사용 데이터가 싫다면\n개인정보 및 텔레메트리에서\n익명 공유도 끔.",
+        "3. 첫 시험은\n중요하지 않은 폴더로 함.\n프로젝트 추가를 누르고\n폴더 찾아보기를 고름.\nGit 저장소가 아님이 떠도\n폴더로 열기를 누름.\n\n이렇게 시켜봄.\n이 폴더의 파일을 보고\n주제 목록에\n주제 두 개를 더하되\n다른 파일은\n수정하거나 지우지 마셈.\n\n승인 요청을 확인한 뒤\n바뀐 줄까지 열어봄."
+      ],
+      "link_comment": "Orca 공식 설치\n\nhttps://orca.dev/download",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2129102657960701990",
+          "title": "X 글: Orca를 열면 클로드 코드와 코덱스가 대화와 파일 탭 안에 한꺼번에 뜨는 화면임.",
+          "published_at": "2026-12-05T06:36:45+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://orca.dev/download",
+          "title": "Orca — The agent development environment",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-3.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2129102657960701990",
+          "sha256": "753ee170592044d3a5d43ec9b6ef1fc70f6d62aaedee2d43d79a9d22bd70e585"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 510 · 무료 스킬 목록 첫 칸이 랜딩페이지 제목과 본문, CTA를 맡기는 카피 스킬로 잡혀 있음.",
+      "type": "evergreen",
+      "target": "랜딩페이지 문구를 다듬는 1인 사업자",
+      "fmt": "깃허브 스킬 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이건 마케팅팀이네\n\n무료 스킬 목록 첫 칸이\n랜딩페이지 제목과\n본문, CTA를 맡기는\n카피 스킬로 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "이 저장소는\n카피와 전환율,\n검색과 분석 등\n마케팅 일을 나눠 둠.\n\n먼저 제품과 독자,\n포지셔닝을 읽고\n맞는 스킬을 꺼내 씀.",
+        "카피와 전환율만\n설치하려면 이걸 넣음.\nnpx skills add coreyhaines31/marketingskills --skill cro copywriting\n\n설치 뒤 이렇게 시킴.\n내 랜딩페이지의\n제목과 본문, CTA를\n상품과 독자에 맞춰\n다시 써주셈."
+      ],
+      "link_comment": "깃허브 저장소\n\nhttps://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+      "sources": [
+        {
+          "url": "https://x.com/SkyzeeReal/status/2129303722748702841",
+          "title": "X 글: 무료 스킬 목록 첫 칸이 랜딩페이지 제목과 본문, CTA를 맡기는 카피 스킬로 잡혀 있음.",
+          "published_at": "2026-12-05T19:55:42+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+          "title": "GitHub - coreyhaines31/marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-4.jpg",
+          "alt": "@skyzeereal X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@skyzeereal X 원글 이미지",
+          "source_url": "https://x.com/SkyzeeReal/status/2129303722748702841",
+          "sha256": "4a44e5b3a51328050492f54e4ff9011b7b63c417c33a37688241fbeb42036733"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 511 · 클로드 코드의 훅과 CLAUDE.md, 설정과 개인 흐름이 폴더별로 펼쳐져 있음.",
+      "type": "evergreen",
+      "target": "클로드 설정을 처음 잡는 1인 대표",
+      "fmt": "팀 설정 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이걸 통째로 열었네 ㄷㄷ\n\n클로드 코드의 훅과\nCLAUDE.md,\n설정과 개인 흐름이\n폴더별로 펼쳐져 있음.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 볼 건 네 가지임.\n1. 실제 훅과 설정\n2. 만든 결과와 과정\n3. 재사용 스킬\n4. 출시 때 쓴 데모\n\n공식 제품은 아니고\n팀이 공유한 놀이터임.",
+        "루트에서 통째로\n설치하는 저장소는 아님.\n원하는 폴더를 열고\n그 안 README의\nRun it을 따라감.\n\n각 폴더에는\n쓴 모델과 프롬프트,\n안 된 방법과 실행법,\n한계까지 적혀 있음.\n\n처음엔 CLAUDE.md에서\n내 업무와 가까운\n예시 하나를 고르면 됨."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/anthropics/claude-code-playground",
+      "sources": [
+        {
+          "url": "https://x.com/imryven/status/2127855066019160352",
+          "title": "X 글: 클로드 코드의 훅과 CLAUDE.md, 설정과 개인 흐름이 폴더별로 펼쳐져 있음.",
+          "published_at": "2026-12-01T19:59:16+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code-playground",
+          "title": "GitHub - anthropics/claude-code-playground:",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-5.jpg",
+          "alt": "@imryven X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@imryven X 원글 이미지",
+          "source_url": "https://x.com/imryven/status/2127855066019160352",
+          "sha256": "19738970b04e1f248357bba3cb2136d3005212c9aabaa2677154334d17e977b0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "컨텐츠 512 · 글 한 덩어리를 넣음.",
+      "type": "evergreen",
+      "target": "얼굴 없이 숏폼을 만드는 채널 운영자",
+      "fmt": "영상 스킬 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "세상에 막대인간이 살아났네\n\n글 한 덩어리를 넣음.\n단순한 막대인간이\n장면마다 움직이는\n숏폼으로 이어짐.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 클로드 코드에\n스킬 설치를 부탁함.\n\n마지막 링크를 붙여\n이 스킬을 설치하고\nSKILL.md를 읽은 뒤\n준비되면 알려주셈.",
+        "2. 다음은 방식을 고름.\nModel Engine은\n영상 모델로 장면을 만듦.\nCode Engine은\n소재를 겹쳐 렌더링함.\n\n처음엔 이렇게 넣어봄.\n내 가게 첫 주문 실수를\n막대인간 영상으로 만들고\n16:9 가로,\nA3 Prehistoric Cave,\n30초로 시작하셈.\n\n자동 생성을 맡기려면\n로그인과 남은 크레딧을\n먼저 확인해야 함.",
+        "3. 바로 만들게 두지 않음.\n먼저 이야기 개요와\n소리 계획, 스토리보드를\n받아 확인함.\n승인한 뒤에만\n장면별 생성 문구를 받음.\n낮은 해상도로 시험하고\n괜찮으면 나머지를 이어감.\n마지막엔 자막과 소리를\n붙여 한 편으로 묶음.",
+        "4. 영상이 끝나면\n같은 스타일로\n썸네일과 제목,\n설명과 고정 댓글까지\n묶어 달라고 시킴."
+      ],
+      "link_comment": "깃허브 설치 원문\n\nhttps://github.com/kaomei/stickman-video-director",
+      "sources": [
+        {
+          "url": "https://x.com/AveryRunsAI/status/2126972686425309359",
+          "title": "X 글: 글 한 덩어리를 넣음.",
+          "published_at": "2026-11-29T09:33:00+00:00",
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        },
+        {
+          "url": "https://github.com/kaomei/stickman-video-director",
+          "title": "GitHub - kaomei/stickman-video-director: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stick",
+          "published_at": null,
+          "collected_at": "2026-12-06T09:30:38.504671+09:00",
+          "verified_at": "2026-12-06T09:44:33+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261211-6.jpg",
+          "alt": "@averyrunsai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@averyrunsai X 원글 이미지",
+          "source_url": "https://x.com/AveryRunsAI/status/2126972686425309359",
+          "sha256": "3e4b336623321e29c0d97b3ca84119883575cdcbbf34907cabc44073ea09edad"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
