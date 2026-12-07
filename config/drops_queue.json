@@ -12285,6 +12285,243 @@
           "sha256": "3e4b336623321e29c0d97b3ca84119883575cdcbbf34907cabc44073ea09edad"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 513 · Palantir AIP의 AI FDE 화면 안에 Claude와 GPT, Grok, Gemini가 함께 뜸.",
+      "type": "ai",
+      "target": "데이터 앱을 구상하는 1인 대표",
+      "fmt": "공식 기능 체험",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "세상에 이걸 다 모았네\n\nPalantir AIP의\nAI FDE 화면 안에\nClaude와 GPT,\nGrok, Gemini가 함께 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 공식 가입 화면을 엶.\n회원가입할 때\n신분증이 필요함.\n\n들어가면 AI FDE에\n원하는 프로젝트를 말함.",
+        "2. 등록된 모델은\nClaude와 GPT,\nGrok, Gemini임.\n\n예시 입력임.\n\n판매 자료를 모아\n항목별로 정리하고\n확인할 앱을 만들어주셈."
+      ],
+      "link_comment": "공식 가입 페이지\n\nhttps://signup.palantirfoundry.com/signup?signupPermitCode=BUILD_WITH_AIP&tracking-code=build.palantir.com",
+      "sources": [
+        {
+          "url": "https://x.com/drmusician1/status/2128632878976180597",
+          "title": "X 글: Palantir AIP의 AI FDE 화면 안에 Claude와 GPT, Grok, Gemini가 함께 뜸.",
+          "published_at": "2026-12-03T23:30:01+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        },
+        {
+          "url": "https://signup.palantirfoundry.com/signup?signupPermitCode=BUILD_WITH_AIP&tracking-code=build.palantir.com",
+          "title": "AIP Signup",
+          "published_at": null,
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-1.jpg",
+          "alt": "@drmusician1 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@drmusician1 X 원글 이미지",
+          "source_url": "https://x.com/drmusician1/status/2128632878976180597",
+          "sha256": "90cdbb53919fe9fcb2afde97ef80fd16530350874503a3fc23da3b096e4b90ba"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 514 · 꼬마 루돌프가 창틀을 두 손으로 잡고 볼이 살짝 눌린 채 눈 오는 밖을 보는 그림 네 장이 나옴.",
+      "type": "marketing",
+      "target": "크리스마스 홍보 그림을 만드는 소품몰 운영자",
+      "fmt": "계절 이미지 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 이건 너무 귀여움\n\n꼬마 루돌프가\n창틀을 두 손으로 잡고\n볼이 살짝 눌린 채\n눈 오는 밖을 보는\n그림 네 장이 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "PixAI에 넣을 순서임.\n\n1. 캐릭터\n둥근 얼굴의 꼬마,\n볼은 붉고 몸은 작음.\n\n2. 동작\n창틀 아래를 두 손으로\n꽉 잡게 함.\n얼굴을 앞으로 내밀어\n볼이 살짝 눌리게 함.\n\n위에서 내려다보는\n시선도 붙임.",
+        "3. 표정\n큰 눈에 반짝임을 넣고\n볼을 부풀린 채\n입은 야무지게 다묾.\n\n4. 옷과 배경\n방울 달린 사슴뿔,\n붉은 산타 망토,\n목에는 큰 리본을 둠.\n\n창밖은 눈,\n실내는 따뜻한 빛임.\n\n5. 색과 질감\n빨강과 크림,\n옅은 파랑을 고름.\n선은 부드럽게,\n그림자는 평평하게,\n눈송이와 반짝임을 넣음.\n\n연말 홍보 그림은\n이 구성을 가져가면 됨."
+      ],
+      "link_comment": "PixAI 공식 페이지\n\nhttps://go.pix.ai/bad_sajang",
+      "sources": [
+        {
+          "url": "https://x.com/bad_sajang/status/2129530091428569278",
+          "title": "X 글: 꼬마 루돌프가 창틀을 두 손으로 잡고 볼이 살짝 눌린 채 눈 오는 밖을 보는 그림 네 장이 나옴.",
+          "published_at": "2026-12-06T10:55:13+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        },
+        {
+          "url": "https://go.pix.ai/bad_sajang",
+          "title": "Free Anime AI Art Generator – Create AI Art Online | PixAI",
+          "published_at": null,
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-2.jpg",
+          "alt": "@bad_sajang X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bad_sajang X 원글 이미지",
+          "source_url": "https://x.com/bad_sajang/status/2129530091428569278",
+          "sha256": "cdabbeb21c6e7a127ea263a70701976bffac5039dc14b5eec16ac1449b780717"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 515 · Qwen4 로컬 화면의 메뉴와 승인 팝업, 설정 87개 설명까지 한글로 바뀌는 런처임.",
+      "type": "evergreen",
+      "target": "민감 문서를 로컬에서 다루는 윈도우 사용자",
+      "fmt": "로컬 AI 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 속이 다 시원함\n\nQwen4 로컬 화면의\n메뉴와 승인 팝업,\n설정 87개 설명까지\n한글로 바뀌는 런처임.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 저장소를 받고\nZIP 압축을 풂.\n\ninstall.bat을\n두 번 눌러 엶.\n양자화 번호 1부터 4 중\n내 사양에 맞게 고름.\n\n끝나면 바탕화면의\nQwen4 무검열 AI를\n두 번 눌러 실행함.",
+        "2. 실행 뒤에는\n메뉴와 승인 팝업,\n가져오기와 내보내기가\n한글로 뜸.\n\n실행은 내 PC에서 돌아감.",
+        "3. 설치 조건도 확인함.\n\n윈도우 10이나 11,\nNVIDIA RTX가 필수임.\nRAM은 32GB 권장,\n16GB용 선택지도 있음.\n\n저장 공간은\n약 40GB 이상 필요함.\n\n파일과 터미널을 만지는\n에이전트 모드는\n승인 내용을 꼭 확인함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/kangyou04/qwen4-local-ko-patch",
+      "sources": [
+        {
+          "url": "https://x.com/kangyou82/status/2129398290924064801",
+          "title": "X 글: Qwen4 로컬 화면의 메뉴와 승인 팝업, 설정 87개 설명까지 한글로 바뀌는 런처임.",
+          "published_at": "2026-12-06T02:11:29+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        },
+        {
+          "url": "https://github.com/kangyou04/qwen4-local-ko-patch",
+          "title": "GitHub - kangyou04/qwen4-local-ko-patch: Windows one-click local launcher & full Korean UI patch for Qwen4-35B-A3B Uncen",
+          "published_at": null,
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-3.png",
+          "alt": "GitHub - kangyou04/qwen4-local-ko-patch 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - kangyou04/qwen4-local-ko-patch 원문 화면",
+          "source_url": "https://github.com/kangyou04/qwen4-local-ko-patch",
+          "sha256": "c013db995810eb63ad7ff5572fa76885e6839ffef553c2cf0bedfa6ec326016d"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 516 · 참조 사진 얼굴을 지키고 검은 터틀넥 차림으로 고개만 돌린 측면 사진 네 장이 나란히 보임.",
+      "type": "evergreen",
+      "target": "브랜드 대표 얼굴컷을 만드는 1인 사업자",
+      "fmt": "측면 사진 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이 분위기 뭐임\n\n참조 사진 얼굴을 지키고\n검은 터틀넥 차림으로\n고개만 돌린 측면 사진\n네 장이 나란히 보임.\n\n아래에 이어서.",
+      "replies": [
+        "SD5.0 Pro에\n사진과 함께 넣을 말임.\n\n참조 사진의 얼굴형과\n눈, 코, 입 비율을 지킴.\n인물의 인상도 바꾸지 않음.\n\n고개는 옆으로 돌리고\n현재 시선과 원근에 맞춰\n측면 비율을 자연스럽게 잡음.",
+        "머리는 단정한 번,\n옷은 검은 터틀넥임.\n\n배경은 단순한 벽,\n빛은 부드러운 자연광,\n피부 결은 사진처럼 둠.\n\n결과를 받으면\n손이 어색한지 먼저 봄.\n원문 사진에서도\n손 부분이 지적됐음."
+      ],
+      "link_comment": "X 원문 프롬프트\n\nhttps://x.com/noahvisualsx/status/2128397574952599561",
+      "sources": [
+        {
+          "url": "https://x.com/noahvisualsx/status/2128397574952599561",
+          "title": "X 글: 참조 사진 얼굴을 지키고 검은 터틀넥 차림으로 고개만 돌린 측면 사진 네 장이 나란히 보임.",
+          "published_at": "2026-12-03T07:55:00+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-4.jpg",
+          "alt": "@noahvisualsx X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@noahvisualsx X 원글 이미지",
+          "source_url": "https://x.com/noahvisualsx/status/2128397574952599561",
+          "sha256": "30685728e1ed77605dd6b20d538896bafa1005219582590aa30db86925370d92"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 517 · Forma로 만든 부품이 3D 화면에 떠 있고 작은 모델이 완성된 장면이 한 컷으로 보임.",
+      "type": "evergreen",
+      "target": "제품 하우징을 3D로 잡는 메이커",
+      "fmt": "3D 도구 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아니 이게 이렇게 가벼움?\n\nForma로 만든 부품이\n3D 화면에 떠 있고\n작은 모델이 완성된\n장면이 한 컷으로 보임.\n\n아래에 이어서.",
+      "replies": [
+        "1. 잘 맞는 작업은\n소품과 기구물,\n제품 하우징임.\n\n기존 GLB를 불러와\n가볍게 줄일 수도 있음.\n\n캐릭터 리깅이나\n키프레임 애니메이션은\n대신하지 못함.",
+        "2. 먼저 명령어로 엶.\n\nnpx -y forma-3d\n\n클로드 코드에 붙일 땐\nMCP 서버를 실행함.\n\nnpx -y -p forma-3d forma-3d-mcp\n\n연결 뒤 예시임.\n\n작은 제품 하우징을\nForma로 만들어주셈.\n정면과 오른쪽,\n위와 사선 미리보기 PNG,\n치수 SVG를 뽑아주셈.\nGLB도 함께 내보내셈."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/wrong-nebula/forma",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2128250689319244235",
+          "title": "X 글: Forma로 만든 부품이 3D 화면에 떠 있고 작은 모델이 완성된 장면이 한 컷으로 보임.",
+          "published_at": "2026-12-02T22:11:19+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        },
+        {
+          "url": "https://github.com/wrong-nebula/forma",
+          "title": "GitHub - wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engi",
+          "published_at": null,
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-5.jpg",
+          "alt": "@s21walker X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s21walker X 원글 이미지",
+          "source_url": "https://x.com/s21walker/status/2128250689319244235",
+          "sha256": "99b3b9ca4125cb78681636fb459c980ab1f7a5727454d4c8f81c43a3f332b059"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "컨텐츠 518 · 갓생봇 첫 화면에 데이터 정리와 글쓰기, 조달 일을 맡기는 봇 카드가 줄줄이 뜸.",
+      "type": "evergreen",
+      "target": "일에 맞는 AI 봇을 찾는 1인 대표",
+      "fmt": "봇 템플릿 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "뭐야 봇이 끝도 없네\n\n갓생봇 첫 화면에\n데이터 정리와 글쓰기,\n조달 일을 맡기는\n봇 카드가 줄줄이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. Data Bot은\n스프레드시트와 CSV를\n깔끔하게 정리함.\n\n숫자를 분석한 뒤\n차트와 요약,\n정기 보고서로 묶음.",
+        "2. Procurement는\n프로젝트 범위를 묻고\n맞는 업체를 찾음.\n\n메일과 후속 연락을 보내고\n받은 견적은\n점수로 비교함.",
+        "3. Voice Editor는\n내 말투를 익혀\n글 초안을 씀.\n\n직접 올리지는 않음.\n카드를 열어 데려간 뒤\n내 일에 맞게 고쳐 씀."
+      ],
+      "link_comment": "템플릿 공식 페이지\n\nhttps://xn--739an53af0c.com/",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2128874912643526895",
+          "title": "X 글: 갓생봇 첫 화면에 데이터 정리와 글쓰기, 조달 일을 맡기는 봇 카드가 줄줄이 뜸.",
+          "published_at": "2026-12-04T15:31:46+00:00",
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        },
+        {
+          "url": "https://xn--739an53af0c.com/",
+          "title": "갓생봇 | 갓생 사는 갓생봇의 플레이그라운드",
+          "published_at": null,
+          "collected_at": "2026-12-07T09:21:36.704157+09:00",
+          "verified_at": "2026-12-07T09:40:15+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261212-6.png",
+          "alt": "갓생봇 | 갓생 사는 갓생봇의 플레이그라운드 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "갓생봇 | 갓생 사는 갓생봇의 플레이그라운드 원문 화면",
+          "source_url": "https://xn--739an53af0c.com/",
+          "sha256": "2a53e158de604f22aac3e4b3e3afd99eee60ca7fedef260cabea624a430cbe35"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
