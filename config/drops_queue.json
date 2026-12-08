@@ -12522,6 +12522,243 @@
           "sha256": "2a53e158de604f22aac3e4b3e3afd99eee60ca7fedef260cabea624a430cbe35"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 519 · 사진 위에는 원본이 남고 아래에는 핵심 모양을 추린 상징이 붙는 3:4 포스터가 나옴.",
+      "type": "ai",
+      "target": "브랜드 사진을 포스터로 바꾸는 공방 대표",
+      "fmt": "사진 포스터 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헉 이건 너무 멋있음\n\n사진 위에는 원본이 남고\n아래에는 핵심 모양을\n추린 상징이 붙는\n3:4 포스터가 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "ChatGPT의\nGPT Image 2.6에\n사진과 함께 넣을 말임.\n\n3:4 세로 포스터를 만들고\n화면을 정확히 반으로 나눔.\n위아래는 틈 없이 붙임.\n\n위에는 사진 속 대상의\n구도와 포즈, 색을 지키고\n배경만 자연스럽게 늘림.",
+        "아래에는 사진에서\n눈에 남는 특징을 고름.\n\n실루엣과 반복 무늬,\n대상의 위치와 포즈를\n색면과 선으로 줄임.\n\n대표 색은 두세 가지,\n여백은 넉넉히 둠.\n\n마지막에 종이 결과\n리소그래프 점무늬,\n살짝 어긋난 잉크를 붙임."
+      ],
+      "link_comment": "X 원문 프롬프트\n\nhttps://x.com/Ziha_ai/status/2129816542179443076",
+      "sources": [
+        {
+          "url": "https://x.com/Ziha_ai/status/2129816542179443076",
+          "title": "X 글: 사진 위에는 원본이 남고 아래에는 핵심 모양을 추린 상징이 붙는 3:4 포스터가 나옴.",
+          "published_at": "2026-12-07T05:53:28+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-1.jpg",
+          "alt": "@ziha_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ziha_ai X 원글 이미지",
+          "source_url": "https://x.com/Ziha_ai/status/2129816542179443076",
+          "sha256": "ced8c14141d53487a9a456ef552155a006e49e9b028b1206486744b066f39428"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 520 · 클로드가 만든 캐러셀 네 장이 보이고 같은 구성을 잡는 프롬프트 팩도 무료임.",
+      "type": "marketing",
+      "target": "인스타 캐러셀로 서비스를 알리는 컨설턴트",
+      "fmt": "무료 캐러셀 자료",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 진짜 탐남\n\n클로드가 만든\n캐러셀 네 장이 보이고\n같은 구성을 잡는\n프롬프트 팩도 무료임.\n\n아래에 이어서.",
+      "replies": [
+        "자료를 여는 순서임.\n\n1. 사용법부터 읽음\n2. 브랜드 시트 채우기\n3. 마스터 프롬프트 넣기\n4. 질문 따라 글 잡기",
+        "그다음 캐러셀 유형을\n목적에 맞춰 고름.\n\n1. 유료와 무료 비교\n2. 단계별 구성\n3. 도구나 기술 목록\n4. 이야기나 교훈\n5. 출시나 제안\n6. 표지만 만들기\n\n마지막은 수정 질문과\n게시 전 점검으로 끝남."
+      ],
+      "link_comment": "무료 자료 원문\n\nhttps://docs.google.com/document/d/1wAZs3g5J3M2-D2lKH2o8DPR335YqXevYgEgChTAV6xQ/edit?usp=drivesdk",
+      "sources": [
+        {
+          "url": "https://x.com/MimiTheDesigner/status/2129286581928317119",
+          "title": "X 글: 클로드가 만든 캐러셀 네 장이 보이고 같은 구성을 잡는 프롬프트 팩도 무료임.",
+          "published_at": "2026-12-05T18:47:36+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1wAZs3g5J3M2-D2lKH2o8DPR335YqXevYgEgChTAV6xQ/edit?usp=drivesdk",
+          "title": "The Carousel Prompt Pack",
+          "published_at": null,
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-2.jpg",
+          "alt": "@mimithedesigner X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mimithedesigner X 원글 이미지",
+          "source_url": "https://x.com/MimiTheDesigner/status/2129286581928317119",
+          "sha256": "903ac128c4066a26ee469091ac6fb19d0e75eed4547053f7af5e1b23ae9ed8ec"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 521 · 사진과 로고가 배경과 앞면으로 갈리고 고칠 수 있는 SVG로 다시 그려지는 장면임.",
+      "type": "evergreen",
+      "target": "확대용 로고 파일이 필요한 쇼핑몰 운영자",
+      "fmt": "SVG 변환 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 된다고?\n\n사진과 로고가\n배경과 앞면으로 갈리고\n고칠 수 있는 SVG로\n다시 그려지는 장면임.\n\n아래에 이어서.",
+      "replies": [
+        "Unlimited-SVG는\n사진과 로고, 차트,\nCAD 도면을 받음.\n\n외곽선만 따는 게 아니라\n배경과 앞면을 나눠\n구조 있는 SVG로 만듦.\n\n색과 모양을 고칠 수 있고\n확대해도 선이 안 깨짐.",
+        "먼저 웹 데모를 열고\n이미지를 넣으면 됨.\n\n웹 데모는 ZeroGPU로 돎.\n내 컴퓨터 GPU가 없어도 됨.\n\n로컬로 돌리려면\n리눅스와 엔비디아 GPU가\n따로 필요함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/baidu/Unlimited-SVG",
+      "sources": [
+        {
+          "url": "https://x.com/db_goyoung/status/2129443251958800741",
+          "title": "X 글: 사진과 로고가 배경과 앞면으로 갈리고 고칠 수 있는 SVG로 다시 그려지는 장면임.",
+          "published_at": "2026-12-06T05:10:09+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        },
+        {
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "title": "GitHub - baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+          "published_at": null,
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-3.png",
+          "alt": "GitHub - baidu/Unlimited-SVG 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - baidu/Unlimited-SVG 원문 화면",
+          "source_url": "https://github.com/baidu/Unlimited-SVG",
+          "sha256": "45c87c7e27c15cefcebb4879bebe788b3869f8034546e5f512930679dced3db2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 522 · 디자인 도구 12개가 한 장에 모였고 첫 칸 OpenDesign은 화면과 슬라이드를 만듦.",
+      "type": "evergreen",
+      "target": "웹과 발표 화면을 함께 만드는 1인 스튜디오",
+      "fmt": "디자인 앱 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이건 반칙 같음\n\n디자인 도구 12개가\n한 장에 모였고\n첫 칸 OpenDesign은\n화면과 슬라이드를 만듦.\n\n아래에 이어서.",
+      "replies": [
+        "OpenDesign에\n브리프를 적고\n코딩 에이전트나\nOpenDesign Cloud를 씀.\n\n디자인 규칙을 따라\n프로토타입이 생기고\n대화와 옆 미리보기로\n다듬을 수 있음.\n\n슬라이드와 이미지,\n모션도 같은 곳에서 만듦.",
+        "맥이나 윈도라면\n데스크톱 앱을 받으면 됨.\n\nNode를 깔거나\n저장소를 복제할 필요 없음.\n설치 뒤 코딩 에이전트를\n자동으로 찾아 연결함.\n\n리눅스용 설치 파일은\n아직 따로 없어서\n소스 실행이 필요함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/nexu-io/open-design",
+      "sources": [
+        {
+          "url": "https://x.com/flxrnc/status/2128599726844973359",
+          "title": "X 글: 디자인 도구 12개가 한 장에 모였고 첫 칸 OpenDesign은 화면과 슬라이드를 만듦.",
+          "published_at": "2026-12-03T21:18:17+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        },
+        {
+          "url": "https://github.com/nexu-io/open-design",
+          "title": "GitHub - nexu-io/open-design: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motio",
+          "published_at": null,
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-4.jpg",
+          "alt": "@flxrnc X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@flxrnc X 원글 이미지",
+          "source_url": "https://x.com/flxrnc/status/2128599726844973359",
+          "sha256": "9556212ebaa9567fe8a3da1659382719de3771132b4df810af3f09ecca3d54ff"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 523 · 칼이 내려올 때마다 절단선과 숫자가 쌓이고 바로 무료 게임으로 이어지는 장면이 보임.",
+      "type": "evergreen",
+      "target": "세로 영상과 게임을 잇는 콘텐츠 대표",
+      "fmt": "영상 게임 연결법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "미쳤다 이건 좀 기발함\n\n칼이 내려올 때마다\n절단선과 숫자가 쌓이고\n바로 무료 게임으로\n이어지는 장면이 보임.\n\n아래에 이어서.",
+      "replies": [
+        "연결 흐름은 네 칸임.\n\n1. 절단 영상을 올림\n2. 프로필 링크로 보냄\n3. 무료 게임을 열게 함\n4. 게임에 광고를 둠",
+        "일반 클로드로\n영상부터 이렇게 잡음.\n\n대상을 나무 도마에 두고\n기울어진 칼로 자름.\n절단선과 가운데 횟수를\n계속 쌓이게 함.\n\n라운드는 차례대로\n10, 25, 50, 100,\n250, 500, 1000번임.\n\n사이에는 잠깐 멈추고\n효과음을 붙임.\n화면은 세로 9:16임.",
+        "다음은 게임으로 잇음.\n\n화면을 누를 때마다\n칼이 내려가고\n대상 모양이 달라짐.\n\n가운데 횟수와\n같은 7개 라운드,\n효과음과 짧은 움직임,\n순위표를 넣음.\n\n위에는 배너 광고,\n라운드 사이에는\n전면 광고 자리를 둠."
+      ],
+      "link_comment": "제휴 마케팅 자료\n\nhttps://starterpack.affiliateops.uk/",
+      "sources": [
+        {
+          "url": "https://x.com/BrunoF566/status/2129340177978167806",
+          "title": "X 글: 칼이 내려올 때마다 절단선과 숫자가 쌓이고 바로 무료 게임으로 이어지는 장면이 보임.",
+          "published_at": "2026-12-05T22:20:34+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        },
+        {
+          "url": "https://starterpack.affiliateops.uk/",
+          "title": "The CPA Affiliate Marketing Hub | AffiliateOps",
+          "published_at": null,
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-5.jpg",
+          "alt": "@brunof566 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@brunof566 X 원글 이미지",
+          "source_url": "https://x.com/BrunoF566/status/2129340177978167806",
+          "sha256": "2444c8c91e0a6cd648b29be50fd01171fd5a637f1cb41a982021ad452d99187f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "컨텐츠 524 · 운동화 색을 고르는 제품 첫 화면이 보이고 모션 이름은 다섯 갈래로 묶여 있음.",
+      "type": "evergreen",
+      "target": "제품 홈페이지에 움직임을 넣는 브랜드 대표",
+      "fmt": "웹 모션 어휘",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "오 이러면 안 뻔함\n\n운동화 색을 고르는\n제품 첫 화면이 보이고\n모션 이름은\n다섯 갈래로 묶여 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1. 스크롤과 등장 효과\n\n스크롤 연동 영상,\n고정 구역,\n가로 스크롤 트랙,\n패럴랙스 깊이,\n카메라 플라이스루까지임.\n\n이어지는 등장 효과는\n클립 패스 와이프,\n분할 글자 스태거,\n마스크 리빌,\n블러 해제 페이드,\n제목 한 줄씩 올림.",
+        "2. 커서와 질감\n\n자석 버튼부터\n커서 따라가는 3D 물체,\n스포트라이트 리빌,\n이미지 트레일,\n호버 시 기울기 순임.\n\n제품 쪽은\n떠 있는 제품 히어로,\n유리 굴절,\n그레인 오버레이,\n디더링이나 ASCII,\n셰이더 그라데이션임.",
+        "3. 전환과 입력 예시\n\n공유 요소 모프,\n페이지 커튼,\n다음 구역으로 줌인,\n관성 스크롤로 끝남.\n\n클로드에는\n막연하게\n멋지게 만들어주셈\n이라고 끝내지 않음.\n\n우리 제품이 3D로\n스크롤에 맞춰 움직이는\n고정 구역을 만들어주셈."
+      ],
+      "link_comment": "공식 프롬프트 페이지\n\nhttps://motionsites.ai/?prompt=sneaker-colourway-selector",
+      "sources": [
+        {
+          "url": "https://x.com/viktoroddy/status/2129771833323073901",
+          "title": "X 글: 운동화 색을 고르는 제품 첫 화면이 보이고 모션 이름은 다섯 갈래로 묶여 있음.",
+          "published_at": "2026-12-07T02:55:48+00:00",
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        },
+        {
+          "url": "https://motionsites.ai/?prompt=sneaker-colourway-selector",
+          "title": "Sneaker Colourway Selector: Free Hero Section Prompt | MotionSites",
+          "published_at": null,
+          "collected_at": "2026-12-08T09:31:24.635526+09:00",
+          "verified_at": "2026-12-08T09:48:43+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261213-6.jpg",
+          "alt": "@viktoroddy X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@viktoroddy X 원글 이미지",
+          "source_url": "https://x.com/viktoroddy/status/2129771833323073901",
+          "sha256": "34093ad7391d337abaa89b69df2d4013c0696002fbf5c58c8ee600c1df359c3a"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
