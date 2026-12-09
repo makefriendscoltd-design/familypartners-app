@@ -12759,6 +12759,248 @@
           "sha256": "34093ad7391d337abaa89b69df2d4013c0696002fbf5c58c8ee600c1df359c3a"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 525 · 클로드 스킬 화면에 릴스 훅 세 개와 대본, 자막, 타이밍표가 한꺼번에 잡혀 있음.",
+      "type": "ai",
+      "target": "인스타 릴스를 만드는 숙박업 운영자",
+      "fmt": "클로드 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이걸 다 해준다고?\n\n클로드 스킬 화면에\n릴스 훅 세 개와\n대본, 자막, 타이밍표가\n한꺼번에 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "원문 링크를\n클로드에 붙여 넣고\n설치해 달라고 하면 됨.\n\n설치 뒤에는\n/ig-reel 작동 여부를\n확인하면 됨.",
+        "릴스 하나를 맡기면\n26개 공식에서\n훅 세 개를 뽑고\n점수까지 매김.\n\n이어 대본과 화면 자막,\n시간표를 같이 만듦.\n게시는 직접 해야 함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Jakeschincariol/instagram-agent-skill",
+      "sources": [
+        {
+          "url": "https://x.com/unjeon_auto/status/2129078100457894245",
+          "title": "X 글: 클로드 스킬 화면에 릴스 훅 세 개와 대본, 자막, 타이밍표가 한꺼번에 잡혀 있음.",
+          "published_at": "2026-12-05T04:59:10+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+          "title": "GitHub - Jakeschincariol/instagram-agent-skill: Thirteen Claude skills that run an Instagram account: Reels off 26 score",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-1.jpg",
+          "alt": "@unjeon_auto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@unjeon_auto X 원글 이미지",
+          "source_url": "https://x.com/unjeon_auto/status/2129078100457894245",
+          "sha256": "8f68dc54b3015d43c4843b9d08fc3bbaceb89b54774664512fac7caab08bf32e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 526 · 상품컷부터 포스터까지 546개 결과 화면 옆에 복사할 프롬프트가 붙음.",
+      "type": "marketing",
+      "target": "상품 상세 이미지를 만드는 쇼핑몰 대표",
+      "fmt": "이미지 프롬프트 갤러리",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 참고작이 끝이 없네\n\n상품컷부터 포스터까지\n546개 결과 화면 옆에\n복사할 프롬프트가 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 13개 분류에서\n원하는 결과를 고름.\n\n상품컷, 포스터,\n인포그래픽, 3D도 있음.\n사례를 열고\nCopy Prompt를 누름.",
+        "복사한 뒤 GPT에\n이렇게 덧붙이면 됨.\n\n구도와 조명은 두고\n주제만 우리 상품으로\n바꿔줘.\n\n직접 생성 시험은\n구글 로그인이 필요함."
+      ],
+      "link_comment": "공식 갤러리\n\nhttps://gpt-image2.canghe.ai/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2129796743059714450",
+          "title": "X 글: 상품컷부터 포스터까지 546개 결과 화면 옆에 복사할 프롬프트가 붙음.",
+          "published_at": "2026-12-07T04:34:47+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://gpt-image2.canghe.ai/",
+          "title": "GPT-Image2 Prompt Gallery",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-2.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2129796743059714450",
+          "sha256": "2e856acc8213f92761cbd4a4b6289c6702fe785b8419043ed4d7ea4329b518da"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 527 · 옛 지도가 종이 지형으로 솟아오르고 시대를 바꾸면 강줄기와 도시도 달라짐.",
+      "type": "evergreen",
+      "target": "지역 이야기를 영상으로 만드는 관광업 운영자",
+      "fmt": "3D 지도 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 지도가 움직이네?\n\n옛 지도가 종이 지형으로\n솟아오르고 시대를 바꾸면\n강줄기와 도시도 달라짐.\n\n아래에 이어서.",
+      "replies": [
+        "라이브 데모를 열면\n28곳의 지형이 보임.\n\n지도 판본을 바꾸거나\n소리와 함께 비행을\n재생할 수 있음.",
+        "Export를 열고\n랜드마크와 화면 비율을\n고르면 MP4로 뽑힘."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/alexanderchen/paper-terrain",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2130063223097573545",
+          "title": "X 글: 옛 지도가 종이 지형으로 솟아오르고 시대를 바꾸면 강줄기와 도시도 달라짐.",
+          "published_at": "2026-12-07T22:13:41+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://github.com/alexanderchen/paper-terrain",
+          "title": "GitHub - alexanderchen/paper-terrain: Explore centuries of historic maps in 3D. Open-source map explorer and agent skill",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-3.jpg",
+          "alt": "@s21walker X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s21walker X 원글 이미지",
+          "source_url": "https://x.com/s21walker/status/2130063223097573545",
+          "sha256": "10d3cfbafe92edf6e4204a901997d1dc4f6a9e180c0d51832e4d1e0d240e626a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 528 · 카메라와 조명 화면마다 짧은 예시 영상과 복사할 문장이 같이 뜸.",
+      "type": "evergreen",
+      "target": "제품 영상을 만드는 1인 브랜드",
+      "fmt": "촬영 연출 사전",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 촬영 사전이네\n\n카메라와 조명 화면마다\n짧은 예시 영상과\n복사할 문장이 같이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "424개 연출을\n13개 분야로 나눠 둠.\n\n카메라 움직임,\n조명, 구도, 색감,\n날씨까지 골라볼 수 있음.",
+        "하나를 누르면\n어울리는 감정과 상황,\n피해야 할 때가 나옴.\n\n비슷한 연출 비교와\n영화 장면 예시,\n자주 망치는 점도 붙음.\n\n마지막 프롬프트에서\n대상만 바꿔 복사함."
+      ],
+      "link_comment": "공식 안내 페이지\n\nhttps://melies.co/cinematic-techniques",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2130214638495445225",
+          "title": "X 글: 카메라와 조명 화면마다 짧은 예시 영상과 복사할 문장이 같이 뜸.",
+          "published_at": "2026-12-08T08:15:21+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://melies.co/cinematic-techniques",
+          "title": "Cinematic Techniques: Cinematography, Lighting, and Prompts",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-4.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2130214638495445225",
+          "sha256": "0c0c06a6c036aabd24f892583425466271f08ba97e611c19c2f44029630080e4"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 529 · 수업 카드 한 장에 AI 기초부터 그록봇, 마케팅 과정까지 모였음.",
+      "type": "evergreen",
+      "target": "반복 업무를 그록봇에 맡길 1인 대표",
+      "fmt": "무료 공식 강의",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이걸 무료로 다 푼다고?\n\n수업 카드 한 장에\nAI 기초부터 그록봇,\n마케팅 과정까지 모였음.\n\n아래에 이어서.",
+      "replies": [
+        "첫 순서는 AI 기초임.\n모델 선택과 환각 확인,\n토큰과 맥락을 다룸.\n\n그다음 그록봇에서\n앱을 연결하고\n스킬과 루틴을 저장함.",
+        "마지막엔 승인 규칙과\n안전한 팀 운영을 다룸.\n\n마케팅 과정은\n한 봇에 맡기던 출시를\n전문 봇으로 나누는 법임.\n현재 과정은 영어임."
+      ],
+      "link_comment": "공식 강의 페이지\n\nhttps://learn.grok.com/",
+      "sources": [
+        {
+          "url": "https://x.com/minheo93698092/status/2129927833346830454",
+          "title": "X 글: 수업 카드 한 장에 AI 기초부터 그록봇, 마케팅 과정까지 모였음.",
+          "published_at": "2026-12-07T13:15:42+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://learn.grok.com/",
+          "title": "SpaceXSI",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-5.jpg",
+          "alt": "@minheo93698092 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@minheo93698092 X 원글 이미지",
+          "source_url": "https://x.com/minheo93698092/status/2129927833346830454",
+          "sha256": "d06d1ccca636216023332ef4ffe2753faf612802f5a51c3bf704a1d80f2aabb3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "컨텐츠 530 · 한 모델 아래에 브리프와 기억, 스킬, 검수 상자가 놓인 그림임.",
+      "type": "evergreen",
+      "target": "AI 직원에게 업무를 처음 맡기는 소상공인",
+      "fmt": "에이전트 업무 가이드",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이건 직원 교육서 같음\n\n한 모델 아래에\n브리프와 기억, 스킬,\n검수 상자가 놓인 그림임.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 일할 곳을 고름.\n내 컴퓨터 폴더형과\n계속 켜진 클라우드형임.\n\n매일 열 쪽을 고르고\n메모리와 스킬 사본은\n일반 파일로 보관함.",
+        "첫 브리프는 다섯 칸임.\n\n1. 목표와 이유\n2. 대상과 참고 자료\n3. 결과 형식과 분량\n4. 피해야 할 실수\n5. 확인하는 방법\n\n시작 전 모호한 점을\n다섯 개까지 질문시킴."
+      ],
+      "link_comment": "작성자 공식 페이지\n\nhttps://gregisenberg.com/",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2129000137842393450",
+          "title": "X 글: 한 모델 아래에 브리프와 기억, 스킬, 검수 상자가 놓인 그림임.",
+          "published_at": "2026-12-04T23:49:22+00:00",
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        },
+        {
+          "url": "https://gregisenberg.com/",
+          "title": "Greg Isenberg",
+          "published_at": null,
+          "collected_at": "2026-12-09T09:23:52.660613+09:00",
+          "verified_at": "2026-12-09T09:31:46+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261214-6.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2129000137842393450",
+          "sha256": "558d2df273d04ffbc46914c5a82cc45441b612bb364c4c25b41997b4727ed8ef"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
