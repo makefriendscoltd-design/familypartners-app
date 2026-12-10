@@ -13001,6 +13001,247 @@
           "sha256": "558d2df273d04ffbc46914c5a82cc45441b612bb364c4c25b41997b4727ed8ef"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 531 · 클로드 코드에 달면 기획부터 검수까지 단계별 문서가 잡힘.",
+      "type": "ai",
+      "target": "AI 숏폼을 만드는 1인 브랜드",
+      "fmt": "깃허브 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 제작 순서가 다 잡힘\n\n클로드 코드에 달면\n기획부터 검수까지\n단계별 문서가 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "순서는 이렇게 이어짐.\n\n1. 원작과 아이디어 분석\n2. 회차별 대본 작성\n3. 인물과 장면 고정\n4. 첫 화면과 콘티 작성\n5. 영상 프롬프트 작성\n6. 검수 뒤 제작과 편집",
+        "먼저 스킬을 설치함.\n\nnpx skills add zenstory-ai/drama-skills -y -g\n\n클로드나 코덱스에서\n쓸 수 있는 방식임.",
+        "$short-drama로\n상품 탄생 숏폼을\n세로 화면으로 시작함.\n\n그다음 첫 회 대본과\n인물, 제품, 공간을 잡고\n컷별 첫 화면을 뽑음.\n\n생성 전 미리보기에서\n수량과 참고 그림을 확인함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/zenstory-ai/drama-skills",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2129914942266753532",
+          "title": "X 글: 클로드 코드에 달면 기획부터 검수까지 단계별 문서가 잡힘.",
+          "published_at": "2026-12-07T12:24:28+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        },
+        {
+          "url": "https://github.com/zenstory-ai/drama-skills",
+          "title": "GitHub - zenstory-ai/drama-skills: AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent sk",
+          "published_at": null,
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-1.png",
+          "alt": "GitHub - zenstory-ai/drama-skills 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - zenstory-ai/drama-skills 원문 화면",
+          "source_url": "https://github.com/zenstory-ai/drama-skills",
+          "sha256": "595f5ee0e8b2a0e6d595745d65f1e547908cb70e464059d91ca9eaf5505942ef"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 532 · 사이트 점검과 키워드, 순위와 AI 유입이 한 화면에 같이 잡힘.",
+      "type": "marketing",
+      "target": "검색 유입을 보는 자사몰 대표",
+      "fmt": "검색 데이터 연결법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 검색 일이 한데 묶임\n\n사이트 점검과 키워드,\n순위와 AI 유입이\n한 화면에 같이 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "1. 사이트 막힘을 점검함\n2. 쓸 키워드를 찾음\n3. 순위 변화를 지켜봄\n4. AI 유입을 따로 봄",
+        "실제 자료를 보려면\nRyze AI를 연결함.\n\n검색 콘솔과 GA4를\n클로드 안에서 읽는 방식임.\n\n실시간 도구는\n요금제나 체험판이 필요함.",
+        "연결 뒤 이렇게 물어봄.\n\n내 사이트 SEO를 점검해.\n막힌 곳과 먼저 고칠 일을\n근거와 함께 나눠줘.\n\n변경은 승인 뒤에만 함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "sources": [
+        {
+          "url": "https://x.com/dopamine_crypto/status/2130512771057934534",
+          "title": "X 글: 사이트 점검과 키워드, 순위와 AI 유입이 한 화면에 같이 잡힘.",
+          "published_at": "2026-12-09T04:00:02+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        },
+        {
+          "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+          "title": "GitHub - Ryze-AI-Adgent/open-seo-mcp-claude-skills: Claude skills for SEO audits, keyword research, rank tracking, and A",
+          "published_at": null,
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-2.jpg",
+          "alt": "@dopamine_crypto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@dopamine_crypto X 원글 이미지",
+          "source_url": "https://x.com/dopamine_crypto/status/2130512771057934534",
+          "sha256": "35e07d1d1fe31f59f428911fa7f251e45f5cd72cab56dbf00f83578d19186a60"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 533 · 영상을 끌어다 놓으면 타임라인에 컷과 자막, 세로 비율이 같이 뜸.",
+      "type": "evergreen",
+      "target": "릴스를 직접 편집하는 소상공인",
+      "fmt": "무료 편집기 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 편집기 값 아끼겠네\n\n영상을 끌어다 놓으면\n타임라인에 컷과 자막,\n세로 비율이 같이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 영상을 끌어 넣음.\n\n타임라인에서 자르고\n순서를 바꾼 뒤\n자동 자막과 음악을 붙임.\n\n끝나면 MP4로 저장함.",
+        "비율은 세 가지임.\n\n1. 유튜브 16대9\n2. 쇼츠 릴스 9대16\n3. 정사각형 1대1\n\n워터마크 없이 내보냄.\n영상은 기기 안에서 처리됨.",
+        "프로젝트는 지금 쓰는\n브라우저에 저장됨.\n\n사이트 자료를 지우면\n함께 사라질 수 있으니\n완성본은 꼭 내보내야 함."
+      ],
+      "link_comment": "공식 편집기 페이지\n\nhttps://ssamtool.com/tool/cut/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2129439854929080662",
+          "title": "X 글: 영상을 끌어다 놓으면 타임라인에 컷과 자막, 세로 비율이 같이 뜸.",
+          "published_at": "2026-12-06T04:56:39+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        },
+        {
+          "url": "https://ssamtool.com/tool/cut/",
+          "title": "쌤컷(SsamCut) - 설치 없는 무료 웹 영상 편집기 | 자동 자막·쇼츠 편집 by 어비",
+          "published_at": null,
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-3.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2129439854929080662",
+          "sha256": "534607546fa3bfbcf5619c30d6381f0597b79a29869dd006db33af18c99d7ee7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 534 · 웹과 모션 참고처 열 곳이 한 목록에 줄줄이 붙어 있음.",
+      "type": "evergreen",
+      "target": "랜딩페이지를 고치는 1인 사업가",
+      "fmt": "디자인 참고처 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "이거 보면 눈 돌아가겠네\n\n웹과 모션 참고처\n열 곳이 한 목록에\n줄줄이 붙어 있음.\n\n아래에 이어서.",
+      "replies": [
+        "앞에서 다섯 곳임.\n\n1. Godly 디자인 모음\n2. Inspora 최신 모음\n3. Landdding 랜딩 모음\n4. 인터넷 디자인 모음\n5. Affect UI 부품",
+        "뒤쪽 다섯 곳임.\n\n6. Neat Icons 아이콘\n7. Motion in 모션\n8. CTA Gallery 버튼\n9. Scrolltide 화면\n10. Shotreel 반복 영상",
+        "랜딩페이지를 고칠 땐\n구조는 Landdding,\n버튼은 CTA Gallery,\n움직임은 Motion in에서\n각각 골라 비교하면 됨."
+      ],
+      "link_comment": "공식 디자인 페이지\n\nhttps://godly.website/",
+      "sources": [
+        {
+          "url": "https://x.com/honeyoftoday/status/2130590525052842205",
+          "title": "X 글: 웹과 모션 참고처 열 곳이 한 목록에 줄줄이 붙어 있음.",
+          "published_at": "2026-12-09T09:09:00+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        },
+        {
+          "url": "https://godly.website/",
+          "title": "Recent — Design Inspiration",
+          "published_at": null,
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-4.jpg",
+          "alt": "@honeyoftoday X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@honeyoftoday X 원글 이미지",
+          "source_url": "https://x.com/honeyoftoday/status/2130590525052842205",
+          "sha256": "427f36b38e117274b648ede931f0591ec31fb5d2b00cf13bef5417a3e2d38955"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 535 · 인물 사진 네 장이 CCD 밤 셀카부터 커튼 역광까지 갈림.",
+      "type": "evergreen",
+      "target": "브랜드 인물컷을 만드는 셀러",
+      "fmt": "인물 프롬프트 뼈대",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 같은 뼈대인데 다 다름\n\n인물 사진 네 장이\nCCD 밤 셀카부터\n커튼 역광까지 갈림.\n\n아래에 이어서.",
+      "replies": [
+        "칭찬 말부터 빼고\n여섯 칸을 순서대로 씀.\n\n1. 기기와 각도\n2. 보이는 눈과 표정\n3. 잔머리와 옷의 결",
+        "그다음 몸과 빛을 잡음.\n\n4. 힘을 뺀 무게중심\n5. 고르지 않은 조명\n6. 물리적 결함 두세 개\n\n노이즈와 셔터 흔들림,\n삐뚤어진 구도를 넣음.",
+        "예시는 이렇게 채움.\n\n9대16 폰 전면 사진,\n살짝 낮고 기운 각도.\n힘을 뺀 눈과 어깨,\n얼굴 옆 잔머리.\n배경은 어둡게 두고\n노이즈와 흔들림 유지."
+      ],
+      "link_comment": "영어 원문 타래\n\nhttps://x.com/noahvisualsx/status/2130618837267824946",
+      "sources": [
+        {
+          "url": "https://x.com/noahvisualsx/status/2130618837267824946",
+          "title": "X 글: 인물 사진 네 장이 CCD 밤 셀카부터 커튼 역광까지 갈림.",
+          "published_at": "2026-12-09T11:01:30+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-5.jpg",
+          "alt": "@noahvisualsx X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@noahvisualsx X 원글 이미지",
+          "source_url": "https://x.com/noahvisualsx/status/2130618837267824946",
+          "sha256": "fecd84eb65a5f73d982cadd8e9d4ee33f8df27e9d2e8650380ea5fadf9783c8e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "컨텐츠 536 · 클로드 코드 작업마다 픽셀 직원이 움직이고 옷과 캐릭터도 바뀜.",
+      "type": "evergreen",
+      "target": "클로드 코드 작업을 여러 개 돌리는 대표",
+      "fmt": "에이전트 화면 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아니 직원들이 걸어 다님?\n\n클로드 코드 작업마다\n픽셀 직원이 움직이고\n옷과 캐릭터도 바뀜.\n\n아래에 이어서.",
+      "replies": [
+        "작업 하나에 캐릭터 하나임.\n\n파일을 읽을 땐 책을 보고\n고칠 땐 책상에서 쓰고\n입력이 필요하면\n말풍선으로 알려줌.",
+        "준비물은 두 가지임.\n\n클로드 코드가 설치된\n컴퓨터가 필요함.\n단독 실행은\nNode.js 20 이상임.\n\nnpx pixel-agents",
+        "브라우저 사무실에서\n폴더를 골라 작업을 띄움.\n\n지난 대화를 다시 열고\n남은 맥락과 사용량도 봄.\n사무실 배치와 옷도\n직접 바꿀 수 있음."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/pixel-agents-hq/pixel-agents",
+      "sources": [
+        {
+          "url": "https://x.com/LearnerBR/status/2129543614388904243",
+          "title": "X 글: 클로드 코드 작업마다 픽셀 직원이 움직이고 옷과 캐릭터도 바뀜.",
+          "published_at": "2026-12-06T11:48:57+00:00",
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        },
+        {
+          "url": "https://github.com/pixel-agents-hq/pixel-agents",
+          "title": "GitHub - pixel-agents-hq/pixel-agents: A playful way to manage your AI workforce",
+          "published_at": null,
+          "collected_at": "2026-12-10T09:22:18.408647+09:00",
+          "verified_at": "2026-12-10T09:29:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261215-6.jpg",
+          "alt": "@learnerbr X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@learnerbr X 원글 이미지",
+          "source_url": "https://x.com/LearnerBR/status/2129543614388904243",
+          "sha256": "79247c7f9f497312175c9d0795fa88e18269d8c0400d434c9544958f265891c9"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
