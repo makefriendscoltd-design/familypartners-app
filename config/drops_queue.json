@@ -13242,6 +13242,250 @@
           "sha256": "79247c7f9f497312175c9d0795fa88e18269d8c0400d434c9544958f265891c9"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 537 · 황야 사진 한 장이 64초 12컷 영화로 브라우저에서 돌아감.",
+      "type": "ai",
+      "target": "브라우저 영화 예고편이 필요한 브랜드 운영자",
+      "fmt": "에이전트 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 사진 한 장이 영화 됨\n\n황야 사진 한 장이\n64초 12컷 영화로\n브라우저에서 돌아감.\n\n아래에 이어서.",
+      "replies": [
+        "Claude나 Codex에\n스킬 폴더를 붙임.\n\n사진을 넣고\n화면 비율과 길이,\n카메라 움직임을 적음.",
+        "참고 사진의 렌즈,\n빛과 색을 먼저 읽음.\n\n지형과 하늘을 만들고\n컷마다 비교해 고침.\n\n시연작은 12컷,\n64초 예고편으로 뜸."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2130073318938366436",
+          "title": "X 글: 황야 사진 한 장이 64초 12컷 영화로 브라우저에서 돌아감.",
+          "published_at": "2026-12-07T22:53:48+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+          "title": "GitHub - michaelheina/threejs-cinematic-skill-for-agents: Give an AI agent a picture, get a real-time cinematic three.js",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-1.jpg",
+          "alt": "@s21walker X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s21walker X 원글 이미지",
+          "source_url": "https://x.com/s21walker/status/2130073318938366436",
+          "sha256": "b35eb22b05c4b6407c0f8884127b43a8991e73c7eb5e9c5ce426ac54c6efbe48"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 538 · 글자 작업 녹화본에 한 문장을 넣자 컬러 노드 영상이 나옴.",
+      "type": "marketing",
+      "target": "작업 과정을 릴스로 보여줄 디자이너",
+      "fmt": "영상 편집 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "어? 녹화본이 릴스 됨\n\n글자 작업 녹화본에\n한 문장을 넣자\n컬러 노드 영상이 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 화면을 깨끗이 녹화함.\n\n글자 작업이 잘 보이고\n화면이 좌우로 움직이면 좋음.\n불필요한 창은 줄임.",
+        "이 영상을 9대16 릴스로\n편집해 줘.\n\n마우스와 작업 위치를\n따라 좌우로 움직이고\n잔흔들림은 줄여 줘.\n\n첫 글자는 가운데,\n노드는 더 크게 보여 줘.\n별과 원, 꽃 모양을\n원색으로 섞어 줘.",
+        "ChatGPT로 먼저 만든 뒤\nPremiere에서\n위치와 크기, 색상,\n타이밍을 조금씩 고침.\n\n원본 구성이 다르면\n결과도 달라질 수 있음."
+      ],
+      "link_comment": "공식 릴스 원문\n\nhttps://www.instagram.com/reels/DelbkmXzSSC/",
+      "sources": [
+        {
+          "url": "https://x.com/jipegalre/status/2129930855099605222",
+          "title": "X 글: 글자 작업 녹화본에 한 문장을 넣자 컬러 노드 영상이 나옴.",
+          "published_at": "2026-12-07T13:27:42+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://www.instagram.com/reels/DelbkmXzSSC/",
+          "title": "쑤이 SUI on Instagram: \"2026 Sep Workroom",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-2.jpg",
+          "alt": "@jipegalre X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@jipegalre X 원글 이미지",
+          "source_url": "https://x.com/jipegalre/status/2129930855099605222",
+          "sha256": "b778ab2b5da80a9030da13edd1c75201d6b32671d02c3f72ecb612ed6580ba95"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 539 · 검색 결과에 게시물과 답글, 인용이 날짜와 계정까지 붙음.",
+      "type": "evergreen",
+      "target": "제품 반응을 X에서 찾는 1인 대표",
+      "fmt": "깃허브 검색 스킬",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 X 댓글까지 모음\n\n검색 결과에\n게시물과 답글, 인용이\n날짜와 계정까지 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "뮤즈에 깃허브 원문을 주고\n스킬 설치를 시킴.\n\n첫 실행 때 폰으로\n그록 빌드를 승인함.",
+        "지난 상품 글의\n답글과 인용을 모아 줘.\n\n날짜 범위를 넣고\nX만 읽게 시키면 됨.\n\n검색은 읽기 전용임.\n중요한 반응은\n원문 링크로 다시 봄."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/kgmkm/muse-grok-x-search",
+      "sources": [
+        {
+          "url": "https://x.com/LainHolic/status/2130846175452348827",
+          "title": "X 글: 검색 결과에 게시물과 답글, 인용이 날짜와 계정까지 붙음.",
+          "published_at": "2026-12-10T02:04:52+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://github.com/kgmkm/muse-grok-x-search",
+          "title": "GitHub - kgmkm/muse-grok-x-search:",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-3.jpg",
+          "alt": "@lainholic X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lainholic X 원글 이미지",
+          "source_url": "https://x.com/LainHolic/status/2130846175452348827",
+          "sha256": "bd345f4ece9d31fd2b9aed9cc698ee1a3ec4cd52ca131b729658da599a3f64c7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 540 · 네이버와 카카오 같은 로그인 화면의 QR과 남은 시간이 같이 뜸.",
+      "type": "evergreen",
+      "target": "한국 서비스 로그인을 맡길 온라인 셀러",
+      "fmt": "QR 로그인 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 QR 한 번이면 됨?\n\n네이버와 카카오 같은\n로그인 화면의 QR과\n남은 시간이 같이 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "에이전트에 원문을 주고\n쓸 서비스를 말함.\n\nQR 이미지가 오면\n휴대폰 앱으로 찍음.\n폰에서 보는 중이면\n함께 온 링크를 누름.",
+        "지원 목록은\n네이버, 카카오, 쿠팡,\n정부24, 코레일,\n캐치테이블, 당근임.\n\n결제와 예매, 민원은\n마지막에 직접 확인함."
+      ],
+      "link_comment": "깃허브 설치 안내\n\nhttps://github.com/oswarld/muse-korea",
+      "sources": [
+        {
+          "url": "https://x.com/reallygood83/status/2130948649337430232",
+          "title": "X 글: 네이버와 카카오 같은 로그인 화면의 QR과 남은 시간이 같이 뜸.",
+          "published_at": "2026-12-10T08:52:03+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://github.com/oswarld/muse-korea",
+          "title": "GitHub - oswarld/muse-korea: 한국인을 위한 Muse 에이전트 세팅. 네이버/카카오/쿠팡/캐치테이블/당근도 뮤즈에서!",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-4.png",
+          "alt": "GitHub - oswarld/muse-korea 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - oswarld/muse-korea 원문 화면",
+          "source_url": "https://github.com/oswarld/muse-korea",
+          "sha256": "036500cb2fe11ca622702af60760cdf466ba6e8be63ac149e4ea8554cef0ec79"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 541 · 3D 무대에서 인물과 카메라 길을 잡자 두 화면에 미리보기가 뜸.",
+      "type": "evergreen",
+      "target": "AI 영상 장면을 미리 짜는 제작자",
+      "fmt": "3D 장면 설계 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 영상 콘티가 움직임\n\n3D 무대에서 인물과\n카메라 길을 잡자\n두 화면에 미리보기가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 200개 넘는\n캐릭터와 소품, 배경에서\n장면에 맞는 걸 고름.\n\n걷기와 뛰기, 앉기 등\n20개 넘는 동작을 붙임.",
+        "24장 타임라인에서\n동작 시작점을 옮기고\n14mm부터 135mm까지\n렌즈를 골라 화면을 잡음.\n\n30초 이하 영상을 넣으면\n사람과 카메라 움직임도\n3D 무대로 옮겨 줌.",
+        "장면이 맞으면\nRender in ComfyUI\n버튼을 누름.\n\n형태와 색, 거리, 자세를\n워크플로에 넘겨\n최종 영상을 만듦.\n로컬 ComfyUI가 필요함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/navarisun1982/comfyui-motion-previs-studio",
+      "sources": [
+        {
+          "url": "https://x.com/doodi_dev/status/2129459573404868709",
+          "title": "X 글: 3D 무대에서 인물과 카메라 길을 잡자 두 화면에 미리보기가 뜸.",
+          "published_at": "2026-12-06T06:15:00+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://github.com/navarisun1982/comfyui-motion-previs-studio",
+          "title": "GitHub - navarisun1982/comfyui-motion-previs-studio: Open-source 3D camera, character & motion previs studio replacing H",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-5.jpg",
+          "alt": "@doodi_dev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@doodi_dev X 원글 이미지",
+          "source_url": "https://x.com/doodi_dev/status/2129459573404868709",
+          "sha256": "e1ab2cef0ce01c11ae9d13da5afbe99932b61ec24ab1fb49c8a299be0a8fd671"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "컨텐츠 542 · 컴포넌트 150개와 테마, 다크 모드가 한 디자인 화면에 모임.",
+      "type": "evergreen",
+      "target": "리액트 사이트를 AI와 만드는 대표",
+      "fmt": "디자인 시스템 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 메타 기준을 다 푼다고?\n\n컴포넌트 150개와\n테마, 다크 모드가\n한 디자인 화면에 모임.\n\n아래에 이어서.",
+      "replies": [
+        "리액트 19 이상 사이트에\n핵심 패키지와 테마,\nCLI를 차례로 설치함.\n\n준비된 화면 틀과\n표, 폼, 탐색 구성을\n같은 기준으로 꺼내 씀.",
+        "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\nnpx @astryxdesign/cli init\n\n초기화를 마치면\nAI도 같은 사용법을 읽음.\n현재 베타이며\n리액트 19 이상이 필요함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/meta/astryx",
+      "sources": [
+        {
+          "url": "https://x.com/unjeon_auto/status/2128991347650797925",
+          "title": "X 글: 컴포넌트 150개와 테마, 다크 모드가 한 디자인 화면에 모임.",
+          "published_at": "2026-12-04T23:14:26+00:00",
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        },
+        {
+          "url": "https://github.com/meta/astryx",
+          "title": "GitHub - meta/astryx: An open source design system that's fully customizable and agent ready",
+          "published_at": null,
+          "collected_at": "2026-12-11T09:26:39.122347+09:00",
+          "verified_at": "2026-12-11T09:33:55+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261216-6.jpg",
+          "alt": "@unjeon_auto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@unjeon_auto X 원글 이미지",
+          "source_url": "https://x.com/unjeon_auto/status/2128991347650797925",
+          "sha256": "4c90bad00719c6d25d6f741893dba94b081a5507fbdf489f6e757b6c17ec4a50"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
