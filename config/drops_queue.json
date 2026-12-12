@@ -13486,6 +13486,251 @@
           "sha256": "4c90bad00719c6d25d6f741893dba94b081a5507fbdf489f6e757b6c17ec4a50"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 543 · 두 화면엔 지메일 설정과 제미나이 앱 활동이 잡힘.",
+      "type": "ai",
+      "target": "제미나이 기록을 지우려는 지메일 사용자",
+      "fmt": "활동 기록 끄기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 따로 켜져 있음?\n\n두 화면엔\n지메일 설정과\n제미나이 앱 활동이 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "1. 지메일 웹\n톱니바퀴를 누름.\n모든 설정 보기에서\n스마트 기능과 맞춤설정을\n찾아 사용을 끔.\n변경사항까지 저장함.\n\n2. 같은 설정 아래에서\nWorkspace 스마트 기능\n설정 관리를 누름.\n체크 두 개를 모두 끔.",
+        "3. 지메일 앱\n메뉴와 설정을 누르고\n내 계정을 고름.\n스마트 기능과 맞춤설정을\n따로 끔.\n\n4. 제미나이\n앱 활동을 끄고\n활동 삭제에서\n전체 기간을 고름.",
+        "5. 민감한 메일\n의료, 법률, 금융 메일은\n별도 계정으로 분리함."
+      ],
+      "link_comment": "공식 활동 관리\n\nhttps://myactivity.google.com/product/gemini",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2130490846416113932",
+          "title": "X 글: 두 화면엔 지메일 설정과 제미나이 앱 활동이 잡힘.",
+          "published_at": "2026-12-09T02:32:55+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://myactivity.google.com/product/gemini",
+          "title": "Welcome to My Activity",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-1.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2130490846416113932",
+          "sha256": "23ce2fa6a2a3712948d92a4ca1e5277c8d68b4d498ff53bfe06f00222712b9ba"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 544 · 세 가지 시안이 먼저 뜸.",
+      "type": "marketing",
+      "target": "제안서 시안을 만드는 1인 대표",
+      "fmt": "슬라이드 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 시안부터 고른다고?\n\n세 가지 시안이 먼저 뜸.\n하나를 고르면\n같은 느낌의 발표가 완성됨.\n\n아래에 이어서.",
+      "replies": [
+        "클로드 코드에\n깃허브 원문을 주고\n마켓 추가를 먼저 시킴.\n\n그다음 설치 명령을 넣음.\n/plugin install frontend-slides@frontend-slides",
+        "/frontend-slides:frontend-slides\n\n발표 내용과 사진을 줌.\n시안 3개를 보고\n하나를 고름.\n고른 결로 끝까지 만듦.",
+        "쓰던 PPT도 넣을 수 있음.\n글과 사진을 먼저 꺼내고\n확인 뒤 새 디자인을 고름.\n\n결과는 HTML로 열리고\nPDF로도 뽑을 수 있음."
+      ],
+      "link_comment": "깃허브 설치 안내\n\nhttps://github.com/zarazhangrui/frontend-slides",
+      "sources": [
+        {
+          "url": "https://x.com/unjeon_auto/status/2131273835198448065",
+          "title": "X 글: 세 가지 시안이 먼저 뜸.",
+          "published_at": "2026-12-11T06:24:14+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://github.com/zarazhangrui/frontend-slides",
+          "title": "GitHub - zarazhangrui/frontend-slides: Create beautiful slides on the web using a coding agent's frontend skills",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-2.jpg",
+          "alt": "@unjeon_auto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@unjeon_auto X 원글 이미지",
+          "source_url": "https://x.com/unjeon_auto/status/2131273835198448065",
+          "sha256": "9e2101d633eb6a447986d12db6de187ef5acecd8899234af532d1d6bafe5a143"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 545 · 카드엔 ChatGPT와 클로드, 제미나이 원문이 한 목록에 같이 잡힘.",
+      "type": "evergreen",
+      "target": "AI 지시서를 다듬는 브랜드 운영자",
+      "fmt": "시스템 프롬프트 원문",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 못 지나침 ㄷㄷ\n\n카드엔 ChatGPT와\n클로드, 제미나이 원문이\n한 목록에 같이 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "첫 화면의 최신 추가에서\n모델명과 날짜를 확인함.\n\n그다음 ChatGPT,\n클로드, 제미나이 폴더에서\n원문을 골라 읽음.",
+        "코덱스 원문에는\n1. 대조 문장 피함\n2. 세미콜론 피함\n3. 쓸데없는 사과 뺌\n4. 예고 멘트 뺌\n순서로 잡혀 있음.\n\n업무 지시서에는\n필요한 규칙만 옮김.\n통째 복사는 맞지 않음."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/asgeirtj/system_prompts_leaks",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2131383369913274398",
+          "title": "X 글: 카드엔 ChatGPT와 클로드, 제미나이 원문이 한 목록에 같이 잡힘.",
+          "published_at": "2026-12-11T13:39:29+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://github.com/asgeirtj/system_prompts_leaks",
+          "title": "GitHub - asgeirtj/system_prompts_leaks: Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system pro",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-3.png",
+          "alt": "GitHub - asgeirtj/system_prompts_leaks 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - asgeirtj/system_prompts_leaks 원문 화면",
+          "source_url": "https://github.com/asgeirtj/system_prompts_leaks",
+          "sha256": "f2d3e1fa9c3a5a3deb57465f4eec2f2bf9b466c2eb50759a2b32d710102e0206"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 546 · 사진 네 장엔 대화 101문장과 표현, 문제 쪽이 펼쳐짐.",
+      "type": "evergreen",
+      "target": "호주 카페 마감 말을 익힐 바리스타",
+      "fmt": "무료 워크북 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이건 다 챙겨야 함\n\n사진 네 장엔\n대화 101문장과\n표현, 문제 쪽이 펼쳐짐.\n\n아래에 이어서.",
+      "replies": [
+        "첫 마감 근무를 따라감.\n컵 채우기와 테이블 닦기,\n머신 청소와 문단속까지\n대화 101문장으로 익힘.\n\n핵심 표현 15개와\n업무 어휘 28개도 붙음.",
+        "파일은 세 가지임.\n1. 인쇄용 PDF 35쪽\n2. 입력용 PDF 35쪽\n3. GoodNotes PDF 43쪽\n\n웹북은 문장별 음원과\n자동 채점, 진도 저장을\n인터넷 없이도 지원함."
+      ],
+      "link_comment": "무료 워크북 원문\n\nhttps://ko-fi.com/s/6532eb5e72",
+      "sources": [
+        {
+          "url": "https://x.com/AmysAussieEng/status/2131056787122204850",
+          "title": "X 글: 사진 네 장엔 대화 101문장과 표현, 문제 쪽이 펼쳐짐.",
+          "published_at": "2026-12-10T16:01:45+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://ko-fi.com/s/6532eb5e72",
+          "title": "Aussie Café English Vol.01 — My First Closing Shift | 호주 카페 영어 워크북 [무료 공개] - Amy's Ko-fi Shop",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-4.jpg",
+          "alt": "@amysaussieeng X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@amysaussieeng X 원글 이미지",
+          "source_url": "https://x.com/AmysAussieEng/status/2131056787122204850",
+          "sha256": "3becd3b0a2e17cd7a5de84b36a66db0e1dec371d8b2772071619722e44fd1fbc"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 547 · 한 화면에서 그냥 더한 토큰이 실제의 약 2배로 잡힘.",
+      "type": "evergreen",
+      "target": "클로드 코드 사용량을 보는 1인 대표",
+      "fmt": "토큰 점검 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아니 이 숫자 뭐임 ㄷㄷ\n\n한 화면에서\n그냥 더한 토큰이\n실제의 약 2배로 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "같은 답변이 여러 줄에\n겹쳐 남아 생긴 값임.\nusagebench는\n중복을 빼서 다시 셈.\n\n먼저 진단을 돌림.\nnpx usagebench doctor",
+        "비밀 키 점검도 가능함.\nnpx usagebench audit\n\n고치기 전에는\n가려진 종류와 개수만 뜸.\n자동 수정은\n따로 명령해야 함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/NYJB/agentlogs",
+      "sources": [
+        {
+          "url": "https://x.com/ginipigi/status/2129260248838074682",
+          "title": "X 글: 한 화면에서 그냥 더한 토큰이 실제의 약 2배로 잡힘.",
+          "published_at": "2026-12-05T17:02:57+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://github.com/NYJB/agentlogs",
+          "title": "GitHub - logwright/usagebench: Token-usage conformance test for AI coding agent logs (Claude Code, Codex, Antigravity CL",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-5.jpg",
+          "alt": "@ginipigi X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ginipigi X 원글 이미지",
+          "source_url": "https://x.com/ginipigi/status/2129260248838074682",
+          "sha256": "a6f962eb50a9ce33003999673bafe8a79fe071eda71cbe78def054255fb1dcf0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "컨텐츠 548 · 네 장의 화면마다 코드와 명령 뒤에 비용과 시간이 같이 붙음.",
+      "type": "evergreen",
+      "target": "로컬 AI 작업을 맡기는 바이브코더",
+      "fmt": "에이전트 실행기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이건 너무 과감한데 ㄷㄷ\n\n네 장의 화면마다\n코드와 명령 뒤에\n비용과 시간이 같이 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "FreeHand는\n짧은 설명과 bash 하나만\n모델에게 줌.\n대화 정리도 모델이 맡음.\n\n매 턴이 끝나면\n컨텍스트, 토큰, 비용,\n경과 시간이 붙음.",
+        "맥과 리눅스에서 씀.\npip install freehand-ai\n\n설치 뒤 로그인함.\nfreehand login\n작업 폴더에서 실행함.\nfreehand",
+        "알파 버전이고\n샌드박스와 승인창이 없음.\n명령은 내 권한으로 실행됨.\n\n믿지 못할 코드는\n컨테이너나 가상 환경에서\n다뤄야 함."
+      ],
+      "link_comment": "깃허브 설치 안내\n\nhttps://github.com/microsoft/FreeHand",
+      "sources": [
+        {
+          "url": "https://x.com/lucas_flatwhite/status/2129190948643184989",
+          "title": "X 글: 네 장의 화면마다 코드와 명령 뒤에 비용과 시간이 같이 붙음.",
+          "published_at": "2026-12-05T12:27:35+00:00",
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        },
+        {
+          "url": "https://github.com/microsoft/FreeHand",
+          "title": "GitHub - microsoft/FreeHand: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold",
+          "published_at": null,
+          "collected_at": "2026-12-12T09:26:22.124845+09:00",
+          "verified_at": "2026-12-12T09:33:53+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261217-6.jpg",
+          "alt": "@lucas_flatwhite X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucas_flatwhite X 원글 이미지",
+          "source_url": "https://x.com/lucas_flatwhite/status/2129190948643184989",
+          "sha256": "b0c456eb0f6eb72b1064f4c8f13f44cf7e2d35124566ab3f33b59e2dcd359a50"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
