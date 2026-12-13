@@ -13731,6 +13731,254 @@
           "sha256": "b0c456eb0f6eb72b1064f4c8f13f44cf7e2d35124566ab3f33b59e2dcd359a50"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 549 · 제미나이에 그림을 넣으면 4뷰와 3D 캐릭터가 뜨고 무기 위치도 화면서 맞춤.",
+      "type": "ai",
+      "target": "3D 게임 캐릭터를 만드는 1인 개발자",
+      "fmt": "깃허브 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이게 앱 안에서 됨?\n\n제미나이에 그림을 넣으면\n4뷰와 3D 캐릭터가 뜨고\n무기 위치도 화면서 맞춤.\n\n아래에 이어서.",
+      "replies": [
+        "1. 깃허브 압축 파일을\n제미나이 스킬에 넣음.\n\n2. 캐릭터 그림을 붙이고\n리깅과 전투 모션을\n같이 만들어 달라 함.\n\n3. 3D 작업 전에\n컨셉 그림부터 확인함.",
+        "4. 무료 경로는\n허깅페이스 토큰이나\n웹 변환 도구를 고름.\n\n완성한 GLB를 다시 넣으면\n리깅과 모션을 이어감.",
+        "5. 무기 조정 화면에서\n모션을 돌려 봄.\n\nW나 G로 옮기고\nR로 돌린 뒤\n좌표를 복사함."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/henney1000/3d-character-mocap-pipeline",
+      "sources": [
+        {
+          "url": "https://x.com/ambbasa1/status/2131041551115801070",
+          "title": "X 글: 제미나이에 그림을 넣으면 4뷰와 3D 캐릭터가 뜨고 무기 위치도 화면서 맞춤.",
+          "published_at": "2026-12-10T15:01:13+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://github.com/henney1000/3d-character-mocap-pipeline",
+          "title": "GitHub - henney1000/3d-character-mocap-pipeline: Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retarg",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-1.jpg",
+          "alt": "@ambbasa1 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ambbasa1 X 원글 이미지",
+          "source_url": "https://x.com/ambbasa1/status/2131041551115801070",
+          "sha256": "65b4c5359cdd00a60e6f3e529c1bb8dbbe5579f30e308c3a77dff7d458ebc6c1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 550 · 괴짜 군단이 몰려 싸우는 게임 한 장면이 붙었고 출시 50시간에 10만 장임.",
+      "type": "marketing",
+      "target": "게임 소개문을 다듬는 인디 스튜디오",
+      "fmt": "인디 게임 사례 분해",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 숫자가 너무 큼\n\n괴짜 군단이 몰려 싸우는\n게임 한 장면이 붙었고\n출시 50시간에 10만 장임.\n\n아래에 이어서.",
+      "replies": [
+        "5년 공들인 전작 뒤에\n개발 공식을 바꿈.\n\n6개월에서 10개월 안에\n설명 없이 웃기는\n밈 게임으로 줄였음.",
+        "게임잼으로 먼저 보고\n장르 자료도 확인함.\n\n전략과 로그라이크,\n가벼운 감성을 섞고\n무료 데모도 돌렸음.",
+        "출시 첫날 64,575장,\n50시간엔 10만 장,\n첫 주엔 173,000장임.\n\n3개월 뒤엔\n30만 장을 넘겼음."
+      ],
+      "link_comment": "스팀 공식 페이지\n\nhttps://store.steampowered.com/app/3934270/How_Many_Dudes/",
+      "sources": [
+        {
+          "url": "https://x.com/s21walker/status/2130185194498109825",
+          "title": "X 글: 괴짜 군단이 몰려 싸우는 게임 한 장면이 붙었고 출시 50시간에 10만 장임.",
+          "published_at": "2026-12-08T06:18:21+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://store.steampowered.com/app/3934270/How_Many_Dudes/",
+          "title": "How Many Dudes? on Steam",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-2.jpg",
+          "alt": "@s21walker X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s21walker X 원글 이미지",
+          "source_url": "https://x.com/s21walker/status/2130185194498109825",
+          "sha256": "2d18fc0e1a30cd823fb99aef1adb5431a5513b6086aa7548f5736f6c79841de6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 551 · 움직이는 사이트 시안을 한 장 고르면 그대로 쓸 UI 프롬프트가 붙음.",
+      "type": "evergreen",
+      "target": "랜딩페이지 시안을 찾는 1인 브랜드",
+      "fmt": "UI 프롬프트 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 화면 고르니 끝이네\n\n움직이는 사이트 시안을\n한 장 고르면 그대로 쓸\nUI 프롬프트가 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "첫 화면에서\n인기순이나 최신순을 보고\n업종을 하나 고름.\n\n부동산과 음식점,\n쇼핑몰과 여행까지 있음.",
+        "마음에 드는 화면을 열고\n붙어 있는 프롬프트를\n그대로 복사함.\n\n상품 화면이면\n쇼핑몰 시안에서 고름."
+      ],
+      "link_comment": "공식 안내 페이지\n\nhttps://motionsites.ai/",
+      "sources": [
+        {
+          "url": "https://x.com/kingrrrr_/status/2130145982407233642",
+          "title": "X 글: 움직이는 사이트 시안을 한 장 고르면 그대로 쓸 UI 프롬프트가 붙음.",
+          "published_at": "2026-12-08T03:42:33+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://motionsites.ai/",
+          "title": "MotionSites: Premium AI Website Prompts & 3D Templates | Official Website",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-3.jpg",
+          "alt": "@kingrrrr_ X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@kingrrrr_ X 원글 이미지",
+          "source_url": "https://x.com/kingrrrr_/status/2130145982407233642",
+          "sha256": "5f85f55fa01a66def8d21db8bfbae1f576f64da273784e27dde23ea4baa1f48c"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 552 · 숏폼을 쪼갠 네 장에 초 수와 좌표, 박자가 빨간 상자로 잡혀 있음.",
+      "type": "evergreen",
+      "target": "숏폼 장면을 재현하는 영상 제작자",
+      "fmt": "영상 분석 순서",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 박자가 숫자로 뜸?\n\n숏폼을 쪼갠 네 장에\n초 수와 좌표, 박자가\n빨간 상자로 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1. 먼저 네 가지를 잼.\n화면 비율과 정확한 초,\n원테이크인지 확인하고\n컨택트 시트와 음원을 뽑음.",
+        "2. 첫 화면과 시트를 뽑음.\nffmpeg -y \\\n-v error \\\n-ss 0.0 \\\n-i source.mp4 \\\n-frames:v 1 \\\nfirst_frame_\\\nclean.png\n\nffmpeg -y \\\n-v error \\\n-i source.mp4 \\\n-vf \"fps=2,\\\nscale=360:-1,\\\ntile=4x3\" \\\n-frames:v 1 \\\ncontact_sheet.jpg",
+        "3. 음원을 따로 뽑음.\nffmpeg -y \\\n-v error \\\n-i source.mp4 \\\n-vn \\\n-ac 1 \\\n-ar 16000 \\\naudio_16k.wav\n\n박자와 변신 시점을\n같이 대조함.",
+        "4. 키프레임에\n10% 눈금을 얹음.\n\n사람이 움직였는지\n카메라가 움직였는지\n프롬프트에 나눠 적음."
+      ],
+      "link_comment": "공식 ffmpeg 안내\n\nhttps://ffmpeg.org/ffmpeg.html",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2131668881081037194",
+          "title": "X 글: 숏폼을 쪼갠 네 장에 초 수와 좌표, 박자가 빨간 상자로 잡혀 있음.",
+          "published_at": "2026-12-12T08:34:00+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://ffmpeg.org/ffmpeg.html",
+          "title": "ffmpeg Documentation",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-4.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2131668881081037194",
+          "sha256": "b9de1fc801eede9920d9107eb0ef11ff91c3100f059c229c7cafb141dd666527"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 553 · 법령 화면의 인용을 누르면 없는 조문과 충돌 지점이 숫자로 한꺼번에 잡힘.",
+      "type": "evergreen",
+      "target": "법 조문을 인용하는 콘텐츠 운영자",
+      "fmt": "법령 검증 사이트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 법 조문이 끊겨 있음\n\n법령 화면의 인용을 누르면\n없는 조문과 충돌 지점이\n숫자로 한꺼번에 잡힘.\n\n아래에 이어서.",
+      "replies": [
+        "KrLaw는 현행 법률\n1,731건과 헌법을\n코드처럼 모아 검사함.\n\n인용은 실제 조문이 있는지\n하나씩 대조했음.",
+        "화면엔\n확실한 오류 845건,\n가능성 높은 곳 608건,\n정상 인용 247,514개가\n나눠서 잡혀 있음.",
+        "실험 결과라서\n법률 자문이나\n공식 목록은 아님.\n\n효력 있는 본문은\n국가법령정보센터에서\n다시 확인해야 함."
+      ],
+      "link_comment": "프로젝트 원문\n\nhttps://codebbakgosu.github.io/krlaw/",
+      "sources": [
+        {
+          "url": "https://x.com/coding_bot__/status/2130962672158179350",
+          "title": "X 글: 법령 화면의 인용을 누르면 없는 조문과 충돌 지점이 숫자로 한꺼번에 잡힘.",
+          "published_at": "2026-12-10T09:47:47+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://codebbakgosu.github.io/krlaw/",
+          "title": "KrLaw · 대한민국 법률의 고장 난 곳",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-5.png",
+          "alt": "KrLaw · 대한민국 법률의 고장 난 곳 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "KrLaw · 대한민국 법률의 고장 난 곳 원문 화면",
+          "source_url": "https://codebbakgosu.github.io/krlaw/",
+          "sha256": "bdb7f1158866bcd84881e61d927e76b0842985a41b2c7e70eeedd3bf4d17793a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "컨텐츠 554 · 빈칸 한 장에 생활 여유와 저축률, 한도, 폭락 때 할 일을 차례로 적게 됨.",
+      "type": "evergreen",
+      "target": "사업 자금 원칙을 적을 1인 대표",
+      "fmt": "무료 워크시트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 돈 원칙이 한 장임\n\n빈칸 한 장에 생활 여유와\n저축률, 한도, 폭락 때\n할 일을 차례로 적게 됨.\n\n아래에 이어서.",
+      "replies": [
+        "첫 칸엔\n필요한 자유 개월 수와\n오늘 금액을 적음.\n\n다음은 실수령 저축률과\n목표 생활비 기간임.",
+        "그 아래엔\n투자 유형과 자금 층,\n자동 이체와 한도를 적음.\n\n카드 없으면 안 산다는\n확인 문장도 붙어 있음.",
+        "마지막은 폭락 편지임.\n몇 퍼센트에 열지,\n어디 두고 누구에게 전화할지,\n며칠 기다릴지 적음.\n\n다음 점검일로 끝남."
+      ],
+      "link_comment": "무료 한 장 원문\n\nhttps://drive.google.com/file/d/1xnMDotHGxksiY8oJuTWr65xC1KRR8RPf/view?usp=sharing",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2131352009836200054",
+          "title": "X 글: 빈칸 한 장에 생활 여유와 저축률, 한도, 폭락 때 할 일을 차례로 적게 됨.",
+          "published_at": "2026-12-11T11:34:52+00:00",
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1xnMDotHGxksiY8oJuTWr65xC1KRR8RPf/view?usp=sharing",
+          "title": "V8-operating-manual-A4.pdf",
+          "published_at": null,
+          "collected_at": "2026-12-13T21:23:32.454024+09:00",
+          "verified_at": "2026-12-13T21:35:30+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261218-6.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2131352009836200054",
+          "sha256": "17bd65acfb2e714bbcdf9f742be04b770cc45f3b9d322a73e3bc5c99a0faccb0"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
