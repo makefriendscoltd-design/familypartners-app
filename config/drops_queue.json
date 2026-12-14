@@ -13979,6 +13979,241 @@
           "sha256": "17bd65acfb2e714bbcdf9f742be04b770cc45f3b9d322a73e3bc5c99a0faccb0"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 555 · GPT Image 2.6에 도시와 랜드마크를 넣자 빈티지 여행 포스터가 검은 선과 색면으로 나옴.",
+      "type": "ai",
+      "target": "지역 명소 포스터를 만드는 가게",
+      "fmt": "포스터 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 진짜 예쁘네\n\nGPT Image 2.6에\n도시와 랜드마크를 넣자\n빈티지 여행 포스터가\n검은 선과 색면으로 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "이렇게 넣으면 됨.\n\n도시는 서울,\n랜드마크는 숭례문.\n검은 잉크 연속선과\n비대칭 구도로 그리고\n구조 특징은 남김.",
+        "색은 피치 아이보리,\n사프란 옐로,\n슬레이트 블루로 제한함.\n\n크림색 종이 질감과\n작은 도시 이름을 넣고\n세로 4대5로 마감함."
+      ],
+      "link_comment": "영어 원문 타래\n\nhttps://x.com/Ziha_ai/status/2131729953397834055",
+      "sources": [
+        {
+          "url": "https://x.com/Ziha_ai/status/2131729953397834055",
+          "title": "X 글: GPT Image 2.6에 도시와 랜드마크를 넣자 빈티지 여행 포스터가 검은 선과 색면으로 나옴.",
+          "published_at": "2026-12-12T12:36:41+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-1.jpg",
+          "alt": "@ziha_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ziha_ai X 원글 이미지",
+          "source_url": "https://x.com/Ziha_ai/status/2131729953397834055",
+          "sha256": "7aa8ead447abc183f18168aabd6ae0d824afe55ec5208b831cb8b752cd252491"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 556 · 클로드에 취향을 말하니 움직이는 랜딩페이지가 한 화면에 완성됨.",
+      "type": "marketing",
+      "target": "랜딩페이지를 바꾸는 1인 브랜드",
+      "fmt": "클로드 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이거 분위기 미쳤네\n\n클로드에 취향을 말하니\n움직이는 랜딩페이지가\n한 화면에 완성됨.\n\n아래에 이어서.",
+      "replies": [
+        "클로드에서 설치함.\nCustomize\nSkills\nCreate skill\n순서로 들어감.\n\n최신 배포판의\nzip 파일을 올리고\n스킬을 켜면 됨.",
+        "사이트를 말할 때\n업종과 분위기를 적음.\n\n스킬이 디자인을 고르고\n문구와 색, 매체를 바꾼 뒤\n화면을 보고 한 번 고침."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Motionsites-AI/claude-skill",
+      "sources": [
+        {
+          "url": "https://x.com/viktoroddy/status/2130833720492052824",
+          "title": "X 글: 클로드에 취향을 말하니 움직이는 랜딩페이지가 한 화면에 완성됨.",
+          "published_at": "2026-12-10T01:15:22+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        },
+        {
+          "url": "https://github.com/Motionsites-AI/claude-skill",
+          "title": "GitHub - Motionsites-AI/claude-skill: Free Claude skill: make Claude build award-level, cinematic landing pages. By Moti",
+          "published_at": null,
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-2.jpg",
+          "alt": "@viktoroddy X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@viktoroddy X 원글 이미지",
+          "source_url": "https://x.com/viktoroddy/status/2130833720492052824",
+          "sha256": "ffe2c42c2502fb0a03c494873ce620fc4aed76f0032cb65ab0e2ff8a5d419448"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 557 · 카메라 기법 158개가 3D 인물로 재생되고 높이와 배치도까지 보임.",
+      "type": "evergreen",
+      "target": "상품 영상을 만드는 쇼핑몰 대표",
+      "fmt": "카메라 구도 사전",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 움직인다고?\n\n카메라 기법 158개가\n3D 인물로 재생되고\n높이와 배치도까지 보임.\n\n아래에 이어서.",
+      "replies": [
+        "1. Intents\n원하는 감정부터 고름.\n긴장감과 압도감,\n친밀감과 불안함에 맞는\n기법과 앵글이 나옴.",
+        "2. Lab\n거리와 높이,\n렌즈와 기울기를 움직임.\n샷 크기와 앵글,\n렌즈 이름이 바로 뜸.\n\nLow-Angle Shot,\n24mm lens\n이 둘을 뒤에 붙이면 됨."
+      ],
+      "link_comment": "공식 안내 페이지\n\nhttps://scene.p10node.org/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2131182328517194061",
+          "title": "X 글: 카메라 기법 158개가 3D 인물로 재생되고 높이와 배치도까지 보임.",
+          "published_at": "2026-12-11T00:20:37+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        },
+        {
+          "url": "https://scene.p10node.org/",
+          "title": "Scene · A handbook of camera angles, shots and film technique",
+          "published_at": null,
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-3.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2131182328517194061",
+          "sha256": "8b2aa23cd34b7aae844b31431132e31b8f584168e791c3762690581e15f9d06f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 558 · 이음오피스 화면에서 Solar Free를 켜면 하루 100번 쓸 수 있음.",
+      "type": "evergreen",
+      "target": "한글 신청서를 고치는 1인 대표",
+      "fmt": "무료 오피스 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이건 진짜 편하네\n\n이음오피스 화면에서\nSolar Free를 켜면\n하루 100번 쓸 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "한글 파일은\nhwp와 hwpx로 저장됨.\nPDF 사본도 만들 수 있음.\n\nAI가 바꾼 내용은\n확인하고 되돌릴 수 있음.",
+        "설치는 세 단계임.\n1. 설치 파일 받기\n2. 경고 화면 확인\n3. AI 연결하기\n\n구독이 없으면\nSolar Free를 켜면 됨."
+      ],
+      "link_comment": "공식 안내 페이지\n\nhttps://ieumoffice.com/",
+      "sources": [
+        {
+          "url": "https://x.com/SungKimUp/status/2131529730583400954",
+          "title": "X 글: 이음오피스 화면에서 Solar Free를 켜면 하루 100번 쓸 수 있음.",
+          "published_at": "2026-12-11T23:21:04+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        },
+        {
+          "url": "https://ieumoffice.com/",
+          "title": "이음오피스: 한글부터 PDF까지, 한 창에서",
+          "published_at": null,
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-4.jpg",
+          "alt": "@sungkimup X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@sungkimup X 원글 이미지",
+          "source_url": "https://x.com/SungKimUp/status/2131529730583400954",
+          "sha256": "075e5048f806a49fdafe020172a4d6a1b67c900b97ed50a708943f1ee121f1b8"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 559 · 한 지도 화면을 넣자 클로드 아티팩트에 서로 다른 시안이 붙음.",
+      "type": "evergreen",
+      "target": "앱을 기획하는 1인 대표",
+      "fmt": "아티팩트 제작법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 이거 신기하네 ㄷㄷ\n\n한 지도 화면을 넣자\n클로드 아티팩트에\n서로 다른 시안이 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 스킬을 설치함.\nnpx skills add appllama/appllama-skills\n다음으로 MCP를 연결함.",
+        "마음에 드는 앱을 고름.\nMCP에 화면을\n에이전트로 보내라 함.\n\n클로드에 9개 시안을\n아티팩트로 맡긴 뒤\n마지막에 하나를 고름."
+      ],
+      "link_comment": "공식 예시 페이지\n\nhttps://appllama.io/r/x9k7vb",
+      "sources": [
+        {
+          "url": "https://x.com/jaimintf/status/2130898454063038545",
+          "title": "X 글: 한 지도 화면을 넣자 클로드 아티팩트에 서로 다른 시안이 붙음.",
+          "published_at": "2026-12-10T05:32:36+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        },
+        {
+          "url": "https://appllama.io/r/x9k7vb",
+          "title": "Social Map Restyles · @jaimintf’s Remix",
+          "published_at": null,
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-5.jpg",
+          "alt": "@jaimintf X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@jaimintf X 원글 이미지",
+          "source_url": "https://x.com/jaimintf/status/2130898454063038545",
+          "sha256": "5d5452354ee018876d0fd354c1e5e11a33698a7ac98e3369d04a8c891deee757"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "컨텐츠 560 · 한 화면에 바이럴 찾기와 후킹, 글쓰기, 분석을 맡는 10봇 구성이 펼쳐짐.",
+      "type": "evergreen",
+      "target": "X 글감을 만드는 1인 브랜드",
+      "fmt": "X 운영 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "ㅋㅋㅋ 이거 든든하네\n\n한 화면에 바이럴 찾기와\n후킹, 글쓰기, 분석을 맡는\n10봇 구성이 펼쳐짐.\n\n아래에 이어서.",
+      "replies": [
+        "첫 프로젝트는\nX Agent Skill임.\n내 분야 글을 모아\n후킹과 구조를 나누고\n내 말투 초안을 만듦.",
+        "깃허브 원문을 복사해\n클로드에 넣고 말함.\n\nInstall this skill,\nthen confirm /x-post works.\n\n게시와 답글은\n복사용 초안으로 끝남."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Jakeschincariol/x-agent-skill",
+      "sources": [
+        {
+          "url": "https://x.com/s4yonnara/status/2131496785440821726",
+          "title": "X 글: 한 화면에 바이럴 찾기와 후킹, 글쓰기, 분석을 맡는 10봇 구성이 펼쳐짐.",
+          "published_at": "2026-12-11T21:10:09+00:00",
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        },
+        {
+          "url": "https://github.com/Jakeschincariol/x-agent-skill",
+          "title": "GitHub - Jakeschincariol/x-agent-skill: Eleven free Claude skills that run an X account, with a virality engine behind e",
+          "published_at": null,
+          "collected_at": "2026-12-14T09:39:05.178458+09:00",
+          "verified_at": "2026-12-14T09:46:57+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261219-6.jpg",
+          "alt": "@s4yonnara X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@s4yonnara X 원글 이미지",
+          "source_url": "https://x.com/s4yonnara/status/2131496785440821726",
+          "sha256": "41a87ef5af218f0b7c4930ffd4bc9bb65f24976b4565dab37d5f4b593434edcb"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
