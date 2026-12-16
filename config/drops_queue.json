@@ -14214,6 +14214,252 @@
           "sha256": "41a87ef5af218f0b7c4930ffd4bc9bb65f24976b4565dab37d5f4b593434edcb"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 561 · 24개 무료 자료가 단계별로 묶인 그림이고 첫 칸은 클로드 기초임.",
+      "type": "ai",
+      "target": "클로드를 처음 배우는 1인 대표",
+      "fmt": "공식 입문 강의",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이런 강의가 있었네\n\n24개 무료 자료가\n단계별로 묶인 그림이고\n첫 칸은 클로드 기초임.\n\n아래에 이어서.",
+      "replies": [
+        "강의 화면 기준\n초급 과정이고\n4개 모듈로 묶였음.\n영어로 진행되며\n과제는 3개임.",
+        "거친 아이디어를 넣고\n클로드 패턴을 익혀\n문서와 웹사이트로\n다듬는 흐름임.\n\n일정은 스스로 잡으면 됨."
+      ],
+      "link_comment": "공식 강의 페이지\n\nhttps://www.coursera.org/learn/ai-for-everyone-ai-fundamentals-with-claude",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2132382926641995916",
+          "title": "X 글: 24개 무료 자료가 단계별로 묶인 그림이고 첫 칸은 클로드 기초임.",
+          "published_at": "2026-12-14T07:51:22+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://www.coursera.org/learn/ai-for-everyone-ai-fundamentals-with-claude",
+          "title": "AI Fundamentals with Claude",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-1.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2132382926641995916",
+          "sha256": "971f6c32ab1ab4ac609891142a89e12a422fc53e45c6baa01f002ef76164f600"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 562 · 스타일 예시 네 장 옆에 필름과 렌즈 조합이 붙고 완성 프롬프트가 나옴.",
+      "type": "marketing",
+      "target": "상품 릴스 톤을 잡는 쇼핑몰 대표",
+      "fmt": "영상 룩북 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 느낌만 적는다고?\n\n스타일 예시 네 장 옆에\n필름과 렌즈 조합이 붙고\n완성 프롬프트가 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 만들 걸 고름.\n1. 사진\n2. 영상\n3. 음악\n4. 웹사이트\n\n그다음 원하는 느낌을\n한 줄로 적으면 됨.",
+        "카드가 잡히는 순서는\n카메라와 조명,\n필름과 색감임.\n\n마음에 안 든 카드는\n새 카드로 바꾸고\n완성 문장을 복사함.",
+        "릴스면 9:16,\n와이드는 16:9,\n피드는 4:5를 고름.\n\n룩을 고정하면\n여러 장면의 색감도\n같이 이어갈 수 있음."
+      ],
+      "link_comment": "공식 룩북 페이지\n\nhttps://directorslookbook.app/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2131640617579237747",
+          "title": "X 글: 스타일 예시 네 장 옆에 필름과 렌즈 조합이 붙고 완성 프롬프트가 나옴.",
+          "published_at": "2026-12-12T06:41:41+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://directorslookbook.app/",
+          "title": "Director's Lookbook: say the feeling, get the look",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-2.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2131640617579237747",
+          "sha256": "a5b3f03d5c7556b84826bf3ab569b25c099bdc3c32eada71f087ef6bd671835f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 563 · 자동화 도구 네 개가 한 장에 나란히 놓였고 N8N은 앱을 블록으로 잇음.",
+      "type": "evergreen",
+      "target": "반복 알림을 줄이는 1인 운영자",
+      "fmt": "오픈소스 자동화 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이건 손이 덜 가겠네\n\n자동화 도구 네 개가\n한 장에 나란히 놓였고\nN8N은 앱을 블록으로 잇음.\n\n아래에 이어서.",
+      "replies": [
+        "한 장에 나온 순서임.\n1. N8N\n앱 반복 작업 자동화\n2. Dify\nAI 챗봇과 흐름 제작\n3. Langflow\n블록으로 AI 흐름 연결\n4. Activepieces\n코딩 없는 자동화임.",
+        "N8N을 고르면\n시각 캔버스에서\n앱과 도구를 연결함.\n\n직접 띄울 땐\nDocker를 먼저 준비함.\n깃허브 설치 스크립트를\n한 줄 실행하면 됨."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/n8n-io/n8n",
+      "sources": [
+        {
+          "url": "https://x.com/BBBang9900/status/2132347353730293940",
+          "title": "X 글: 자동화 도구 네 개가 한 장에 나란히 놓였고 N8N은 앱을 블록으로 잇음.",
+          "published_at": "2026-12-14T05:30:00+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://github.com/n8n-io/n8n",
+          "title": "GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with cu",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-3.png",
+          "alt": "GitHub - n8n-io/n8n 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - n8n-io/n8n 원문 화면",
+          "source_url": "https://github.com/n8n-io/n8n",
+          "sha256": "9677826c865dc0c7d598a9db8ee02b9341fbf516c77ee14aa4827bff676c3dbc"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 564 · 말풍선과 안건 목록 뒤에 결정과 보류를 적은 결론 카드 한 장이 남음.",
+      "type": "evergreen",
+      "target": "AI 답을 한곳에 모으는 대표",
+      "fmt": "비서실 설치 가이드",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 회의 끝이 카드로 남네\n\n말풍선과 안건 목록 뒤에\n결정과 보류를 적은\n결론 카드 한 장이 남음.\n\n아래에 이어서.",
+      "replies": [
+        "설치는 이 순서임.\n1. PDF 올리기\n2. 프롬프트 붙이기\n3. 새 방이나 합류 고르기\n4. 연결 확인하기",
+        "붙여넣을 말은 이 정도임.\n\n이 PDF를 끝까지 읽고\n내 환경에 비서실을\n한 단계씩 설치하셈.\n막히면 먼저 물어보셈.",
+        "새 방은 저장소 두 개와\nRender, Google을 씀.\n기존 방은 주소와 키로\n비서 한 명을 합류시킴.\n\n접속 키와 DB 주소는\n채팅에 붙이면 안 됨."
+      ],
+      "link_comment": "설치 가이드 원문\n\nhttps://nabdeuk-ai.github.io/ai-office-web/ai-office-install-guide.pdf",
+      "sources": [
+        {
+          "url": "https://x.com/nabdeuk_ai/status/2132089437550969031",
+          "title": "X 글: 말풍선과 안건 목록 뒤에 결정과 보류를 적은 결론 카드 한 장이 남음.",
+          "published_at": "2026-12-13T12:25:08+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://nabdeuk-ai.github.io/ai-office-web/ai-office-install-guide.pdf",
+          "title": "AI 비서실 통합 설치 가이드 v4",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-4.jpg",
+          "alt": "@nabdeuk_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@nabdeuk_ai X 원글 이미지",
+          "source_url": "https://x.com/nabdeuk_ai/status/2132089437550969031",
+          "sha256": "1e3cbb6b1cf0e3ae42f4081e121c491f31e6d6584253f62026a74b80af7d499d"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 565 · 블렌더 스킬 95개가 분야별 폴더로 펼쳐지고 MCP가 작업을 직접 돌림.",
+      "type": "evergreen",
+      "target": "블렌더로 제품 장면을 만드는 브랜드",
+      "fmt": "블렌더 스킬 묶음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 스킬이 95개나 됨\n\n블렌더 스킬 95개가\n분야별 폴더로 펼쳐지고\nMCP가 작업을 직접 돌림.\n\n아래에 이어서.",
+      "replies": [
+        "묶음은 이런 순서임.\n하드서피스와 캐릭터\n환경과 지오메트리 노드\n라이팅과 카메라\n렌더링까지 나뉨.\n\n스타일엔 로우폴리,\n애니와 픽셀아트,\n스톱모션도 들어 있음.",
+        "클로드 코드 기준임.\n1. 저장소 받기\n2. 스킬 폴더 복사\n3. uv 설치\n4. BlenderMCP 설치\n5. 사이드바에서 연결\n6. 클로드 코드 재시작",
+        "사진이나 콘셉트를 붙이고\n먼저 분석한 뒤\n블렌더로 맞추라 하면\n카메라와 재질,\n조명과 화면 비교까지\n순서대로 이어짐."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/arjun988/blender-skills",
+      "sources": [
+        {
+          "url": "https://x.com/unjeon_auto/status/2132748828268986778",
+          "title": "X 글: 블렌더 스킬 95개가 분야별 폴더로 펼쳐지고 MCP가 작업을 직접 돌림.",
+          "published_at": "2026-12-15T08:05:19+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://github.com/arjun988/blender-skills",
+          "title": "GitHub - arjun988/blender-skills: 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered prod",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-5.jpg",
+          "alt": "@unjeon_auto X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@unjeon_auto X 원글 이미지",
+          "source_url": "https://x.com/unjeon_auto/status/2132748828268986778",
+          "sha256": "424a79f84600d860460f73fee0aabcad8483a4b2349b0290936698419f17180f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "컨텐츠 566 · 24칸 촬영 포스터에 트렁크 샷부터 원테이크까지 콘티 그림으로 펼쳐짐.",
+      "type": "evergreen",
+      "target": "숏폼 콘티를 짜는 1인 브랜드",
+      "fmt": "촬영 프롬프트 앱",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이거 콘티 짤 때 딱이네\n\n24칸 촬영 포스터에\n트렁크 샷부터 원테이크까지\n콘티 그림으로 펼쳐짐.\n\n아래에 이어서.",
+      "replies": [
+        "넣은 조건은 이 순서임.\n촬영 기법 24종\n3:4 세로 포스터\n4열 6행 그리드\n미색 제도지 배경\n차콜 콘티 선\n주홍 카메라 동선",
+        "첫 여덟 칸엔\n1. 트렁크 샷\n2. 카우보이 샷\n3. 스플릿 디옵터\n4. 더치 앵글\n5. 갓즈아이 뷰\n6. 웜즈아이 뷰\n7. 미러 샷\n8. 프레임 인 프레임",
+        "EPODI에선\n이미지와 글쓰기,\n번역과 비즈니스 등\n분류별 프롬프트를 찾음.\n\n옵션과 입력을 조합해\n복사하면 됨."
+      ],
+      "link_comment": "앱스토어 공식 페이지\n\nhttps://apps.apple.com/kr/app/epodi/id6799608779",
+      "sources": [
+        {
+          "url": "https://x.com/tchinnom/status/2130516501706965133",
+          "title": "X 글: 24칸 촬영 포스터에 트렁크 샷부터 원테이크까지 콘티 그림으로 펼쳐짐.",
+          "published_at": "2026-12-09T04:14:51+00:00",
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        },
+        {
+          "url": "https://apps.apple.com/kr/app/epodi/id6799608779",
+          "title": "‎EPODI 앱 - App Store",
+          "published_at": null,
+          "collected_at": "2026-12-16T09:41:38.009169+09:00",
+          "verified_at": "2026-12-16T09:49:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261220-6.jpg",
+          "alt": "@tchinnom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tchinnom X 원글 이미지",
+          "source_url": "https://x.com/tchinnom/status/2130516501706965133",
+          "sha256": "02df8c9a447b5035a91955eb83025391f73128ef320497d979090add5040f82d"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
