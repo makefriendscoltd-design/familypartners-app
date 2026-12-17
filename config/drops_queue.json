@@ -14709,6 +14709,247 @@
           "sha256": "1b85407084fd2e03ef329286f9c1686e2cdc31fa0c27b348b6c149dc8ea03b97"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 573 · 첫 화면엔 ChatCut과 자막, 광고, 3D 포스터가 한 목록에 같이 잡혀 있음.",
+      "type": "ai",
+      "target": "촬영본이 쌓인 1인 강사",
+      "fmt": "깃허브 편집 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 편집 도구가 17개?\n\n첫 화면엔 ChatCut과\n자막, 광고, 3D 포스터가\n한 목록에 같이 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "ChatCut은 원본 영상을\n대화로 직접 편집함.\n\n침묵과 말실수를 자르고\n자막과 세로본을 뽑음.",
+        "ChatGPT 사이드바에서\nPlugins를 열고\nChatCut을 찾아 설치함.\n\n로그인까지 마치면 됨.",
+        "말실수와 침묵을 자르고\n자막 넣은 세로본을 뽑아줘\n\n편집본은 타임라인으로\n다시 손볼 수 있게 남음."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/ChatCut-Inc/agent-plugin",
+      "sources": [
+        {
+          "url": "https://x.com/anstapnever/status/2131538516308111434",
+          "title": "X 글: 첫 화면엔 ChatCut과 자막, 광고, 3D 포스터가 한 목록에 같이 잡혀 있음.",
+          "published_at": "2026-12-11T23:55:59+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        },
+        {
+          "url": "https://github.com/ChatCut-Inc/agent-plugin",
+          "title": "GitHub - ChatCut-Inc/agent-plugin: AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude ",
+          "published_at": null,
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-1.jpg",
+          "alt": "@anstapnever X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@anstapnever X 원글 이미지",
+          "source_url": "https://x.com/anstapnever/status/2131538516308111434",
+          "sha256": "ed74e9cdf5a77654fd5e61b0afa53970c4b90c86014944bb521325234511d778"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 574 · 네 장에 자료 제작부터 댓글 선별과 연락까지 한 흐름으로 펼쳐져 있음.",
+      "type": "marketing",
+      "target": "자료 댓글을 받는 B2B 대표",
+      "fmt": "잠재고객 선별법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 댓글이 영업표가 되네\n\n네 장에 자료 제작부터\n댓글 선별과 연락까지\n한 흐름으로 펼쳐져 있음.\n\n아래에 이어서.",
+      "replies": [
+        "원문 흐름은 이 순서임.\n\n1. 실제 문제를 고름\n쓸 수 있는 자료를 만듦.\n\n2. 후킹과 화면에\n댓글 키워드를 넣음.\n\n3. 여러 조합을 올려\n반응을 비교함.",
+        "4. 키워드 댓글마다\n자료를 답글로 건넴.\n\n5. Gojiberry AI로\n맞는 잠재고객을 나눔.\n\n6. 맞는 사람에게\n링크드인과 메일로 연락함."
+      ],
+      "link_comment": "공식 기능 페이지\n\nhttps://gojiberry.ai/",
+      "sources": [
+        {
+          "url": "https://x.com/romanbuildsaas/status/2133276485293064421",
+          "title": "X 글: 네 장에 자료 제작부터 댓글 선별과 연락까지 한 흐름으로 펼쳐져 있음.",
+          "published_at": "2026-12-16T19:02:03+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        },
+        {
+          "url": "https://gojiberry.ai/",
+          "title": "AI Sales Agent for High-Intent Prospects | Gojiberry AI",
+          "published_at": null,
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-2.jpg",
+          "alt": "@romanbuildsaas X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@romanbuildsaas X 원글 이미지",
+          "source_url": "https://x.com/romanbuildsaas/status/2133276485293064421",
+          "sha256": "42d75fb5382dcbaa2c9c67b67ff2bb9c3253911defd9d76507e22507a115d519"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 575 · 네 화면에 축제와 오일장, 붐빔 배수와 교통비가 뜸.",
+      "type": "evergreen",
+      "target": "지역 체험을 파는 소상공인",
+      "fmt": "무료 코스 기능",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "이건 코스 짤 때 편하겠네\n\n네 화면에 축제와 오일장,\n붐빔 배수와 교통비가 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "1. 붐빔 배수\n지역의 평소 하루와\n이번 달 방문자를 비교함.",
+        "2. 코스 짜기\n지역, 날짜, 동행을 고름.\n아이, 부모님, 반려견,\n휠체어 조건도 넣을 수 있음.\n\n축제와 걷기길,\n식당과 숙소를 동선대로\n시간표로 묶어줌.\n\n출발지를 넣으면\n자차와 대중교통 비용을\n편도로 비교함.",
+        "3. 날짜로 찾기\n오일장은 날짜를 넣으면\n그날 서는 장이 표시됨.\n\n무장애 여행 메뉴는\n유아차와 휠체어로 갈 곳만\n따로 모아둠."
+      ],
+      "link_comment": "공식 무료 사이트\n\nhttps://chukjemoa.co.kr/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2132335517970923620",
+          "title": "X 글: 네 화면에 축제와 오일장, 붐빔 배수와 교통비가 뜸.",
+          "published_at": "2026-12-14T04:42:59+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        },
+        {
+          "url": "https://chukjemoa.co.kr/",
+          "title": "축제모아 — 전국 축제·오일장 일정 총정리 (2026)",
+          "published_at": null,
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-3.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2132335517970923620",
+          "sha256": "a033dc292ba28368d5ac29bc52306a50999c04ac74e590843c8acd495993efe6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 576 · 향수병 사진 한 장이 금빛 조명과 유리 반사를 살린 광고 영상으로 바뀜.",
+      "type": "evergreen",
+      "target": "향수 사진만 가진 1인 브랜드",
+      "fmt": "제품 광고 사례",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 향수병이 광고가 되네\n\n향수병 사진 한 장이\n금빛 조명과 유리 반사를\n살린 광고 영상으로 바뀜.\n\n아래에 이어서.",
+      "replies": [
+        "시작은 상표 없는\n향수병 사진 한 장임.\n카메라와 촬영장은 안 씀.",
+        "다음엔 따뜻한 금빛,\n유리 반사와 가까운 컷을\n프롬프트에 적음.\n\n고급 향수 광고처럼\n보이게 잡은 방향임.",
+        "설정은 HappyWan Prime,\n참조 사진 한 장,\n720p와 16:9였음.\n\n목소리 없이\n부드러운 장면 전환과\n연주곡을 붙였음."
+      ],
+      "link_comment": "공식 모델 페이지\n\nhttps://click.alibabacloud.com/m/20000006015/",
+      "sources": [
+        {
+          "url": "https://x.com/VermaAakash3/status/2131965867764363607",
+          "title": "X 글: 향수병 사진 한 장이 금빛 조명과 유리 반사를 살린 광고 영상으로 바뀜.",
+          "published_at": "2026-12-13T04:14:07+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        },
+        {
+          "url": "https://click.alibabacloud.com/m/20000006015/",
+          "title": "Alibaba Cloud Model Studio Console",
+          "published_at": null,
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-4.jpg",
+          "alt": "@vermaaakash3 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@vermaaakash3 X 원글 이미지",
+          "source_url": "https://x.com/VermaAakash3/status/2131965867764363607",
+          "sha256": "8bfbe9d65e865cd4793a4e0e5fefea5bd6cb943b5b340b56b8ce54fa35c60cb3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 577 · 공식 화면에 톡톡박사와 에이닷올, 이음큐브가 무료 AI로 나란히 뜸.",
+      "type": "evergreen",
+      "target": "행정 서류를 떼는 1인 대표",
+      "fmt": "공공 AI 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "어? 카톡에서 민원까지?\n\n공식 화면에 톡톡박사와\n에이닷올, 이음큐브가\n무료 AI로 나란히 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "무료로 여는 순서임.\n\n1. 카톡 더보기 탭\n톡톡박사 선택\n\n2. 에이닷 앱 업데이트\n또는 1532-1000\n\n3. 지니TV 음성 버튼\n앱 또는 100번에서 4번",
+        "톡톡박사 안에서\n등본과 사업자등록증 같은\n행정 서류를 연결함.\n\nSKT와 카카오는\n기차 예매 결제도 지원함.",
+        "학습을 원치 않으면\n각 앱 설정에서 꺼야 함.\n\n톡톡박사는\n정보 활용 및 수신 동의\n모델 학습 제공 해제\n\n에이닷올은\n개별 서비스 동의 철회\n\n이음큐브는\nAI 모델 학습 동의 해제",
+        "기본 대화 보관은\nSKT 180일,\nKT와 카카오 1년임.\n\n카카오는 학습 동의 시\n최대 5년 보관됨.\n첫날엔 검색 제한과\n응답 지연도 있었음."
+      ],
+      "link_comment": "공식 안내 페이지\n\nhttps://ai4all.go.kr/",
+      "sources": [
+        {
+          "url": "https://x.com/gwonjae17524805/status/2132978804096418278",
+          "title": "X 글: 공식 화면에 톡톡박사와 에이닷올, 이음큐브가 무료 AI로 나란히 뜸.",
+          "published_at": "2026-12-15T23:19:10+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        },
+        {
+          "url": "https://ai4all.go.kr/",
+          "title": "모두의 AI (모두아이) | AI는 가까이, 기회는 모두에게",
+          "published_at": null,
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-5.png",
+          "alt": "모두의 AI (모두아이) | AI는 가까이, 기회는 모두에게 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "모두의 AI (모두아이) | AI는 가까이, 기회는 모두에게 원문 화면",
+          "source_url": "https://ai4all.go.kr/",
+          "sha256": "9abe04f40ed2a4939dd2c08b09a672f011e12e14e446966135ec38b571060cb3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "컨텐츠 578 · 붓으로 그린 캐릭터가 30초 한 장면 끝에 종이 조형물로 바뀌어 나옴.",
+      "type": "evergreen",
+      "target": "브랜드 캐릭터를 가진 대표",
+      "fmt": "원테이크 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 그림이 책상 밖으로 나옴\n\n붓으로 그린 캐릭터가\n30초 한 장면 끝에\n종이 조형물로 바뀌어 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "원본은 Seedance 2.5와\nEleven Music 2.5를 씀.\n\n복사할 뼈대는 이거임.\n\n30초짜리 한 장면으로\n우리 캐릭터를 그려줘.\n붓이 마지막 선을 긋자\n캐릭터가 눈을 뜨게 해줘.",
+        "0초부터 7초\n붓질로 캐릭터 완성\n\n7초부터 14초\n수채화 정원으로 이동\n\n14초부터 22초\n종이 길을 따라 걷기\n\n22초부터 30초\n책상 위 조형물로 변환",
+        "장면을 자르지 말고\n얼굴과 색을 유지해줘.\n\n종이 결, 물감 번짐,\n붓 소리도 살려줘.\n기존 음악은 따라 하지 말고\n새 연주곡으로 붙여줘."
+      ],
+      "link_comment": "영어 원문 타래\n\nhttps://x.com/mehvishs25/status/2133173216575459709",
+      "sources": [
+        {
+          "url": "https://x.com/mehvishs25/status/2133173216575459709",
+          "title": "X 글: 붓으로 그린 캐릭터가 30초 한 장면 끝에 종이 조형물로 바뀌어 나옴.",
+          "published_at": "2026-12-16T12:11:41+00:00",
+          "collected_at": "2026-12-17T22:02:06.748549+09:00",
+          "verified_at": "2026-12-17T22:09:22+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261222-6.jpg",
+          "alt": "@mehvishs25 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mehvishs25 X 원글 이미지",
+          "source_url": "https://x.com/mehvishs25/status/2133173216575459709",
+          "sha256": "e9b890d8585a19dd8743fcb03b2af25826787e21305c3d9c71e9e92fb870f2dd"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
