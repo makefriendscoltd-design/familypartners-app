@@ -14460,6 +14460,255 @@
           "sha256": "02df8c9a447b5035a91955eb83025391f73128ef320497d979090add5040f82d"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 567 · 세 장의 도구 카드 중 한글 고수 화면엔 표와 도식이 잡혀 있음.",
+      "type": "ai",
+      "target": "제안서를 한글로 내는 1인 대표",
+      "fmt": "한글 스킬 설치",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 문서가 벌써 잡혔네\n\n세 장의 도구 카드 중\n한글 고수 화면엔\n표와 도식이 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "이름은 한글 고수임.\n자료나 받은 양식을\nChatGPT에 넣으면\n한글 파일로 작성함.\n\n표와 도식도\n한글에서 고칠 수 있음.",
+        "ChatGPT에선\n압축 파일을 올리고\n스킬 메뉴에서\n내 컴퓨터에서 올리기를\n누르면 됨.\n\n메뉴가 안 보이면\n대화에 파일을 올린 뒤\n스킬 문서를 읽으라고 함.",
+        "이 엑셀로\n분기 실적 보고서 2쪽,\n표지 없이 만들어 줘.\n\n받은 양식은 그대로,\n내용만 채워 달라 해도 됨."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/yoorrard/hangeul-gosu",
+      "sources": [
+        {
+          "url": "https://x.com/caannnddddyyy/status/2132793993276936259",
+          "title": "X 글: 세 장의 도구 카드 중 한글 고수 화면엔 표와 도식이 잡혀 있음.",
+          "published_at": "2026-12-15T11:04:48+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://github.com/yoorrard/hangeul-gosu",
+          "title": "GitHub - yoorrard/hangeul-gosu: 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-1.jpg",
+          "alt": "@caannnddddyyy X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@caannnddddyyy X 원글 이미지",
+          "source_url": "https://x.com/caannnddddyyy/status/2132793993276936259",
+          "sha256": "0c81a4bb732acb8d975471a590788efa609c0f17f7de6e38dd9d873f12882009"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 568 · 한 장의 스킬 화면에서 영상에 음성과 브금, 자막까지 붙어 있음.",
+      "type": "marketing",
+      "target": "밈 릴스를 만드는 1인 브랜드",
+      "fmt": "클로드 영상 자료",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 밈 영상도 다 붙네\n\n한 장의 스킬 화면에서\n영상에 음성과 브금,\n자막까지 붙어 있음.\n\n아래에 이어서.",
+      "replies": [
+        "자료 폴더엔\n브금 파일과 음성 스킬,\n영상 스킬이 들어 있음.\n\n사용법과 막힐 때 보는\n단계별 안내도 같이 있음.",
+        "클로드에 영상 파일과\n스킬을 함께 붙여 넣고\n이장님 영상을 말하면 됨.\n\n프롬프트 한두 번으로\n음성과 자막까지 붙이는\n밈 릴스 구성임."
+      ],
+      "link_comment": "무료 자료 폴더\n\nhttps://drive.google.com/drive/u/4/folders/1ZbJ9B4OsSlAaj-avNOVO5IKHY7h_BotB",
+      "sources": [
+        {
+          "url": "https://x.com/Ggbpv4/status/2132843889065357480",
+          "title": "X 글: 한 장의 스킬 화면에서 영상에 음성과 브금, 자막까지 붙어 있음.",
+          "published_at": "2026-12-15T14:23:04+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://drive.google.com/drive/u/4/folders/1ZbJ9B4OsSlAaj-avNOVO5IKHY7h_BotB",
+          "title": "이장님 영상 스킬 - Google Drive",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-2.jpg",
+          "alt": "@ggbpv4 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ggbpv4 X 원글 이미지",
+          "source_url": "https://x.com/Ggbpv4/status/2132843889065357480",
+          "sha256": "73e7bd9c91f2f554a797e6dc993efb19b0d56fe4cc12d8abda5e308e33dc2f1f"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 569 · 한 장에 Muse 스킬 6개가 모였고 첫 칸은 글과 댓글을 읽는 도구임.",
+      "type": "evergreen",
+      "target": "X에서 글감을 찾는 1인 운영자",
+      "fmt": "깃허브 검색 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 X 검색을 로그인 없이?\n\n한 장에 Muse 스킬 6개가\n모였고 첫 칸은\n글과 댓글을 읽는 도구임.\n\n아래에 이어서.",
+      "replies": [
+        "1. muse-xkit\n글과 댓글, 계정,\n검색과 트렌드를 읽음.\n\n2. Agent Reach\n여러 플랫폼을 검색함.\n\n3. 스킬 관리 패널\n설치와 충돌을 확인함.",
+        "4. 능동 학습 스킬\n계획을 먼저 보여 줌.\n\n5. 영상 프롬프트 스킬\n6단 구성과\n프레임까지 검증함.\n\n6. 스킬 모음집\n업무용 스킬을 찾는 목록임.",
+        "첫 도구를 쓰려면\n저장소를 내려받아\nMuse 스킬 폴더에 넣고\n상태 화면을 확인함.\n\nX 로그인과 API 키,\n계정 쿠키는 필요 없음."
+      ],
+      "link_comment": "깃허브 원문\n\nhttps://github.com/Jonnyhlkw/muse-xkit",
+      "sources": [
+        {
+          "url": "https://x.com/BBBang9900/status/2133434515456717225",
+          "title": "X 글: 한 장에 Muse 스킬 6개가 모였고 첫 칸은 글과 댓글을 읽는 도구임.",
+          "published_at": "2026-12-17T05:30:00+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://github.com/Jonnyhlkw/muse-xkit",
+          "title": "GitHub - Jonnyhlkw/muse-xkit: Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, ",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-3.png",
+          "alt": "GitHub - Jonnyhlkw/muse-xkit 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - Jonnyhlkw/muse-xkit 원문 화면",
+          "source_url": "https://github.com/Jonnyhlkw/muse-xkit",
+          "sha256": "3e0034531f579227aaeff2c69c6e2001bf0be830825107e487d5773550dc785e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 570 · 한 화면에 5개 챕터와 기술 글 20편이 순서대로 묶여 있음.",
+      "type": "evergreen",
+      "target": "AI 업무 흐름을 짜는 소상공인",
+      "fmt": "공식 설계 자료",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 무료 자료가 이만큼임\n\n한 화면에 5개 챕터와\n기술 글 20편이\n순서대로 묶여 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1. 에이전트 설계\n2. 도구 설계\n3. 에이전트 하네스\n4. 보안\n5. 대규모 운영",
+        "첫 글에선\n간단한 프롬프트부터\n고정 워크플로,\n자율 에이전트 순으로\n복잡도를 올려 설명함.\n\n문서 작업은\n목차를 만들고 확인한 뒤\n본문을 쓰는 예시가 나옴.",
+        "반복 문의를 나눌 땐\n일반 질문, 환불,\n기술 지원으로 분류해\n다른 흐름에 보내는\n라우팅 예시가 나옴."
+      ],
+      "link_comment": "공식 연구 글\n\nhttps://www.anthropic.com/research/building-effective-agents",
+      "sources": [
+        {
+          "url": "https://x.com/kaigooddev/status/2132323085982531818",
+          "title": "X 글: 한 화면에 5개 챕터와 기술 글 20편이 순서대로 묶여 있음.",
+          "published_at": "2026-12-14T03:53:35+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "title": "Building effective agents",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-4.jpg",
+          "alt": "@kaigooddev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@kaigooddev X 원글 이미지",
+          "source_url": "https://x.com/kaigooddev/status/2132323085982531818",
+          "sha256": "8dc849369de039be049580e2a310b236e7943a6109d5547513f5b8815afadd97"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 571 · 세 장의 설정 화면에서 클로드가 작업 폴더와 편집 도구를 세팅 중임.",
+      "type": "evergreen",
+      "target": "촬영 영상을 다듬는 1인 제작자",
+      "fmt": "오픈소스 영상 편집",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 영상 편집판이 생기네\n\n세 장의 설정 화면에서\n클로드가 작업 폴더와\n편집 도구를 세팅 중임.\n\n아래에 이어서.",
+      "replies": [
+        "컴퓨터에서\n클로드 코드를 열고\n작업 폴더를 먼저 고름.\n\n폴더 이름과 전체 경로,\n녹화 파일과 접근 권한을\n확인한 뒤 설치를 시작함.",
+        "설치 순서는\n1. FFmpeg\n2. Whisper\n3. HyperFrames\n4. earshot\n5. Codex임.\n\nWhisper 모델은\nlarge-v3-turbo로 정함.",
+        "편집 규칙엔\n무음과 반복 구간 제거,\n자막 한 줄 기준 16자,\n최대 19자를 적어 둠.\n\n초당 12자를 넘기지 않고\n문장 사이는 0.2초 둠.",
+        "편집 전에\n컷과 자막, 모션,\n효과음 계획을 먼저 보여 줌.\n\n승인 뒤 앞부분 1분으로\n받아쓰기와 편집을 시험함."
+      ],
+      "link_comment": "공식 깃허브\n\nhttps://github.com/heygen-com/hyperframes",
+      "sources": [
+        {
+          "url": "https://x.com/6hourmyhome/status/2131336545429065732",
+          "title": "X 글: 세 장의 설정 화면에서 클로드가 작업 폴더와 편집 도구를 세팅 중임.",
+          "published_at": "2026-12-11T10:33:25+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://github.com/heygen-com/hyperframes",
+          "title": "GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-5.jpg",
+          "alt": "@6hourmyhome X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@6hourmyhome X 원글 이미지",
+          "source_url": "https://x.com/6hourmyhome/status/2131336545429065732",
+          "sha256": "afb8824ae02948618a40ff086c6c8b16219613004ee3b9df002381a4360b7b90"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "컨텐츠 572 · 한 장에 웹 참고처 5곳이 역할별로 나뉘어 있음.",
+      "type": "evergreen",
+      "target": "움직이는 사이트를 만드는 1인 브랜드",
+      "fmt": "웹 프롬프트 자료실",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이건 화면부터 다르네 ㄷㄷ\n\n한 장에 웹 참고처 5곳이\n역할별로 나뉘어 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1. Scrolltide\n프롬프트 600개 이상,\n컴포넌트 200개 이상,\n3D 웹과 스크롤용임.",
+        "2. Scrollshaders\n11가지 스타일과\n애니메이션 셰이더\n117개가 모여 있음.",
+        "3. Footer Design\n푸터 화면 모음임.\n4. CTA Gallery\nCTA 디자인을 모음.\n5. Refero Styles\n실제 서비스 스타일임.",
+        "첫 자료실에선\n화면을 하나 고르고\n프롬프트를 복사해\nAI에 붙여 넣는 순서임.\n\n분류와 분위기로\n원하는 화면을 고르면 됨."
+      ],
+      "link_comment": "공식 자료실\n\nhttps://scrolltide.co/",
+      "sources": [
+        {
+          "url": "https://x.com/kaigooddev/status/2132707958719172798",
+          "title": "X 글: 한 장에 웹 참고처 5곳이 역할별로 나뉘어 있음.",
+          "published_at": "2026-12-15T05:22:55+00:00",
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        },
+        {
+          "url": "https://scrolltide.co/",
+          "title": "Scrolltide — Cinematic website prompts & templates",
+          "published_at": null,
+          "collected_at": "2026-12-17T21:21:40.281074+09:00",
+          "verified_at": "2026-12-17T21:31:27+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261221-6.jpg",
+          "alt": "@kaigooddev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@kaigooddev X 원글 이미지",
+          "source_url": "https://x.com/kaigooddev/status/2132707958719172798",
+          "sha256": "1b85407084fd2e03ef329286f9c1686e2cdc31fa0c27b348b6c149dc8ea03b97"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
