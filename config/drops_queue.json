@@ -14950,6 +14950,246 @@
           "sha256": "e9b890d8585a19dd8743fcb03b2af25826787e21305c3d9c71e9e92fb870f2dd"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 579 · TapPrompts 화면에 GPT 이미지 결과와 프롬프트가 함께 붙음.",
+      "type": "ai",
+      "target": "상품 광고를 만드는 쇼핑몰 대표",
+      "fmt": "프롬프트 사이트 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이건 골라 쓰면 되네\n\nTapPrompts 화면에\nGPT 이미지 결과와\n프롬프트가 함께 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "이미지와 비디오,\n텍스트와 코딩으로\n나눠 고르면 됨.\n\nGPT Image 2.6처럼\n모델 태그로 거를 수 있음.",
+        "결과물을 먼저 보고\n프롬프트를 복사함.\n\n변수 칸만 바꾸면\n모델별 파라미터와\n네거티브 프롬프트가\n그대로 유지됨.",
+        "여러 레시피는\n스택에 추가해 합침.\n\n같은 프롬프트로\n모델별 결과도 비교함."
+      ],
+      "link_comment": "공식 프롬프트 모음\n\nhttps://www.tapprompts.com/ko/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2133426535977853029",
+          "title": "X 글: TapPrompts 화면에 GPT 이미지 결과와 프롬프트가 함께 붙음.",
+          "published_at": "2026-12-17T04:58:17+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        },
+        {
+          "url": "https://www.tapprompts.com/ko/",
+          "title": "TapPrompts — 이미지, 비디오, 텍스트, 코딩을 위한 무료 AI 프롬프트 라이브러리",
+          "published_at": null,
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-1.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2133426535977853029",
+          "sha256": "b404877725992f4cadc77f6e7520611fbbd474f45a5faee8d7a9f6408fb88788"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 580 · 세로 인물 사진에 낮은 앵글과 비스듬한 구도, 플래시 빛이 잡혀 있음.",
+      "type": "marketing",
+      "target": "인물 화보를 올리는 뷰티 브랜드",
+      "fmt": "화보 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 사진 한 장이 화보네\n\n세로 인물 사진에\n낮은 앵글과 비스듬한 구도,\n플래시 빛이 잡혀 있음.\n\n아래에 이어서.",
+      "replies": [
+        "복사할 입력 예시임.\n\n1번 인물 사진을 참고해\n브랜드 인물 화보를 만듦.\n목걸이와 백팩은 뺌.\n\n낮은 위치에서 올려다보고\n프레임은 살짝 기울임.",
+        "어두운 실내를 흐리게 두고\n긴 웨이브 머리는\n자연스럽게 흩트림.\n\n스마트폰 플래시로\n일부 하이라이트를 날리고\n9:16 세로로 완성함."
+      ],
+      "link_comment": "원문 프롬프트\n\nhttps://x.com/noahvisualsx/status/2131260190309912777",
+      "sources": [
+        {
+          "url": "https://x.com/noahvisualsx/status/2131260190309912777",
+          "title": "X 글: 세로 인물 사진에 낮은 앵글과 비스듬한 구도, 플래시 빛이 잡혀 있음.",
+          "published_at": "2026-12-11T05:30:00+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-2.jpg",
+          "alt": "@noahvisualsx X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@noahvisualsx X 원글 이미지",
+          "source_url": "https://x.com/noahvisualsx/status/2131260190309912777",
+          "sha256": "becdddc441e452a63466700c54d378745454f1022534639daa88b6c9387a81d6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 581 · llmfit이 램과 GPU를 읽고 맞는 모델을 점수로 줄 세움.",
+      "type": "evergreen",
+      "target": "로컬 AI를 고르는 1인 운영자",
+      "fmt": "설치형 점검 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 큰 모델부터 받으면 손해네\n\nllmfit이 램과 GPU를 읽고\n맞는 모델을 점수로 줄 세움.\n\n아래에 이어서.",
+      "replies": [
+        "켜면 램과 그래픽카드,\n그래픽 메모리를 읽음.\n\n모델마다 맞는지와\n예상 속도를 점수로 매김.",
+        "다른 컴퓨터를 보려면\n램과 그래픽 메모리 값을\n바꿔서 다시 계산함.\n\n윈도우와 맥, 리눅스에서\n쓸 수 있음.",
+        "윈도우 설치는\n원문 명령 한 줄임.\n\n올라마나 LM Studio도\n설치돼 있으면 찾아냄.\n\n화면의 예측값과\n실측값을 구분해 보면 됨."
+      ],
+      "link_comment": "llmfit 깃허브\n\nhttps://github.com/AlexsJones/llmfit",
+      "sources": [
+        {
+          "url": "https://x.com/ryuhyun_dev/status/2132269370290454548",
+          "title": "X 글: llmfit이 램과 GPU를 읽고 맞는 모델을 점수로 줄 세움.",
+          "published_at": "2026-12-14T00:20:08+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        },
+        {
+          "url": "https://github.com/AlexsJones/llmfit",
+          "title": "GitHub - AlexsJones/llmfit: Hundreds of models & providers. One command to find what runs on your hardware.",
+          "published_at": null,
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-3.jpg",
+          "alt": "@ryuhyun_dev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ryuhyun_dev X 원글 이미지",
+          "source_url": "https://x.com/ryuhyun_dev/status/2132269370290454548",
+          "sha256": "76345e144231aeb35c858f263e180964f7b285e10eae2dc58f14f43fc4c0f265"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 582 · 한 장에 음성 복제 도구 네 개와 역할이 나뉘어 있음.",
+      "type": "evergreen",
+      "target": "내 목소리로 더빙하는 강사",
+      "fmt": "깃허브 음성 도구",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 내 목소리로 더빙이 되네\n\n한 장에 음성 복제 도구\n네 개와 역할이 나뉘어 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1. OpenVoice\n짧은 음성으로\n톤과 감정을 복제함.\n한국어도 지원함.\n\n2. Coqui TTS\n여러 언어를 음성으로 읽음.",
+        "3. Fish Speech\n짧은 샘플로\n목소리를 빠르게 복제함.\n\n4. CosyVoice\n감정 표현이 가능한\n자연스러운 음성 합성임."
+      ],
+      "link_comment": "OpenVoice 깃허브\n\nhttps://github.com/myshell-ai/OpenVoice",
+      "sources": [
+        {
+          "url": "https://x.com/BBBang9900/status/2132309606718226780",
+          "title": "X 글: 한 장에 음성 복제 도구 네 개와 역할이 나뉘어 있음.",
+          "published_at": "2026-12-14T03:00:01+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        },
+        {
+          "url": "https://github.com/myshell-ai/OpenVoice",
+          "title": "GitHub - myshell-ai/OpenVoice: Instant voice cloning by MIT and MyShell. Audio foundation model.",
+          "published_at": null,
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-4.png",
+          "alt": "GitHub - myshell-ai/OpenVoice 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - myshell-ai/OpenVoice 원문 화면",
+          "source_url": "https://github.com/myshell-ai/OpenVoice",
+          "sha256": "dbe2747199d8d0cc765e09aec76858df96247468bfb9aa02a5319814f4edbb69"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 583 · CS193T 화면에 강의 영상과 교안, 실습 과제가 공개돼 있음.",
+      "type": "evergreen",
+      "target": "AI 기초를 다질 1인 대표",
+      "fmt": "무료 강의 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 스탠퍼드 강의가 다 열렸네\n\nCS193T 화면에\n강의 영상과 교안,\n실습 과제가 공개돼 있음.\n\n아래에 이어서.",
+      "replies": [
+        "1강은 LLM 작동 원리와\n토큰, 환각을 다룸.\n2강은 프롬프트와\n답변 신뢰성을 봄.\n3강은 메모리와 RAG,\n프롬프트 인젝션임.",
+        "4강은 연구 분야의\nAI 활용을 다룸.\n5강은 에이전트와\n커넥터, MCP, 보안임.\n6강은 바이브 코딩과\nAI 평가를 배움.",
+        "7강은 API와 모델 선택,\n토큰과 비용 관리임.\n8강은 AI 학습법,\n9강은 데이터와 저작권임.",
+        "실습 과제에는\nClaude Code와 Codex로\n웹사이트 만들기가 있음.\nAI 스킬과 서브 에이전트,\n자동화 Hooks도 다룸.\n\n선수 과목은 없음."
+      ],
+      "link_comment": "스탠퍼드 강의 원문\n\nhttps://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/",
+      "sources": [
+        {
+          "url": "https://x.com/bookiroad1/status/2132821272774259107",
+          "title": "X 글: CS193T 화면에 강의 영상과 교안, 실습 과제가 공개돼 있음.",
+          "published_at": "2026-12-15T12:53:11+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        },
+        {
+          "url": "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/",
+          "title": "CS193T Thinking with AI",
+          "published_at": null,
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-5.jpg",
+          "alt": "@bookiroad1 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@bookiroad1 X 원글 이미지",
+          "source_url": "https://x.com/bookiroad1/status/2132821272774259107",
+          "sha256": "d4223c2a6123e16345440d5902b1d580fec856d8e99a0021e1151cb5e3025b84"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "컨텐츠 584 · 영상 속 승무원 유니폼이 바지와 운동화 중심으로 바뀜.",
+      "type": "evergreen",
+      "target": "직원복을 고치는 매장 대표",
+      "fmt": "브랜드 운영 사례",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 직원복이 일하는 옷이 됐네\n\n영상 속 승무원 유니폼이\n바지와 운동화 중심으로 바뀜.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 치마보다 바지,\n구두보다 운동화를 넣어\n안전 업무 동선을 챙김.\n\n넓은 바지 통과\n여유 있는 재킷,\n신축성 소재도 더함.",
+        "하늘색 재킷과 팬츠,\n원피스를 섞고\n다크 그레이 가디건과\n슬랙스도 조합함.\n\n새 CI는 EASY RED와\nBREEZY BLUE를 씀.",
+        "다음 계획에는\nAI 고객 맞춤 서비스와\nAI 신입 직원 네오의\n활용 확대도 들어 있음."
+      ],
+      "link_comment": "원본 인스타 영상\n\nhttps://www.instagram.com/reel/Dg89Ch3zeLc",
+      "sources": [
+        {
+          "url": "https://x.com/onme_count58157/status/2132678912325152820",
+          "title": "X 글: 영상 속 승무원 유니폼이 바지와 운동화 중심으로 바뀜.",
+          "published_at": "2026-12-15T03:27:30+00:00",
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dg89Ch3zeLc",
+          "title": "여행플러스 on Instagram: \"✈️👔 ”치마·구두 대신 바지·운동화로“ 이스타항공 새 객실 승무원 유니폼(EASY UNIFORM) 공개",
+          "published_at": null,
+          "collected_at": "2026-12-18T09:21:52.357689+09:00",
+          "verified_at": "2026-12-18T09:28:42+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261223-6.jpg",
+          "alt": "@onme_count58157 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@onme_count58157 X 원글 이미지",
+          "source_url": "https://x.com/onme_count58157/status/2132678912325152820",
+          "sha256": "4e7ba430cb09ae0e2151620da923d4ec8c2a331bbe2e4a66d6bc7ca7058c5674"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
