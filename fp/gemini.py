@@ -5,7 +5,7 @@ ppurio.py 와 같은 패턴: .env 또는 환경변수에서 설정을 읽고, �
 
 설정(환경변수 또는 프로젝트 루트 .env):
   GEMINI_API_KEY   Google AI Studio 발급 키 (필수)
-  GEMINI_MODEL     모델명 (선택, 기본 gemini-2.5-flash)
+  GEMINI_MODEL     모델명 (선택, 기본 gemini-flash-latest)
 
 키 발급: https://aistudio.google.com/apikey
 """
@@ -61,7 +61,7 @@ def _api_key() -> str:
 
 
 def _model() -> str:
-    return os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    return os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 
 
 def is_configured() -> bool:
