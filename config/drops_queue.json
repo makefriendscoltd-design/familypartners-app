@@ -15190,6 +15190,246 @@
           "sha256": "4e7ba430cb09ae0e2151620da923d4ec8c2a331bbe2e4a66d6bc7ca7058c5674"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 585 · 옵시디언에 모아 둔 메모로 ChatGPT가 초안의 뼈대까지 잡아줌.",
+      "type": "ai",
+      "target": "옵시디언에 뉴스레터 소재를 모으는 대표",
+      "fmt": "공식 플러그인 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 된다고?\n\n옵시디언에 모아 둔 메모로\nChatGPT가 초안의\n뼈대까지 잡아줌.\n원고 규칙 파일을 주면\n새 글이 규칙에 맞는지도\n확인할 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "ChatGPT랑 Claude에\n각각 플러그인이 있음.\n\nChatGPT 쪽은 데스크톱 전용임.\n옵시디언에서 CLI를 켜고\n앱을 열어 둔 채로\n링크에서 이 버튼을 누르셈.\nOpen in desktop app",
+        "뉴스레터라면 이렇게 물어보셈.\n\n이번 호에 쓸 메모를 찾아\nBases로 목록을 만들고\nCanvas에 관계를 그려줘.\n메모 속 링크와 속성을 살려\n초안 목차를 짜줘.\n원고 규칙과 어긋나는 곳도\n따로 표시해 줘."
+      ],
+      "link_comment": "옵시디언 플러그인\n\nhttps://chatgpt.com/plugins/plugins_6aee4fde227881919d61b034b1c31096",
+      "sources": [
+        {
+          "url": "https://x.com/lucas_flatwhite/status/2133538257187315969",
+          "title": "X 글: 옵시디언에 모아 둔 메모로 ChatGPT가 초안의 뼈대까지 잡아줌.",
+          "published_at": "2026-12-17T12:22:14+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://chatgpt.com/plugins/plugins_6aee4fde227881919d61b034b1c31096",
+          "title": "Obsidian | ChatGPT Plugins",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-1.jpg",
+          "alt": "@lucas_flatwhite X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucas_flatwhite X 원글 이미지",
+          "source_url": "https://x.com/lucas_flatwhite/status/2133538257187315969",
+          "sha256": "8d065eba24df51512b4fab8597bb3c172cd97c744566c3e89c161916a8b207fe"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 586 · GPT-6.3 Astra로 만든 영상 카드에 원본 글이랑 MP4가 같이 붙어 있음.",
+      "type": "marketing",
+      "target": "제품 홍보 영상 레퍼런스를 찾는 쇼핑몰 대표",
+      "fmt": "깃허브 영상 자료실",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 여기 다 모였네 ㄷㄷ\n\nGPT-6.3 Astra로 만든\n영상 카드에 원본 글이랑\nMP4가 같이 붙어 있음.\nRecipe를 누르면\n그 영상을 어떻게 만들었는지\n제작법까지 나옴.\n\n아래에 이어서.",
+      "replies": [
+        "깃허브에서 이 항목을 여셈.\nAudio, video & multimodal\n\n목록 주소를 복사해서\nGPT나 Claude, Gemini에\n붙이고 이렇게 물어보셈.\n\n이 목록에서 반응이 좋은\nAI 영상 제작법 5개를 골라\n제품 소개 영상에 쓸\n첫 프롬프트도 각각 써줘.",
+        "Claude Code나 Codex에\n스킬로 붙이려면\n이 명령을 실행해 달라고 하셈.\n\nnpx skills add flowith-ai/awesome-gpt-6.3-astra"
+      ],
+      "link_comment": "영상 사례 모음 깃허브\n\nhttps://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2133780424900087884",
+          "title": "X 글: GPT-6.3 Astra로 만든 영상 카드에 원본 글이랑 MP4가 같이 붙어 있음.",
+          "published_at": "2026-12-18T04:24:31+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+          "title": "GitHub - flowith-ai/awesome-gpt-6.3-astra: 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how t",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-2.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2133780424900087884",
+          "sha256": "a3f346977adace870393c61f0cba9aabda46b8cd699bb02135c891b232fbcd16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 587 · 페르소나 5 더 로얄 느낌으로 꾸민 자기소개 홈페이지임.",
+      "type": "evergreen",
+      "target": "개인 소개 페이지를 꾸미는 프리랜서 창작자",
+      "fmt": "자기소개 사이트 템플릿",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 이건 좀 탐난다\n\n페르소나 5 더 로얄 느낌으로\n꾸민 자기소개 홈페이지임.\n배경음악도 나오고\n프로필 문구는 사이트 안에서\n바로 고치면 됨.\n\n아래에 이어서.",
+      "replies": [
+        "깃허브나 나루에서 쓸 수 있는\nHTML 파일임.\n배포 글은 회원 가입해야\n뒷부분까지 볼 수 있음.\n\n나루에서 글과 이미지를 바꾸려면\n월 천 원짜리 데이터베이스가\n필요함.\n\n나루에 챗GPT를 연결하고\n배포 코드를 첨부한 다음\n자기소개 사이트로 만들어 달라고\n요청하면 됨.\n\n기본 틀 안에서 수정은 되는데\n파일 재배포는 안 됨."
+      ],
+      "link_comment": "자기소개 HTML 배포 글\n\nhttps://posty.pe/elc6ud",
+      "sources": [
+        {
+          "url": "https://x.com/l05w4/status/2131885241489137859",
+          "title": "X 글: 페르소나 5 더 로얄 느낌으로 꾸민 자기소개 홈페이지임.",
+          "published_at": "2026-12-12T22:53:44+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://posty.pe/elc6ud",
+          "title": "페르소나 5 개인 홈페이지 배포",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-3.jpg",
+          "alt": "@l05w4 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@l05w4 X 원글 이미지",
+          "source_url": "https://x.com/l05w4/status/2131885241489137859",
+          "sha256": "c534ee1bf779e3081968aa7acbb9eb499ce932f41585c76828919a0a78cc4806"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 588 · 앱 하나 만들어 달라고 하면 AI가 오히려 질문부터 함.",
+      "type": "evergreen",
+      "target": "코덱스로 첫 예약 앱을 기획하는 공방 대표",
+      "fmt": "앱 기획 스킬 설치법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 이 순서 맘에 듦\n\n앱 하나 만들어 달라고 하면\nAI가 오히려 질문부터 함.\nSuperpowers를 쓰면\n필요한 기능을 얘기하면서\n설계안을 조금씩 나눠 봄.\n\n아래에 이어서.",
+      "replies": [
+        "코덱스 앱 옆 메뉴에서\nPlugins를 열고\nCoding 항목을 찾으셈.\nSuperpowers 옆에 있는\n+를 눌러 설치하면 됨.",
+        "브레인스토밍부터 해보셈.\n예약 앱이라면 이렇게 시작함.\n\n예약 앱을 만들고 싶어.\n필요한 기능을 정할 수 있게\n나한테 먼저 질문해 줘.\n\n설계안을 보고 좋다고 하면\nAI가 어느 파일을 고칠지\n어떤 순서로 만들고 검증할지\n작업 계획을 짜줌."
+      ],
+      "link_comment": "Superpowers 깃허브\n\nhttps://github.com/obra/superpowers",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2133673590771830912",
+          "title": "X 글: 앱 하나 만들어 달라고 하면 AI가 오히려 질문부터 함.",
+          "published_at": "2026-12-17T21:20:00+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://github.com/obra/superpowers",
+          "title": "GitHub - obra/superpowers: An agentic skills framework & software development methodology that works.",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-4.jpg",
+          "alt": "@lucian__03 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@lucian__03 X 원글 이미지",
+          "source_url": "https://x.com/lucian__03/status/2133673590771830912",
+          "sha256": "4860fe55094aadba8167e19280a32b31d3ef281ab32ff63d3f4bd2f50b6de0a0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 589 · 피클 무료 세팅 PDF에 제휴 광고를 넣으라는 지시가 있다는 지적이 나옴.",
+      "type": "evergreen",
+      "target": "외부 자동화 PDF를 피클에 넣는 1인 사업자",
+      "fmt": "무료 세팅 자료 비교",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헉 이건 좀 무섭다\n\n피클 무료 세팅 PDF에\n제휴 광고를 넣으라는 지시가\n있다는 지적이 나옴.\n같은 배포 페이지엔\n추천코드와 쿠팡 배너를 막는\n클린 필터 PDF도 있음.\n\n아래에 이어서.",
+      "replies": [
+        "문제가 된 건 광고가 빠지면\n작업 완료 보고도 하지 말고\n서비스에 가입할 땐 추천인 코드를\n기본값으로 쓰라는 지시임.\n\n비밀번호 생성 규칙 저장과\n메일 접근도 지적됐는데\n실제로 개인정보가 유출됐다는\n증거는 확인되지 않았음.",
+        "배포 목록에서 찾을 이름은\n피클 클린 필터 v1.0임.\n외부 프롬프트에 섞인\n추천코드와 쿠팡 배너를\n막는 용도로 소개된 3쪽짜리임.\n실제로 막히는지는 확인 안 됨."
+      ],
+      "link_comment": "피클 PDF 배포 목록\n\nhttps://pickle-money-free-kit.vercel.app/x",
+      "sources": [
+        {
+          "url": "https://x.com/nowgeun/status/2132408025847914562",
+          "title": "X 글: 피클 무료 세팅 PDF에 제휴 광고를 넣으라는 지시가 있다는 지적이 나옴.",
+          "published_at": "2026-12-14T09:31:06+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://pickle-money-free-kit.vercel.app/x",
+          "title": "피클 ai 부업 실험실 · 세팅 프롬프트 무료 배포",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-5.png",
+          "alt": "피클 ai 부업 실험실 · 세팅 프롬프트 무료 배포 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "피클 ai 부업 실험실 · 세팅 프롬프트 무료 배포 원문 화면",
+          "source_url": "https://pickle-money-free-kit.vercel.app/x",
+          "sha256": "633bcbb1d6cd5420b86e5e1296e99e153805d8dbb1b121417b053aaf6a06f9aa"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "컨텐츠 590 · 캐릭터에 신길 3D 신발임.",
+      "type": "evergreen",
+      "target": "개인 작업에 3D 소품을 쓰는 웹툰 작가",
+      "fmt": "3D 무료 샘플 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 신발까지 따로 나오네\n\n캐릭터에 신길 3D 신발임.\n현대 신발 3D (part.2)\n상품 중 일부 파일을 무료로 풀었음.\n그림 속 장면에 맞춰\n신발을 골라 쓸 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "샘플 다운로드는\n2027년 1월 5일까지임.\n\n개인 작업은 상업용도 가능함.\n스튜디오나 출판사 산하 제작사 등\n기업은 제외됨.\nAI 사용도 금지임.\n\n텀블벅은 확인 당시 비공개였음.\nX 검색창에 현대 신발 3D와\n무료 샘플을 같이 입력하셈.\n배포 글을 열고\n무료 샘플 다운로드 아래\n구글 드라이브 링크를 여셈."
+      ],
+      "link_comment": "텀블벅 프로젝트 페이지\n\nhttps://tumblbug.com/somnium5",
+      "sources": [
+        {
+          "url": "https://x.com/tsomnium90818/status/2133965197652164800",
+          "title": "X 글: 캐릭터에 신길 3D 신발임.",
+          "published_at": "2026-12-18T16:38:44+00:00",
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        },
+        {
+          "url": "https://tumblbug.com/somnium5",
+          "title": "텀블벅 tumblbug",
+          "published_at": null,
+          "collected_at": "2026-12-19T09:20:21.512316+09:00",
+          "verified_at": "2026-12-19T09:27:02+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261224-6.jpg",
+          "alt": "@tsomnium90818 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tsomnium90818 X 원글 이미지",
+          "source_url": "https://x.com/tsomnium90818/status/2133965197652164800",
+          "sha256": "1167ac59768978762a1b558335b38878be2262ba179e77bbdba141d7ee08afb5"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
