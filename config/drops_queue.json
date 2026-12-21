@@ -15430,6 +15430,223 @@
           "sha256": "1167ac59768978762a1b558335b38878be2262ba179e77bbdba141d7ee08afb5"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 591 · 괴롭힘당하던 소녀가 시간을 멈추고 복수하는 영상임.",
+      "type": "ai",
+      "target": "캐릭터로 숏드라마를 만드는 1인 영상 제작자",
+      "fmt": "클로드 기능 연결법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 이게 한 화면에서 돼?\n\n괴롭힘당하던 소녀가\n시간을 멈추고 복수하는 영상임.\n클로드에 Pollo MCP 2.0을\n연결해서 캐릭터 그림부터\n완성 영상까지 한 대화에서 만듦.\n\n아래에 이어서.",
+      "replies": [
+        "Pollo 공식 페이지에서\nClaude에 추가를 누르고\nPollo 계정으로 로그인하셈.\nAPI 키는 필요 없음.\n\n먼저 클로드랑 프롬프트를 짜고\n캐릭터랑 장면 이미지를 만든 뒤\n그걸로 영상을 만드는 순서임.\n\n생성할 때 크레딧이 드니까\n확정 전에 예상 비용이랑\n남은 크레딧을 물어보셈."
+      ],
+      "link_comment": "Pollo MCP 연결 안내\n\nhttps://pollo.ai/ko/mcp",
+      "sources": [
+        {
+          "url": "https://x.com/luffynod00/status/2133515876620202328",
+          "title": "X 글: 괴롭힘당하던 소녀가 시간을 멈추고 복수하는 영상임.",
+          "published_at": "2026-12-17T10:53:18+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        },
+        {
+          "url": "https://pollo.ai/ko/mcp",
+          "title": "Pollo MCP | AI 에이전트에서 동영상과 이미지를 만들고 편집하기",
+          "published_at": null,
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-1.jpg",
+          "alt": "@luffynod00 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@luffynod00 X 원글 이미지",
+          "source_url": "https://x.com/luffynod00/status/2133515876620202328",
+          "sha256": "d7baf01eff765b660be204b34cc93bbc46718f55834e52b7968e5a06e33863ee"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 592 · 헤어 오일 광고 두 편을 보면 방도 사람도 다른데 둘 다 14초쯤 병을 들어 보임.",
+      "type": "marketing",
+      "target": "헤어 제품의 사용 장면을 광고로 만드는 뷰티 브랜드 대표",
+      "fmt": "영상 광고 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 타이밍까지 똑같네 ㄷㄷ\n\n헤어 오일 광고 두 편을 보면\n방도 사람도 다른데\n둘 다 14초쯤 병을 들어 보임.\nMuse Video 2에\n동작마다 시간을 적은\n같은 대본을 넣은 거임.\n\n아래에 이어서.",
+      "replies": [
+        "Higgsfield 영상 도구에서\nMuse Video 2를 고르셈.\n참고 이미지 칸은 비워 두고\n글만 넣어 만든 광고임.\n\n설정은 이렇게 맞추면 됨.\ntext to video\n세로 9:16\n해상도 720p\n길이 30초",
+        "헤어 오일 광고라면\n이렇게 넣어 보셈.\n\n폰은 화장대 위에\n가슴 높이로 세워 둬.\n의자엔 옷이 걸려 있고\n천장엔 선풍기가 돌아가.\n머리끝이 살짝 부스스한 사람이\n머리핀을 입에 물고\n머리를 올려 묶어.\n\n5초에서 6초 간격으로\n동작이랑 대사를 짝지어 줘.\n14초쯤 병을 렌즈 앞에 들고\n“이게 그 오일이야”라고 한 뒤\n머리카락에 발라 줘.\n\n누가 부르면 영상이 뚝 끊겨.\n음악은 빼고 목소리랑\n선풍기 소리만 살려 줘."
+      ],
+      "link_comment": "광고 두 편과 영어 원문\n\nhttps://x.com/mukuarchives/status/2133591803198833096",
+      "sources": [
+        {
+          "url": "https://x.com/mukuarchives/status/2133591803198833096",
+          "title": "X 글: 헤어 오일 광고 두 편을 보면 방도 사람도 다른데 둘 다 14초쯤 병을 들어 보임.",
+          "published_at": "2026-12-17T15:55:00+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-2.jpg",
+          "alt": "@mukuarchives X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mukuarchives X 원글 이미지",
+          "source_url": "https://x.com/mukuarchives/status/2133591803198833096",
+          "sha256": "f982af6a468e7c812bf9ca6c08ab39655b02e787167c24ab9da579494ec13682"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 593 · STEP 추천 과정에 AI 서비스 활용 기초랑 마케팅 실무자를 위한 AI 활용 강의가 따로 있음.",
+      "type": "evergreen",
+      "target": "마케팅 업무에 AI를 처음 도입하는 소상공인",
+      "fmt": "무료 강의 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 이거 반갑네\n\nSTEP 추천 과정에\nAI 서비스 활용 기초랑\n마케팅 실무자를 위한\nAI 활용 강의가 따로 있음.\n둘 다 10시간짜리 무료 강의임.\n\n아래에 이어서.",
+      "replies": [
+        "STEP에서 추천 테마를 열고\n인공지능(AI)을 누르셈.\n\n무료 공공 과정 24개 중\n7개는 기초부터 배우는 과정이고\n17개는 직무별로 나눈\nAI+X 과정임.\n\n홈에 유료 강의도 있으니\n과정명 옆에 무료라고\n적혔는지 확인하셈."
+      ],
+      "link_comment": "STEP 공식 강의 목록\n\nhttps://www.step.or.kr/",
+      "sources": [
+        {
+          "url": "https://x.com/jangkku920/status/2134635937019891834",
+          "title": "X 글: STEP 추천 과정에 AI 서비스 활용 기초랑 마케팅 실무자를 위한 AI 활용 강의가 따로 있음.",
+          "published_at": "2026-12-20T13:04:01+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        },
+        {
+          "url": "https://www.step.or.kr/",
+          "title": "STEP",
+          "published_at": null,
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-3.png",
+          "alt": "STEP 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "STEP 원문 화면",
+          "source_url": "https://www.step.or.kr/",
+          "sha256": "3b1388746e12a811233712a0b3d270ca13366d5424e8230190acb077c8772eb7"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 594 · 사진 한 장을 넣으면 세로 포스터 위쪽엔 원본 사진을 두고 아래쪽엔 사진 속 윤곽을 딴 심볼 하나를 넣음.",
+      "type": "evergreen",
+      "target": "제품 사진으로 전시 포스터를 만드는 공방 운영자",
+      "fmt": "사진 디자인 프롬프트",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이 조합 꽤 예쁘다\n\n사진 한 장을 넣으면\n세로 포스터 위쪽엔 원본 사진을 두고\n아래쪽엔 사진 속 윤곽을 딴\n심볼 하나를 넣음.\n위아래를 딱 반씩 나눈 거임.\n\n아래에 이어서.",
+      "replies": [
+        "제품 사진을 올리고\n이렇게 넣어 보셈.\n\n3:4 세로 포스터를 만들어 줘.\n위쪽 50%엔 제품 사진을 넣어.\n제품 비율이랑 그림자는 살리고\n공간이 모자라면 배경만 늘려 줘.\n\n아래쪽 50%엔 제품 윤곽에서\n눈에 띄는 모양만 골라\n선과 도형으로 심볼 하나를 그려.\n주변은 넉넉히 비워 둬.\n\n글자는 작은 일련번호만 넣고\n사진에서 뽑은 색으로\n밝은 회색 바탕에 포인트를 줘.\n종이 결은 살짝만 보이게 해 줘."
+      ],
+      "link_comment": "포스터 예시와 원문\n\nhttps://x.com/Ziha_ai/status/2133812108798329094",
+      "sources": [
+        {
+          "url": "https://x.com/Ziha_ai/status/2133812108798329094",
+          "title": "X 글: 사진 한 장을 넣으면 세로 포스터 위쪽엔 원본 사진을 두고 아래쪽엔 사진 속 윤곽을 딴 심볼 하나를 넣음.",
+          "published_at": "2026-12-18T06:30:25+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-4.jpg",
+          "alt": "@ziha_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@ziha_ai X 원글 이미지",
+          "source_url": "https://x.com/Ziha_ai/status/2133812108798329094",
+          "sha256": "f2d397783375c01b6bf87c40655a8cd23616c0931321653bd90c4849ef3f8221"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 595 · 제품 아이디어 하나로 제품 사진이랑 후기처럼 찍은 영상 광고까지 만듦.",
+      "type": "evergreen",
+      "target": "고객층별 광고 시안을 만드는 온라인 판매자",
+      "fmt": "광고 제작 과정",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "이야 여기까지 해주네\n\n제품 아이디어 하나로\n제품 사진이랑 후기처럼 찍은\n영상 광고까지 만듦.\n클로드에 Arcads MCP를\n연결해서 같은 제품 광고를\n고객층별로 다르게 뽑은 거임.\n\n아래에 이어서.",
+      "replies": [
+        "클로드 유료 계정이면\n공식 페이지에서\nAdd Arcads to Claude\n버튼을 누르고 로그인하셈.\n무료 계정은 맞춤 커넥터로\nArcads를 직접 추가하면 됨.\n\n먼저 광고 콘셉트를 잡고\n여러 AI 모델로 비교해 가며\n사진 분위기를 정함.\n제품 이미지를 만든 다음\n후기처럼 영상 광고를 만들고\n고객층에 맞춰 버전을 나눔.",
+        "공식 예시에 나온 저축 앱은\n이런 식으로 요청하면 됨.\n\nArcads로 우리 저축 앱\n광고 영상을 만들어 줘.\n친구 둘이 심야 팟캐스트에서\n앱 얘기를 나누는 장면에\n자막도 붙여 줘.\n\n예시에선 대본을 쓰고\nAI 출연자 둘을 고른 뒤\n세로 9:16 영상이 나옴."
+      ],
+      "link_comment": "Arcads 공식 사용 예시\n\nhttps://arcads.ai/?comet_custom=Parul",
+      "sources": [
+        {
+          "url": "https://x.com/Parul_Gautam7/status/2132849544480330178",
+          "title": "X 글: 제품 아이디어 하나로 제품 사진이랑 후기처럼 찍은 영상 광고까지 만듦.",
+          "published_at": "2026-12-15T14:45:32+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        },
+        {
+          "url": "https://arcads.ai/?comet_custom=Parul",
+          "title": "Make AI ads in Claude | Arcads MCP",
+          "published_at": null,
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-5.jpg",
+          "alt": "@parul_gautam7 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@parul_gautam7 X 원글 이미지",
+          "source_url": "https://x.com/Parul_Gautam7/status/2132849544480330178",
+          "sha256": "9e39ee5b0988a8a4fd66d781e710611b6071c3274218370dc57ede950aafc39e"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "컨텐츠 596 · 헬스장에 다니면 매주 겪는 일로 밈 30개를 뽑는 프롬프트임.",
+      "type": "evergreen",
+      "target": "회원 공감 콘텐츠를 기획하는 헬스장 대표",
+      "fmt": "밈 기획 프롬프트 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "ㅋㅋㅋ 이건 써먹겠다\n\n헬스장에 다니면 매주 겪는 일로\n밈 30개를 뽑는 프롬프트임.\n사진에 얹을 한마디부터\n친구한테 왜 보낼지까지\n같이 적어 달라고 함.\n\n아래에 이어서.",
+      "replies": [
+        "헬스장 계정이라면\nAI 채팅창에 이렇게 넣으셈.\n\n한국 헬스장 회원들이\n자주 겪는 상황 50개를 뽑아 줘.\n그중 매주 겪을 만한 일로\n밈 아이디어 30개를 짜 줘.\n\n각각 글자 넣은 사진이나\n짧은 영상, 가상 채팅 캡처 중\n어떤 형식이 어울릴지 골라 줘.\n실제로 넣을 문구는 15단어 미만.\n친구한테 보낼 이유도 적어 줘.\n\n공유할 만한 것부터 보여 줘.\n아재 개그는 빼고\n평소 쓰는 말로 써 줘."
+      ],
+      "link_comment": "영어 프롬프트 원문\n\nhttps://x.com/twetsfyp/status/2134734021741383801",
+      "sources": [
+        {
+          "url": "https://x.com/twetsfyp/status/2134734021741383801",
+          "title": "X 글: 헬스장에 다니면 매주 겪는 일로 밈 30개를 뽑는 프롬프트임.",
+          "published_at": "2026-12-20T19:33:46+00:00",
+          "collected_at": "2026-12-21T09:32:44.880690+09:00",
+          "verified_at": "2026-12-21T09:38:17+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261225-6.jpg",
+          "alt": "@twetsfyp X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@twetsfyp X 원글 이미지",
+          "source_url": "https://x.com/twetsfyp/status/2134734021741383801",
+          "sha256": "a6cb9dbaf4e8ea143653955a47203a76db7bf7fc05bf1063439fa14aef56df16"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
