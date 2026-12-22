@@ -15647,6 +15647,238 @@
           "sha256": "a6cb9dbaf4e8ea143653955a47203a76db7bf7fc05bf1063439fa14aef56df16"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 597 · 첫 장이랑 두 번째 장을 번갈아 보면 차이가 보임.",
+      "type": "ai",
+      "target": "예약 안내문을 직접 쓰는 공방 운영자",
+      "fmt": "윤문 전후 비교",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이게 같은 글이라고?\n\n첫 장이랑 두 번째 장을\n번갈아 보면 차이가 보임.\n클로드에 윤문 프롬프트를 넣으니\n내용은 그대로인데\n글이 한결 읽기 쉬워짐.\n\n아래에 이어서.",
+      "replies": [
+        "세 번째랑 네 번째도\n고치기 전후를 비교한 거임.\n\n원문 맨 위에 무료로 올려둔\nV10 텍스트 파일이 있음.\n파일 속 프롬프트를 복사해서\n클로드에 넣으면 됨.\n\n예약 안내문이라면\n원문을 붙이고 이렇게 덧붙이셈.\n\n예약 날짜랑 취소 조건은\n그대로 두고 처음 읽는 사람도\n이해하기 쉽게 다시 써 줘."
+      ],
+      "link_comment": "클로드 윤문 프롬프트\n\nhttps://posty.pe/pldclalc",
+      "sources": [
+        {
+          "url": "https://x.com/mweng_1004/status/2134268830335508778",
+          "title": "X 글: 첫 장이랑 두 번째 장을 번갈아 보면 차이가 보임.",
+          "published_at": "2026-12-19T12:45:16+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        },
+        {
+          "url": "https://posty.pe/pldclalc",
+          "title": "클로드 윤문 프롬프트",
+          "published_at": null,
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-1.jpg",
+          "alt": "@mweng_1004 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mweng_1004 X 원글 이미지",
+          "source_url": "https://x.com/mweng_1004/status/2134268830335508778",
+          "sha256": "31899a415e76290d0495522a80adac54ee02cbfc5855887b873862c2a19bb01b"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 598 · vflow에선 완성된 AI 영상을 먼저 골라 볼 수 있음.",
+      "type": "marketing",
+      "target": "메뉴 홍보 영상을 기획하는 카페 대표",
+      "fmt": "영상 프롬프트 검색법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 이 순서가 훨씬 편하네\n\nvflow에선 완성된 AI 영상을\n먼저 골라 볼 수 있음.\n마음에 드는 장면을 찾으면\n오른쪽에서 그 영상에 쓴\n프롬프트까지 복사됨.\n\n아래에 이어서.",
+      "replies": [
+        "프롬프트가 14,000여 개라\n31개 카테고리 중에서\n원하는 분위기부터 고르셈.\n\n카페 메뉴 영상이라면\nMiniMax H3의 음식 예시에\n크림이 구름처럼 커피 속으로\n가라앉는 15초 영상이 있음.\n\n영상을 눌러 보고 오른쪽에서\n프롬프트 복사를 누르면 됨.\n크림이 어떻게 움직이는지 보고\n우리 메뉴에 맞게 바꿔 보셈.\n\n가입 없이 폰에서 볼 수 있고\n왼쪽 메뉴엔 영상 AI에 맞춰\n프롬프트를 바꿔 주는 번역기랑\n빌더도 있음."
+      ],
+      "link_comment": "vflow 한국어 페이지\n\nhttps://vflow.live/ko/",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2134797367924932899",
+          "title": "X 글: vflow에선 완성된 AI 영상을 먼저 골라 볼 수 있음.",
+          "published_at": "2026-12-20T23:45:29+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        },
+        {
+          "url": "https://vflow.live/ko/",
+          "title": "vflow — 9개 모델의 AI 비디오 프롬프트 14,046개",
+          "published_at": null,
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-2.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2134797367924932899",
+          "sha256": "f20fd1691595ee86f65bdd1a7a7a055c700b9659e8a61a883270f065f3a0fda8"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 599 · 페이지를 아래로 내리면 3D 장면이 따라 움직임.",
+      "type": "evergreen",
+      "target": "공방 소개 홈페이지를 만드는 시계 제작자",
+      "fmt": "깃허브 스킬 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이게 진짜 홈페이지라니\n\n페이지를 아래로 내리면\n3D 장면이 따라 움직임.\n클로드로 만든 실제 사이트인데\n애니메이션 코드를 직접\n한 줄도 안 썼다고 함.\n\n아래에 이어서.",
+      "replies": [
+        "깃허브에서 Scrolltide\nAI Studio 압축 파일을 받아\n클로드 데스크톱 앱을 여셈.\n\nCustomize에서 Skills를\n누르고 Upload a skill로\n압축 파일을 올리면 됨.\n코드 실행도 켜 둬야 함.",
+        "시계 공방이라면 깃허브 예시를\n이렇게 바꿔서 넣어 보셈.\n\n우리 시계 공방 소개 페이지를\n만들어 줘. 스크롤을 내리면\n카메라가 작업대에서 출발해\n시계 무브먼트 안으로 들어가게 해.\n\n클로드가 무료 예시 9개 중\n움직임이 비슷한 걸 골라서\n먼저 실행하고\n공방 문구랑 색을 입혀 줌."
+      ],
+      "link_comment": "깃허브 스킬과 설치법\n\nhttps://github.com/scrolltide/ai-studio-skill",
+      "sources": [
+        {
+          "url": "https://x.com/himanshubuildss/status/2134354562278727724",
+          "title": "X 글: 페이지를 아래로 내리면 3D 장면이 따라 움직임.",
+          "published_at": "2026-12-19T18:25:56+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        },
+        {
+          "url": "https://github.com/scrolltide/ai-studio-skill",
+          "title": "GitHub - scrolltide/ai-studio-skill: Free Claude skill for websites that move when you scroll: scroll films, layered par",
+          "published_at": null,
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-3.jpg",
+          "alt": "@himanshubuildss X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@himanshubuildss X 원글 이미지",
+          "source_url": "https://x.com/himanshubuildss/status/2134354562278727724",
+          "sha256": "6e7ae225b5e72369ad2a78926fb8167b01b53e58074464af14c5d07b0fe6e1f2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 600 · 릴스 찍다가 건진 한 장면, ToolZip에서 그 구간만 잘라 GIF로 만들거나 썸네일로 한 컷만 저장할 수",
+      "type": "evergreen",
+      "target": "휴대폰으로 릴스를 편집하는 온라인 판매자",
+      "fmt": "동영상 기능 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "이야 폰에서 다 되네\n\n릴스 찍다가 건진 한 장면,\nToolZip에서 그 구간만 잘라\nGIF로 만들거나 썸네일로\n한 컷만 저장할 수도 있음.\n앱 설치도 회원가입도 필요 없음.\n\n아래에 이어서.",
+      "replies": [
+        "폰 브라우저에서 ToolZip을\n열고 동영상 메뉴로 들어가셈.\n\n1. 자르기로 쓸 구간만 남김.\n2. 압축으로 용량을 줄이거나\n90도 회전과 좌우 반전도 가능함.\n3. MP4와 MOV를 서로 바꾸고\nGIF로도 만들 수 있음.\n4. 오디오 추출로 MP3를 뽑고\n썸네일 추출로 원하는 컷을\n이미지로 저장해 줌.\n5. 화면 녹화로 소리도 같이 담음.\n\n브라우저 메모리를 쓰니까\n50MB 안팎의 짧은 영상으로\n먼저 해 보셈."
+      ],
+      "link_comment": "ToolZip 동영상 도구\n\nhttps://www.toolzip.app/?tab=video",
+      "sources": [
+        {
+          "url": "https://x.com/TBJorry/status/2133820713895129492",
+          "title": "X 글: 릴스 찍다가 건진 한 장면, ToolZip에서 그 구간만 잘라 GIF로 만들거나 썸네일로 한 컷만 저장할 수",
+          "published_at": "2026-12-18T07:04:37+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        },
+        {
+          "url": "https://www.toolzip.app/?tab=video",
+          "title": "ToolZip — 무료 온라인 도구 모음",
+          "published_at": null,
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-4.jpg",
+          "alt": "@tbjorry X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tbjorry X 원글 이미지",
+          "source_url": "https://x.com/TBJorry/status/2133820713895129492",
+          "sha256": "3572abdc1ac8716e4fd3f2011763323f9b9b570609bedc59ee2f885fbc11bdfd"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 601 · 흰색 유선 이어폰을 끼고 서울 공원에서 음악을 고르더니 사찰 돌계단에서 춤추기 시작함.",
+      "type": "evergreen",
+      "target": "국내 여행 코스를 소개하는 소규모 여행사 대표",
+      "fmt": "여행 영상 프롬프트 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "ㅋㅋㅋ 끝까지 신나네\n\n흰색 유선 이어폰을 끼고\n서울 공원에서 음악을 고르더니\n사찰 돌계단에서 춤추기 시작함.\n광장에선 친구도 같이 춤추는 거임.\n캡컷 Seedance 2.6으로 만든\n30초짜리 한국 여행 뮤비임.\n\n아래에 이어서.",
+      "replies": [
+        "여행 코스 홍보 영상이라면\n이렇게 넣어 보셈.\n\n한국 여행 뮤비를 실사처럼\n30초로 만들어 줘.\n흰색 유선 이어폰을 낀 주인공은\n얼굴과 머리 모양을 유지해 줘.\n옷은 빨간 트레이닝복부터\n초록 저지에 민트색 바지,\n흰 줄이 있는 검은 운동복 순서야.\n\n서울 공원에서 폰으로 음악을 고르고\n이어폰을 고쳐 끼며 웃어.\n사찰 돌계단에서 춤을 추고\n등불을 구경한 뒤\n나무 다리에서 포즈를 취해.\n산골짜기와 전통 거리를 지나\n광장에서 친구와 춤추며 끝내 줘.\n\n제목은 굵은 겨자색 글씨로\n한국\n절대 포기하지 마\n두 줄만 넣어 줘.\n\n24fps로 찍은 느낌을 살리고\n장면은 하드 컷으로만 바꿔 줘.\n경쾌한 음악에 주변 소리를 섞고\n대사와 내레이션은 빼 줘."
+      ],
+      "link_comment": "여행 뮤비와 프롬프트 원문\n\nhttps://x.com/AIwithSynthia/status/2134885625199472733",
+      "sources": [
+        {
+          "url": "https://x.com/AIwithSynthia/status/2134885625199472733",
+          "title": "X 글: 흰색 유선 이어폰을 끼고 서울 공원에서 음악을 고르더니 사찰 돌계단에서 춤추기 시작함.",
+          "published_at": "2026-12-21T05:36:11+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-5.jpg",
+          "alt": "@aiwithsynthia X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aiwithsynthia X 원글 이미지",
+          "source_url": "https://x.com/AIwithSynthia/status/2134885625199472733",
+          "sha256": "5502fecc10d085d9c8547a551fa8b2da4cf2f1ce8a647d72195d3aebacd7c341"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "컨텐츠 602 · 두개골이 한 조각씩 벌어지면서 뇌랑 금색 신경이 드러남.",
+      "type": "evergreen",
+      "target": "인체 구조 설명 영상을 만드는 교육 콘텐츠 제작자",
+      "fmt": "3D 해부 영상 제작법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 이건 좀 신기하다 ㄷㄷ\n\n두개골이 한 조각씩 벌어지면서\n뇌랑 금색 신경이 드러남.\n카메라가 뇌 쪽으로 다가가면\n소뇌만 남아서 천천히 돌아감.\nGPT 6.3 Astra로 만든\n17초짜리 3D 해부 영상임.\n\n아래에 이어서.",
+      "replies": [
+        "Blender랑 FFmpeg를\nGPT에 설치해 달라고 한 다음\nCodex에서 빈 프로젝트를 여셈.\n\n아래 깃허브 링크를 복사해서\n이 요청과 같이 넣으면 됨.",
+        "링크에서 Z-Anatomy의\n해부학 모델을 받아 줘.\nBlender와 Python으로\n뼈를 하나씩 움직일 수 있게\n17초짜리 세로 영상을 만들어 줘.\n\n0~3초 두개골과 목뼈 주위를\n카메라가 천천히 돌게 해.\n3~6초 두개골 뼈를 나눠서\n뇌랑 금색 신경을 보여 줘.\n6~9초 뼈는 화면 밖으로 빼고\n뇌를 확대하면서 소뇌에\n이름표가 따라붙게 해.\n9~12초 소뇌만 따로 확대해.\n12~17초 소뇌를 돌려 가며\n이름과 기능을 짧게 적어 줘.\n\n검은 배경에 뼈는 상아색,\n뇌는 분홍색으로 해 줘.\n미리보기에서 어색한 곳을 고치고\nCycles GPU로 렌더링해.\n1080×1920에 30fps로\nMP4를 뽑고 모델 출처랑\n라이선스도 넣어 줘.",
+        "완성한 영상을 배포할 땐\n깃허브의 ATTRIBUTIONS에서\n사용한 모델의 출처를 확인하셈.\nZ-Anatomy는 2차 저작물도\n같은 라이선스로 배포해야 함."
+      ],
+      "link_comment": "Z-Anatomy 깃허브\n\nhttps://github.com/Z-Anatomy/Models-of-human-anatomy",
+      "sources": [
+        {
+          "url": "https://x.com/DamianoNotes/status/2133140771033305378",
+          "title": "X 글: 두개골이 한 조각씩 벌어지면서 뇌랑 금색 신경이 드러남.",
+          "published_at": "2026-12-16T10:02:46+00:00",
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        },
+        {
+          "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+          "title": "GitHub - Z-Anatomy/Models-of-human-anatomy: Human male model",
+          "published_at": null,
+          "collected_at": "2026-12-22T09:31:59.850531+09:00",
+          "verified_at": "2026-12-22T09:37:38+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261226-6.jpg",
+          "alt": "@damianonotes X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@damianonotes X 원글 이미지",
+          "source_url": "https://x.com/DamianoNotes/status/2133140771033305378",
+          "sha256": "1c5ea4a8aa5450cfc0297e373db5f8cc866cc5aab8affe817f5dc8d8d7c90631"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
