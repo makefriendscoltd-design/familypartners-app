@@ -15879,6 +15879,239 @@
           "sha256": "1c5ea4a8aa5450cfc0297e373db5f8cc866cc5aab8affe817f5dc8d8d7c90631"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 603 · 클로드에 매출표를 주면 슬라이드 제목에 결론이 들어감.",
+      "type": "ai",
+      "target": "월별 매출 보고서를 만드는 온라인 쇼핑몰 대표",
+      "fmt": "클로드 스킬 사용법",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 제목만 봐도 다 나오네\n\n클로드에 매출표를 주면\n슬라이드 제목에 결론이 들어감.\n예시로 나온 제목이 이거임.\n“재구매 고객이 매출의\n61%를 차지함.”\n그 아래엔 근거가 된 차트가 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "클로드에 매출표 원본을 붙이고\n이렇게 부탁해 보셈.\n\n각 장의 제목에 결론을 써 줘.\n자료에 숫자가 있으면 넣고\n첫 장부터 결론을 보여 줘.\n\n숫자 하나가 핵심인 장에선\n그 숫자를 페이지 높이의\n3분의 1만큼 크게 써 줘.\n바로 옆엔 한 줄 설명을 붙여 줘.\n\n전체에서 차지하는 비율은\n점을 격자로 찍어서 표시해.\n전후 비교는 점 두 개를\n선으로 이어 줘.\n\n제목에 나온 항목만\n제목과 차트에서 같은 색으로 칠해.\n합계는 원본과 맞는지 확인해 줘.",
+        "클로드 코드에선 무료 스킬인\n/deck도 쓸 수 있음.\n\n받은 폴더의 압축을 풀고\n터미널에 claude를 입력한 뒤\nhi를 치셈.\n그다음 /deck과 함께\n매출 수치를 넣으면 됨.\nPDF랑 각 장의 PNG가 나옴."
+      ],
+      "link_comment": "무료 스킬과 차트 예시\n\nhttps://tobiadonadon.com/projects/construct/material/skills/deck",
+      "sources": [
+        {
+          "url": "https://x.com/tobiadonadon_/status/2132965907458555924",
+          "title": "X 글: 클로드에 매출표를 주면 슬라이드 제목에 결론이 들어감.",
+          "published_at": "2026-12-15T22:27:55+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        },
+        {
+          "url": "https://tobiadonadon.com/projects/construct/material/skills/deck",
+          "title": "DECK",
+          "published_at": null,
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-1.jpg",
+          "alt": "@tobiadonadon_ X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@tobiadonadon_ X 원글 이미지",
+          "source_url": "https://x.com/tobiadonadon_/status/2132965907458555924",
+          "sha256": "28d0aeac9c6591095f24fb4e814c39d7573cec48c84b37c0df6b50cc3993d188"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 604 · “내 손바닥에도 이 무늬가 있나” 싶어서 넘겨 보게 되는 손금 앱 PalmIQ의 틱톡임.",
+      "type": "marketing",
+      "target": "틱톡에서 운동 앱을 홍보하는 1인 사업자",
+      "fmt": "슬라이드 광고 제작 사례",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "ㅋㅋㅋ 내 손부터 보게 됨\n\n“내 손바닥에도 이 무늬가 있나”\n싶어서 넘겨 보게 되는\n손금 앱 PalmIQ의 틱톡임.\n손바닥 그림에 선이 뭘 뜻하는지\n한 장씩 풀어 놓고\n마지막 장에 앱 링크를 넣음.\n\n아래에 이어서.",
+      "replies": [
+        "첫 장 문구 중 하나가\n“거의 아무한테도 없는 손금”임.\n\nTAP Studio에서 홍보할 앱,\n언어, 만들 묶음 수,\n마지막 장 링크와 색을 고르고\n생성 버튼을 누르면 됨.\n세로 9:16 슬라이드가\n한 묶음에 7~8장씩 나옴.",
+        "운동 앱을 알린다면 클로드에\n이렇게 넣어 보셈.\n\n운동 동작을 알려 주는 우리 앱의\n틱톡 슬라이드 30편을 써 줘.\n한 편에 한 동작씩 6장으로 짜 줘.\n\n첫 장은 누가 볼 글인지\n10단어 안에 써서\n다음 장이 궁금하게 해 줘.\n2장부터 5장까진 장마다\n동작 팁 하나를 20단어 안에 써.\n6장엔 앱이 뭘 도와주는지\n한 줄로 담아 줘.\n\n첫 문장은 매번 다르게 쓰고\n이모지랑 해시태그는 빼 줘.\n번호, 첫 문장, 2장부터 6장,\n질문으로 끝나는 한 줄 캡션까지\n표로 정리해 줘.",
+        "이 표를 캔바 슬라이드 템플릿에\nBulk Create로 넣으면\n같은 디자인으로 한꺼번에 나옴.\n\n게시 예약은 ViewsMax에서\nAI한테 틱톡 계정과 올릴 시간을\n알려 주고 맡길 수 있음."
+      ],
+      "link_comment": "ViewsMax 예약 기능\n\nhttps://viewsmax.com/?via=james",
+      "sources": [
+        {
+          "url": "https://x.com/JamesEbringer/status/2133629533073162743",
+          "title": "X 글: “내 손바닥에도 이 무늬가 있나” 싶어서 넘겨 보게 되는 손금 앱 PalmIQ의 틱톡임.",
+          "published_at": "2026-12-17T18:24:56+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        },
+        {
+          "url": "https://viewsmax.com/?via=james",
+          "title": "ViewsMax — Turn Your AI Agent Into Your Social Media Manager",
+          "published_at": null,
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-2.jpg",
+          "alt": "@jamesebringer X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@jamesebringer X 원글 이미지",
+          "source_url": "https://x.com/JamesEbringer/status/2133629533073162743",
+          "sha256": "5fffdedc8a53555226dc3367c7c6ccc9b9ada477011776c57076657c15a82219"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 605 · 냉장고 안에서 밖을 보는 구도임.",
+      "type": "evergreen",
+      "target": "자체 캐릭터로 여름 화보를 만드는 카페 운영자",
+      "fmt": "이미지 프롬프트 모음",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "아니 카메라가 거기 있다고?\n\n냉장고 안에서 밖을 보는 구도임.\n알록달록한 캔이 코앞에 있고\n문을 연 캐릭터가 이쪽으로\n손을 쭉 뻗음.\nPixAI로 만든 여름 화보임.\n\n아래에 이어서.",
+      "replies": [
+        "원본은 Tsubaki3.5로\n만든 예시임. 카페 캐릭터라면\n이렇게 넣어 보셈.\n\n우리 카페 캐릭터에 앞치마를 입혀.\n힘을 뺀 무표정으로 정면을 보게 해.\n한 손으론 냉장고 문을 잡고\n다른 손은 렌즈 앞 탄산음료 캔에\n닿을 듯 뻗어 줘.\n\n냉장고 안에서 어안렌즈로 찍듯\n가까운 캔은 크게 보이게 해 줘.\n주스병과 체리로 안을 채워 줘.\n\n얼굴엔 청록빛이 닿고\n주변엔 분홍빛이 돌게 해 줘.\n캔에 맺힌 물방울이 반짝이는\nY2K 여름 화보로 만들어 줘."
+      ],
+      "link_comment": "냉장고 구도 프롬프트 원문\n\nhttps://x.com/MuMu1489/status/2134179452712284339",
+      "sources": [
+        {
+          "url": "https://x.com/MuMu1489/status/2134179452712284339",
+          "title": "X 글: 냉장고 안에서 밖을 보는 구도임.",
+          "published_at": "2026-12-19T06:50:07+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-3.jpg",
+          "alt": "@mumu1489 X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mumu1489 X 원글 이미지",
+          "source_url": "https://x.com/MuMu1489/status/2134179452712284339",
+          "sha256": "87363b2d1bc9dbe1066beecf3493308e8b17f39072acf61a9bf6ceb101cfab04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 606 · 게임 영상에서 말이 끊긴 구간은 싹 잘라 내고 리액션이 나올 땐 얼굴을 확 당겨 줌.",
+      "type": "evergreen",
+      "target": "게임 해설 영상을 편집하는 1인 유튜버",
+      "fmt": "영상 편집 기능 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 이거 편하겠다\n\n게임 영상에서 말이 끊긴 구간은\n싹 잘라 내고 리액션이 나올 땐\n얼굴을 확 당겨 줌.\nPause에 영상을 주고\n어떻게 편집할지 말하면\n자막이랑 효과음, 음악도 붙음.\n\n아래에 이어서.",
+      "replies": [
+        "공식 페이지에서 Open Pause를\n누르고 영상을 올리셈.\n최대 12GB까지 올릴 수 있음.\n\n편집본을 보고 줌이 과하면\n채팅에 이렇게 적어 보셈.\n\n“인트로에서 화면을 확대할 때\n조금만 당겨 줘.”\n\n완성본은 MP4로 받으면 됨.\n프리미어 프로 프로젝트도 줘서\n줌이 들어간 부분만 옮기거나\n지울 수도 있음."
+      ],
+      "link_comment": "Pause 공식 편집 예시\n\nhttps://pausevfx.com/",
+      "sources": [
+        {
+          "url": "https://x.com/pausevfx/status/2135099324753453553",
+          "title": "X 글: 게임 영상에서 말이 끊긴 구간은 싹 잘라 내고 리액션이 나올 땐 얼굴을 확 당겨 줌.",
+          "published_at": "2026-12-21T19:45:21+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        },
+        {
+          "url": "https://pausevfx.com/",
+          "title": "Pause | AI Video Editor for Gaming YouTube Videos",
+          "published_at": null,
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-4.jpg",
+          "alt": "@pausevfx X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@pausevfx X 원글 이미지",
+          "source_url": "https://x.com/pausevfx/status/2135099324753453553",
+          "sha256": "9db3ad8dfbb0ef5a98f090fc74ec5f9842bb403ec5287eeeac63355839bdd07a"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 607 · 선글라스를 쓴 여성이 오키나와 골목을 걷는 셀카 영상임.",
+      "type": "evergreen",
+      "target": "현지 골목 투어를 홍보하는 소규모 여행사 대표",
+      "fmt": "셀카 영상 제작 가이드",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "헐 걷는 느낌까지 나네\n\n선글라스를 쓴 여성이\n오키나와 골목을 걷는 셀카 영상임.\n걸을 때마다 화면이 기우뚱하고\n가까운 돌담이 뒤쪽 기와집보다\n빠르게 스쳐 지나감.\nMuse 2로 만든 7초짜리임.\n\n아래에 이어서.",
+      "replies": [
+        "먼저 틱톡이나 페이스북 광고에서\n참고할 영상을 하나 고르셈.\n\n무료 가이드의 프롬프트를\nChatGPT에 올린 뒤\nprompt라고 입력함.\n\n그렇게 받은 이미지 설명을\nHiggsfield Soul 2에\n넣어서 인물 사진을 만들면 됨.",
+        "골목 투어 홍보용이라면\n걷는 사진을 Muse 2에 넣고\n이렇게 적어 보셈.\n\n@Image1 속 인물과 배경으로\n아이폰 전면 카메라로 찍은 듯한\n7초짜리 셀카 영상을 만들어 줘.\n\n선글라스를 낀 채 오키나와 북부\n어촌 골목을 걷는 장면으로 시작해.\n걸음에 맞춰 화면을 살짝 기울여.\n가까운 돌담과 꽃은 빨리 지나가고\n멀리 있는 빨간 지붕은\n천천히 지나가게 해 줘.\n\n길과 렌즈를 번갈아 보면서\n살짝 숨찬 목소리로 말해.\n“이 골목 끝에 뭐가 있을까?”\n\n발소리랑 매미 소리를 살리고\n음악과 자막 없이 한 컷으로 가 줘."
+      ],
+      "link_comment": "무료 AI 프롬프트 가이드\n\nhttps://whop.com/ai-marketing-mafia/ai-prompting-guide-fb/",
+      "sources": [
+        {
+          "url": "https://x.com/0xROAS/status/2134343163125153808",
+          "title": "X 글: 선글라스를 쓴 여성이 오키나와 골목을 걷는 셀카 영상임.",
+          "published_at": "2026-12-19T17:40:38+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        },
+        {
+          "url": "https://whop.com/ai-marketing-mafia/ai-prompting-guide-fb/",
+          "title": "AI PROMPTING GUIDE",
+          "published_at": null,
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-5.jpg",
+          "alt": "@0xroas X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@0xroas X 원글 이미지",
+          "source_url": "https://x.com/0xROAS/status/2134343163125153808",
+          "sha256": "2d6e0cec5c0a89e31ff1eba250a548bb162045173178f86581bb9dc1ac0afff0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "컨텐츠 608 · AI한테 만들 장면을 말하면 GreenLight Forge에서 움직임과 조명을 직접 바꿀 수 있음.",
+      "type": "evergreen",
+      "target": "꽃이 피는 장면으로 브랜드 영상을 만드는 꽃집 대표",
+      "fmt": "3D 장면 체험 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 이걸 손으로 조절하네\n\nAI한테 만들 장면을 말하면\nGreenLight Forge에서\n움직임과 조명을 직접 바꿀 수 있음.\n공식 예시에선 아침 햇살 아래\n꽃잎을 마우스로 쓸어 주면\n꽃이 피어남.\n\n아래에 이어서.",
+      "replies": [
+        "공식 페이지에서\nGet Forge Free를\n누르고 설치 문구를 복사해\n클로드 코드나 Codex에 넣으셈.\nAI 에이전트는 따로 필요함.\n\n꽃집 소개 영상이라면\n이렇게 부탁해 보셈.\n\n“아침 햇살에 꽃이 피게 해 줘.\n마우스로 꽃잎을 쓸면\n꽃이 벌어지게 해 줘.”\n\n미리보기에서 빛이랑\n꽃이 피는 속도를 조절해 보셈.\n여러 버전은 Takes로 만들고\nFrame Compare로\n같은 순간을 비교할 수 있음."
+      ],
+      "link_comment": "Forge 공식 체험 페이지\n\nhttps://greenlightdash.pro/greenlight-forge/",
+      "sources": [
+        {
+          "url": "https://x.com/mr_igor_sanz/status/2135012652296360358",
+          "title": "X 글: AI한테 만들 장면을 말하면 GreenLight Forge에서 움직임과 조명을 직접 바꿀 수 있음.",
+          "published_at": "2026-12-21T14:00:57+00:00",
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        },
+        {
+          "url": "https://greenlightdash.pro/greenlight-forge/",
+          "title": "GreenLight Forge — AI-Native, Programmable 3D Video & VFX Engine – GreenLight Dash – Creative Studio for AI Agents",
+          "published_at": null,
+          "collected_at": "2026-12-22T10:19:11.559958+09:00",
+          "verified_at": "2026-12-22T10:24:56+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261227-6.jpg",
+          "alt": "@mr_igor_sanz X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mr_igor_sanz X 원글 이미지",
+          "source_url": "https://x.com/mr_igor_sanz/status/2135012652296360358",
+          "sha256": "fa8d799d68c68935bd82e882ee9bc5184726236ceaec8b2975cb0f07dcab4508"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
