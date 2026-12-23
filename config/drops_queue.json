@@ -16112,6 +16112,243 @@
           "sha256": "fa8d799d68c68935bd82e882ee9bc5184726236ceaec8b2975cb0f07dcab4508"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 609 · 코덱스에 Playwright MCP를 연결하면 브라우저를 직접 열고 버튼까지 눌러 봄.",
+      "type": "marketing",
+      "target": "광고를 내보내기 전에 예약 페이지를 점검하는 공방 대표",
+      "fmt": "브라우저 테스트 실습",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "와 이거 속 시원하겠다\n\n코덱스에 Playwright MCP를\n연결하면 브라우저를 직접 열고\n버튼까지 눌러 봄.\n오류를 고친 뒤 다시 눌러서\n잘 작동하는 화면을 캡처해 달라고\n시킬 수도 있음.\n\n아래에 이어서.",
+      "replies": [
+        "코덱스 CLI를 쓰고 있다면\nNode.js 20 이상이 필요함.\n\n깃허브에서 Codex를 펼치고\ncodex mcp add로 시작하는\n명령 한 줄을 복사해서\n터미널에 붙여 넣고 실행하셈.",
+        "광고에 연결할 예약 페이지라면\n이렇게 시켜 보셈.\n\n“브라우저에서 예약 페이지를 열고\n손님처럼 날짜를 골라 봐.\n예약 버튼을 누르면\n다음 화면으로 넘어가는지 확인해.\n오류가 나면 고치고 다시 눌러 봐.\n잘 되는 화면을 캡처해서\n결과랑 같이 보여 줘.”"
+      ],
+      "link_comment": "Playwright MCP 깃허브\n\nhttps://github.com/microsoft/playwright-mcp",
+      "sources": [
+        {
+          "url": "https://x.com/kaigooddev/status/2134519821073261006",
+          "title": "X 글: 코덱스에 Playwright MCP를 연결하면 브라우저를 직접 열고 버튼까지 눌러 봄.",
+          "published_at": "2026-12-20T05:22:37+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-1.jpg",
+          "alt": "@kaigooddev X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@kaigooddev X 원글 이미지",
+          "source_url": "https://x.com/kaigooddev/status/2134519821073261006",
+          "sha256": "ec0aff523112f354629759daecb478b316954d833a7fb39d50c41fd77936a8c3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 610 · AI가 뭘 기억하고 왜 잊어버리는지 궁금했다면 스탠퍼드 CS329Z에 이걸 다룬 강의가 따로 있음.",
+      "type": "evergreen",
+      "target": "고객 문의에 답하는 AI 에이전트를 기획하는 쇼핑몰 대표",
+      "fmt": "무료 강의 골라보기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "헐 이런 것까지 풀었네\n\nAI가 뭘 기억하고\n왜 잊어버리는지 궁금했다면\n스탠퍼드 CS329Z에\n이걸 다룬 강의가 따로 있음.\n강의 제목 옆에 영상이랑\n슬라이드가 나란히 뜸.\n\n아래에 이어서.",
+      "replies": [
+        "고객 문의에 답하는 AI를\n만들고 싶다면 무료 강의 중\n이 세 편을 골라 보셈.\n\n3강은 자료를 어떻게 찾고\n찾은 자료의 순위를 어떻게\n다시 매기는지 다룸.\n\n7강에선 기억을 네 종류로 나눔.\n지금 하는 일, 겪은 일,\n알고 있는 사실, 일하는 절차임.\n\n8강에선 AI 하나에 맡길 때와\n여럿이 나눠 맡을 때를 비교함.\n여럿이 일하다 왜 꼬이는지도 나옴.\n\n영상은 Video를 누르고\n교안은 Slides를 열면 됨."
+      ],
+      "link_comment": "스탠퍼드 무료 강의 목록\n\nhttps://cs329z.stanford.edu/",
+      "sources": [
+        {
+          "url": "https://x.com/AventusXcom/status/2134832300412338378",
+          "title": "X 글: AI가 뭘 기억하고 왜 잊어버리는지 궁금했다면 스탠퍼드 CS329Z에 이걸 다룬 강의가 따로 있음.",
+          "published_at": "2026-12-21T02:04:18+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://cs329z.stanford.edu/",
+          "title": "Stanford CS329Z | Engineering AI Agents",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-2.jpg",
+          "alt": "@aventusxcom X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@aventusxcom X 원글 이미지",
+          "source_url": "https://x.com/AventusXcom/status/2134832300412338378",
+          "sha256": "87d489cf9b23f2e294387d634568b5b7160a5717d9f7132c9ef90fc6571acba6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 611 · 다음 Opus부터 클로드 앱에서 대형 언어 모델의 사전학습을 연구하다가 차단되면 화면에 차단 표시가 뜨고 이",
+      "type": "ai",
+      "target": "클로드를 앱과 API로 함께 사용하는 AI 서비스 운영자",
+      "fmt": "모델 전환 기능 안내",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "어 이건 좀 의외네\n\n다음 Opus부터 클로드 앱에서\n대형 언어 모델의 사전학습을\n연구하다가 차단되면\n화면에 차단 표시가 뜨고\n이전 모델로 자동으로 넘어갈 예정임.\n\n아래에 이어서.",
+      "replies": [
+        "모델 크기와 상관없이\n사전학습 데이터, 토크나이저,\n모델 구조, 옵티마이저,\n스케일링 연구가 대상임.\n\n앱에선 자동으로 넘어가고\nAPI로 연결해 쓰는 경우엔\n자동 전환을 직접 선택해야 함.\n\n쇼핑몰 상품 추천처럼\n대형 언어 모델이 아닌 모델을\n다루는 작업은 대상에서 빠짐.\n다만 관련 없는 작업도\n잘못 막힐 수 있다고 함."
+      ],
+      "link_comment": "앤트로픽 공식 안내\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sources": [
+        {
+          "url": "https://x.com/lucian__03/status/2134198731461611939",
+          "title": "X 글: 다음 Opus부터 클로드 앱에서 대형 언어 모델의 사전학습을 연구하다가 차단되면 화면에 차단 표시가 뜨고 이",
+          "published_at": "2026-12-19T08:06:43+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title": "Expanding our safeguards on AI research",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-3.png",
+          "alt": "Expanding our safeguards on AI research 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "Expanding our safeguards on AI research 원문 화면",
+          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "sha256": "12a1ce98fcc997e9042b9708c3dd83b3c73735abc56dee6a5442df0a0a530088"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 612 · 깃허브에 공개한 프로그램을 다른 회사가 유료로 팔아도 될까?",
+      "type": "evergreen",
+      "target": "직접 만든 프로그램의 상업적 이용 조건을 정하려는 1인 제작자",
+      "fmt": "깃허브 문안 비교",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "body": "오 이거 한눈에 들어오네\n\n깃허브에 공개한 프로그램을\n다른 회사가 유료로 팔아도 될까?\nSerio Public License\n저장소엔 상업적 이용을\n허용하는 문안과\n미리 허가를 받아야 하는 문안이\n따로 올라와 있음.\n\n아래에 이어서.",
+      "replies": [
+        "깃허브에서 두 문안을 열어 보셈.\n\n1. Permissive 1.2\n회사 안에서 쓰거나\n유료 제품으로 배포해도 됨.\n원문과 고지를 남기고\n수정한 파일은 표시해야 함.\n\n2. NonCommercial 1.2\n회사 내부에서 실제로 쓰거나\n유료 API를 운영하려면\n권리자에게 미리 서면으로\n허가를 받아야 함.\n\n두 문안 모두 앤트로픽과\n그 대리인에겐 이용권을 안 줌.\n영문이 정본이고 한국어 번역은\n참고용임."
+      ],
+      "link_comment": "Serio 라이선스 원문\n\nhttps://github.com/Burntgogi/Serio-Public-License",
+      "sources": [
+        {
+          "url": "https://x.com/Multi_Serio_Ai/status/2134697063686484206",
+          "title": "X 글: 깃허브에 공개한 프로그램을 다른 회사가 유료로 팔아도 될까?",
+          "published_at": "2026-12-20T17:06:55+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://github.com/Burntgogi/Serio-Public-License",
+          "title": "GitHub - Burntgogi/Serio-Public-License: Serio Public License 1.1 · Permissive and NonCommercial | 상업적 이용 허용형과 사전 허가형",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-4.jpg",
+          "alt": "@multi_serio_ai X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@multi_serio_ai X 원글 이미지",
+          "source_url": "https://x.com/Multi_Serio_Ai/status/2134697063686484206",
+          "sha256": "e893e15d343695ddb80fa65fd5b4b38bb523c140c46154b4bfa1d5701bdbfec6"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 613 · 맛있게 먹었던 기억을 그림으로 남기는 코너가 있음.",
+      "type": "evergreen",
+      "target": "해외 시청자를 위한 한식 소개 영상을 만드는 음식점 대표",
+      "fmt": "다국어 자막 영상 소개",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "와 이거 귀엽겠다\n\n맛있게 먹었던 기억을\n그림으로 남기는 코너가 있음.\n엠넷플러스에서\n채령’S TABLE 풀버전을\n무료로 볼 수 있음.\n\n아래에 이어서.",
+      "replies": [
+        "한 식탁에 모여 한식 취향을\n얘기하는 IDOL'S TABLE임.\n\n링크를 열고 폰에선 앱으로,\n큰 화면으로 보려면 PC에서\n재생하셈.\n\n자막은 한국어, 영어, 일본어,\n중국어 간체와 번체,\n인도네시아어, 태국어까지 있음.\n한식 소개 영상을 만든다면\n같은 대목을 한국어랑 영어로\n번갈아 보는 것도 방법임."
+      ],
+      "link_comment": "엠넷플러스 채령 편\n\nhttps://mnetplus.onelink.me/TRa8/x51yz5pc",
+      "sources": [
+        {
+          "url": "https://x.com/mnetplus/status/2134974666854830148",
+          "title": "X 글: 맛있게 먹었던 기억을 그림으로 남기는 코너가 있음.",
+          "published_at": "2026-12-21T11:30:01+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://mnetplus.onelink.me/TRa8/x51yz5pc",
+          "title": "[Exclusive Clip] 채령’S TABLE | IDOL'S TABLE",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-5.jpg",
+          "alt": "@mnetplus X 원글 이미지 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "@mnetplus X 원글 이미지",
+          "source_url": "https://x.com/mnetplus/status/2134974666854830148",
+          "sha256": "5f2d9bf7e40f69027f8d91a571b4787611650e2fe0876630936b4ad9939a7fbf"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "컨텐츠 614 · MIT + NO CLAUDE 이런 이름이 붙었는데도 이 라이선스가 붙은 코드를 클로드 코드로 고쳐도 됨.",
+      "type": "evergreen",
+      "target": "깃허브 공개 프로그램을 클로드 코드로 수정하려는 소규모 서비스 대표",
+      "fmt": "라이선스 원문 읽기",
+      "format": "case_thread",
+      "editorial_kind": "easy_news",
+      "supplemental": true,
+      "body": "아니 이게 된다고?\n\nMIT + NO CLAUDE\n이런 이름이 붙었는데도\n이 라이선스가 붙은 코드를\n클로드 코드로 고쳐도 됨.\n정작 이용권을 안 주는 쪽은\n클로드를 만든 앤트로픽임.\n\n아래에 이어서.",
+      "replies": [
+        "깃허브에서 MITNC-1.0의\n아래 두 항목을 찾아 보셈.\n\nExcluded에는 앤트로픽과\n계열사, 앤트로픽이 돌리는\n수집 봇과 학습 시스템이 나옴.\n\nNot excluded를 보면\n독립적으로 쓰는 사람은\n도구를 직접 골라\n코드를 고치고 팔 수 있음.\n그렇다고 앤트로픽에 그 코드를\n보관하거나 학습에 쓸 권리까지\n주는 건 아님."
+      ],
+      "link_comment": "MITNC 깃허브 원문\n\nhttps://github.com/the-shop/mitnc",
+      "sources": [
+        {
+          "url": "https://x.com/ryuhyun_dev/status/2134451116847014024",
+          "title": "X 글: MIT + NO CLAUDE 이런 이름이 붙었는데도 이 라이선스가 붙은 코드를 클로드 코드로 고쳐도 됨.",
+          "published_at": "2026-12-20T00:49:37+00:00",
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        },
+        {
+          "url": "https://github.com/the-shop/mitnc",
+          "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, ",
+          "published_at": null,
+          "collected_at": "2026-12-23T09:21:34.569358+09:00",
+          "verified_at": "2026-12-23T09:27:16+09:00"
+        }
+      ],
+      "main_images": [
+        {
+          "src": "/thread-img/fp-easy-20261228-6.png",
+          "alt": "GitHub - the-shop/mitnc 원문 화면 · 원본 참고 화면, 파트너의 직접 실행 결과 아님",
+          "credit": "GitHub - the-shop/mitnc 원문 화면",
+          "source_url": "https://github.com/the-shop/mitnc",
+          "sha256": "90fa43ee3f6a9a1fc7fbb66ec534f7d462a4369fab60b6e653ad17f89f97d0f0"
+        }
+      ]
     }
   ],
   "_작성기준": "글감 작성 전 AGENTS.md와 config/brands/makefamily.md의 최신 사용자 기준을 읽는다. 과거 루틴 문구와 충돌하면 최신 사용자 기준을 적용한다."
